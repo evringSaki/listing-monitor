@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-08 23:50",
+ "capturedAt": "2026-12-08 23:55",
  "count": 20,
  "complete": true,
  "channel": "ssr",
@@ -21,21 +21,6 @@
    "soldPercent": 13,
    "bookingCount": 0
   },
-  "100134340911": {
-   "sku": "100134340911",
-   "name": "晓姿光亮妍焕能精华",
-   "price": 1,
-   "listPrice": 45,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩17件",
-   "start": "2026-12-08 20:00",
-   "startTs": 1796731200000,
-   "remainNum": 17,
-   "totalStock": 300,
-   "soldPercent": 94,
-   "bookingCount": 774
-  },
   "100141691456": {
    "sku": "100141691456",
    "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
@@ -49,7 +34,7 @@
    "remainNum": 1968,
    "totalStock": 2000,
    "soldPercent": 2,
-   "bookingCount": 300
+   "bookingCount": 301
   },
   "100215868252": {
    "sku": "100215868252",
@@ -64,7 +49,7 @@
    "remainNum": 99881,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 489
+   "bookingCount": 491
   },
   "100309259533": {
    "sku": "100309259533",
@@ -79,7 +64,7 @@
    "remainNum": 55,
    "totalStock": 100,
    "soldPercent": 45,
-   "bookingCount": 332
+   "bookingCount": 335
   },
   "100341612760": {
    "sku": "100341612760",
@@ -94,7 +79,7 @@
    "remainNum": 78,
    "totalStock": 100,
    "soldPercent": 22,
-   "bookingCount": 246
+   "bookingCount": 247
   },
   "100370504784": {
    "sku": "100370504784",
@@ -201,20 +186,20 @@
    "soldPercent": null,
    "bookingCount": 36
   },
-  "100312579922": {
-   "sku": "100312579922",
-   "name": "蒂佳婷积雪草密集修护精华30ml",
-   "price": 6.9,
-   "listPrice": 268,
+  "100134340911": {
+   "sku": "100134340911",
+   "name": "晓姿光亮妍焕能精华",
+   "price": 1,
+   "listPrice": 45,
    "status": "sold_out",
    "statusText": "已售罄",
    "stockText": "已售罄",
    "start": "2026-12-08 20:00",
    "startTs": 1796731200000,
-   "remainNum": 1,
-   "totalStock": 20,
-   "soldPercent": 95,
-   "bookingCount": 495
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 797
   },
   "100331847995": {
    "sku": "100331847995",
@@ -275,6 +260,21 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 66
+  },
+  "100312579922": {
+   "sku": "100312579922",
+   "name": "蒂佳婷积雪草密集修护精华30ml",
+   "price": 6.9,
+   "listPrice": 268,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-08 20:00",
+   "startTs": 1796731200000,
+   "remainNum": 1,
+   "totalStock": 20,
+   "soldPercent": 95,
+   "bookingCount": 495
   },
   "100037133559": {
    "sku": "100037133559",
