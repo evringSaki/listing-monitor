@@ -1,9 +1,7 @@
 name: listing-monitor
 
 on:
-  # GitHub 自带定时（公开仓库免费不限量，延迟通常 1~5 分钟）
-  schedule:
-    - cron: "*/5 * * * *"
+  # 由 cron-job.org 每 5 分钟 POST 触发（GitHub 自带 schedule 不精准，会延迟几十分钟）
   workflow_dispatch: {}
 
 permissions:
