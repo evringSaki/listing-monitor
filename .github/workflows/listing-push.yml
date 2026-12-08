@@ -27,19 +27,14 @@ jobs:
       - name: Install deps
         run: npm ci || npm install
 
-      - name: Install Chromium (with system deps)
-        run: npx playwright install chromium --with-deps
-
-      - name: Crawl & push (29 items, no cookie)
+      - name: Crawl & push (SSR only, no browser)
         env:
           NOTIFY_CHANNEL: ${{ secrets.NOTIFY_CHANNEL }}
           NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
           NOTIFY_URL: ${{ secrets.NOTIFY_URL }}
           NOTIFY_MODE: new
           NOTIFY_SUBJECT: 加倍补
-          # 用 playwright 自带的 chromium，不依赖系统 google-chrome
-          # （若系统已有 google-chrome，可改 CHROME_PATH=/usr/bin/google-chrome 省去上一步）
-        run: node src/cli.js --browser --sessions 1 --max-scroll 30 --push --notify "$NOTIFY_CHANNEL" --notify-token "$NOTIFY_TOKEN"
+        run: node src/cli.js --push --notify "$NOTIFY_CHANNEL" --notify-token "$NOTIFY_TOKEN"
 
       - name: Persist baseline (so next run can diff)
         if: always()
