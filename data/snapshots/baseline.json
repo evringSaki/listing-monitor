@@ -1,11 +1,26 @@
 {
  "version": 1,
- "capturedAt": "2026-12-08 21:10",
- "count": 19,
+ "capturedAt": "2026-12-08 21:15",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
+  "100037133559": {
+   "sku": "100037133559",
+   "name": "可孚 医用退热贴6贴",
+   "price": 1,
+   "listPrice": 12.82,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩788件",
+   "start": "2026-12-08 20:00",
+   "startTs": 1796731202000,
+   "remainNum": 788,
+   "totalStock": 2104,
+   "soldPercent": 63,
+   "bookingCount": 2391
+  },
   "100153293659": {
    "sku": "100153293659",
    "name": "京觅 有机胡萝卜 4.5斤",
@@ -28,13 +43,13 @@
    "listPrice": 45,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩72件",
+   "stockText": "仅剩67件",
    "start": "2026-12-08 20:00",
    "startTs": 1796731200000,
-   "remainNum": 72,
+   "remainNum": 67,
    "totalStock": 300,
-   "soldPercent": 76,
-   "bookingCount": 603
+   "soldPercent": 78,
+   "bookingCount": 635
   },
   "100056044237": {
    "sku": "100056044237",
@@ -49,7 +64,7 @@
    "remainNum": 5,
    "totalStock": 10,
    "soldPercent": 50,
-   "bookingCount": 45
+   "bookingCount": 46
   },
   "100141691456": {
    "sku": "100141691456",
@@ -64,7 +79,7 @@
    "remainNum": 1969,
    "totalStock": 2000,
    "soldPercent": 2,
-   "bookingCount": 285
+   "bookingCount": 287
   },
   "100215868252": {
    "sku": "100215868252",
@@ -88,13 +103,13 @@
    "listPrice": 35.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩60件",
+   "stockText": "仅剩59件",
    "start": "2026-12-02 20:29",
    "startTs": 1796214562000,
-   "remainNum": 60,
+   "remainNum": 59,
    "totalStock": 100,
-   "soldPercent": 40,
-   "bookingCount": 325
+   "soldPercent": 41,
+   "bookingCount": 326
   },
   "100341612760": {
    "sku": "100341612760",
@@ -109,7 +124,7 @@
    "remainNum": 78,
    "totalStock": 100,
    "soldPercent": 22,
-   "bookingCount": 237
+   "bookingCount": 239
   },
   "100370504784": {
    "sku": "100370504784",
