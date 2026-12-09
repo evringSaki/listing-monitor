@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-09 09:05",
+ "capturedAt": "2026-12-09 09:10",
  "count": 25,
  "complete": true,
  "channel": "ssr",
@@ -19,7 +19,22 @@
    "remainNum": 1967,
    "totalStock": 2000,
    "soldPercent": 2,
-   "bookingCount": 306
+   "bookingCount": 307
+  },
+  "100309259533": {
+   "sku": "100309259533",
+   "name": "麦田与你无糖全麦饼干880g",
+   "price": 26.9,
+   "listPrice": 35.8,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩52件",
+   "start": "2026-12-02 20:29",
+   "startTs": 1796214562000,
+   "remainNum": 52,
+   "totalStock": 100,
+   "soldPercent": 48,
+   "bookingCount": 350
   },
   "100215868252": {
    "sku": "100215868252",
@@ -34,22 +49,7 @@
    "remainNum": 99881,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 496
-  },
-  "100309259533": {
-   "sku": "100309259533",
-   "name": "麦田与你无糖全麦饼干880g",
-   "price": 26.9,
-   "listPrice": 35.8,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩54件",
-   "start": "2026-12-02 20:29",
-   "startTs": 1796214562000,
-   "remainNum": 54,
-   "totalStock": 100,
-   "soldPercent": 46,
-   "bookingCount": 350
+   "bookingCount": 498
   },
   "100153293659": {
    "sku": "100153293659",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 1641
+   "bookingCount": 1686
   },
   "100113242657": {
    "sku": "100113242657",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 187
+   "bookingCount": 190
   },
   "100310139606": {
    "sku": "100310139606",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1313
+   "bookingCount": 1347
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 99
+   "bookingCount": 102
   },
   "100331849303": {
    "sku": "100331849303",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 31
+   "bookingCount": 32
   },
   "100435203032": {
    "sku": "100435203032",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 49
+   "bookingCount": 52
   },
   "100312579922": {
    "sku": "100312579922",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 197
+   "bookingCount": 205
   },
   "100056875014": {
    "sku": "100056875014",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 3,
    "soldPercent": null,
-   "bookingCount": 9
+   "bookingCount": 10
   },
   "100434837422": {
    "sku": "100434837422",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 3,
    "soldPercent": null,
-   "bookingCount": 12
+   "bookingCount": 13
   },
   "100370504784": {
    "sku": "100370504784",
