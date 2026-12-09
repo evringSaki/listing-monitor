@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-09 18:45",
- "count": 27,
+ "capturedAt": "2026-12-09 18:50",
+ "count": 28,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -28,13 +28,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1962件",
+   "stockText": "仅剩1961件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1962,
+   "remainNum": 1961,
    "totalStock": 2000,
    "soldPercent": 2,
-   "bookingCount": 324
+   "bookingCount": 325
   },
   "100309259533": {
    "sku": "100309259533",
@@ -49,7 +49,7 @@
    "remainNum": 51,
    "totalStock": 100,
    "soldPercent": 49,
-   "bookingCount": 392
+   "bookingCount": 393
   },
   "100215868252": {
    "sku": "100215868252",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 2690
+   "bookingCount": 2804
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 297
+   "bookingCount": 300
   },
   "100310139606": {
    "sku": "100310139606",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 2035
+   "bookingCount": 2093
   },
   "100450983228": {
    "sku": "100450983228",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 100
+   "bookingCount": 117
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 160
+   "bookingCount": 161
   },
   "100331849303": {
    "sku": "100331849303",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 45
+   "bookingCount": 48
   },
   "100435203032": {
    "sku": "100435203032",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 77
+   "bookingCount": 79
   },
   "100312579922": {
    "sku": "100312579922",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 343
+   "bookingCount": 358
   },
   "100056875014": {
    "sku": "100056875014",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 3,
    "soldPercent": null,
-   "bookingCount": 22
+   "bookingCount": 24
   },
   "100434837422": {
    "sku": "100434837422",
@@ -259,7 +259,22 @@
    "remainNum": null,
    "totalStock": 3,
    "soldPercent": null,
-   "bookingCount": 20
+   "bookingCount": 21
+  },
+  "100244910423": {
+   "sku": "100244910423",
+   "name": "SK-II神仙水精华10ml抗皱保湿修护紧致体验装",
+   "price": 1,
+   "listPrice": 200,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-09 20:00",
+   "startTs": 1796817600000,
+   "remainNum": null,
+   "totalStock": 1000,
+   "soldPercent": null,
+   "bookingCount": 272
   },
   "100370504784": {
    "sku": "100370504784",
