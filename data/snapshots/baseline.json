@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-10 06:20",
+ "capturedAt": "2026-12-10 06:25",
  "count": 35,
  "complete": true,
  "channel": "ssr",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 1945
+   "bookingCount": 1947
   },
   "100113242657": {
    "sku": "100113242657",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 318
+   "bookingCount": 320
   },
   "100310139606": {
    "sku": "100310139606",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1561
+   "bookingCount": 1567
   },
   "100448031490": {
    "sku": "100448031490",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 133
+   "bookingCount": 135
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 103
+   "bookingCount": 104
   },
   "100454787648": {
    "sku": "100454787648",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 73
+   "bookingCount": 75
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -201,21 +201,6 @@
    "soldPercent": null,
    "bookingCount": 64
   },
-  "100061708063": {
-   "sku": "100061708063",
-   "name": "保罗史密斯（Paul Smith） PS男士斑马套头卫衣[圣诞礼物]",
-   "price": 299,
-   "listPrice": 699,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-10 20:00",
-   "startTs": 1796904000000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 16
-  },
   "100448018842": {
    "sku": "100448018842",
    "name": "科德宝奥迪全系适配 蓝肺空调滤",
@@ -230,6 +215,21 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 53
+  },
+  "100061708063": {
+   "sku": "100061708063",
+   "name": "保罗史密斯（Paul Smith） PS男士斑马套头卫衣[圣诞礼物]",
+   "price": 299,
+   "listPrice": 699,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-10 20:00",
+   "startTs": 1796904000000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 16
   },
   "100056044153": {
    "sku": "100056044153",
