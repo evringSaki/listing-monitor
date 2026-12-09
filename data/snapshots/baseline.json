@@ -1,26 +1,11 @@
 {
  "version": 1,
- "capturedAt": "2026-12-09 20:50",
+ "capturedAt": "2026-12-09 20:55",
  "count": 28,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
-  "100056875014": {
-   "sku": "100056875014",
-   "name": "保罗史密斯（Paul Smith） PS男士斑马套头卫衣[圣诞礼物]",
-   "price": 299,
-   "listPrice": 664,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩2件",
-   "start": "2026-12-09 20:00",
-   "startTs": 1796817600000,
-   "remainNum": 2,
-   "totalStock": 6,
-   "soldPercent": 67,
-   "bookingCount": 26
-  },
   "100141691456": {
    "sku": "100141691456",
    "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
@@ -34,7 +19,7 @@
    "remainNum": 1961,
    "totalStock": 2000,
    "soldPercent": 2,
-   "bookingCount": 347
+   "bookingCount": 349
   },
   "100309259533": {
    "sku": "100309259533",
@@ -49,7 +34,7 @@
    "remainNum": 49,
    "totalStock": 100,
    "soldPercent": 51,
-   "bookingCount": 405
+   "bookingCount": 407
   },
   "100215868252": {
    "sku": "100215868252",
@@ -94,7 +79,7 @@
    "remainNum": 73,
    "totalStock": 100,
    "soldPercent": 27,
-   "bookingCount": 279
+   "bookingCount": 284
   },
   "100185666589": {
    "sku": "100185666589",
@@ -109,7 +94,7 @@
    "remainNum": 7,
    "totalStock": 1000,
    "soldPercent": 99,
-   "bookingCount": 8266
+   "bookingCount": 8268
   },
   "100113242657": {
    "sku": "100113242657",
@@ -169,7 +154,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 341
+   "bookingCount": 342
   },
   "100331849303": {
    "sku": "100331849303",
@@ -259,7 +244,7 @@
    "remainNum": 135,
    "totalStock": 1000,
    "soldPercent": 87,
-   "bookingCount": 10131
+   "bookingCount": 10132
   },
   "100434837422": {
    "sku": "100434837422",
@@ -275,6 +260,21 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 53
+  },
+  "100056875014": {
+   "sku": "100056875014",
+   "name": "保罗史密斯（Paul Smith） PS男士斑马套头卫衣[圣诞礼物]",
+   "price": 299,
+   "listPrice": 664,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩2件",
+   "start": "2026-12-09 20:00",
+   "startTs": 1796817600000,
+   "remainNum": 2,
+   "totalStock": 6,
+   "soldPercent": 67,
+   "bookingCount": 26
   },
   "100370504784": {
    "sku": "100370504784",
