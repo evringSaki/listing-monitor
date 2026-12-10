@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-11 01:25",
- "count": 51,
+ "capturedAt": "2026-12-11 01:30",
+ "count": 52,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,13 +13,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1949件",
+   "stockText": "仅剩1948件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1949,
+   "remainNum": 1948,
    "totalStock": 2000,
    "soldPercent": 3,
-   "bookingCount": 426
+   "bookingCount": 427
   },
   "100309259533": {
    "sku": "100309259533",
@@ -49,7 +49,7 @@
    "remainNum": 99862,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 561
+   "bookingCount": 562
   },
   "100153293659": {
    "sku": "100153293659",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 2000,
    "soldPercent": null,
-   "bookingCount": 1457
+   "bookingCount": 1471
   },
   "100113242657": {
    "sku": "100113242657",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 210
+   "bookingCount": 213
   },
   "100276178242": {
    "sku": "100276178242",
@@ -154,7 +154,22 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1149
+   "bookingCount": 1163
+  },
+  "100247227411": {
+   "sku": "100247227411",
+   "name": "【颜值百搭】德施曼U3F",
+   "price": 803,
+   "listPrice": 1839,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 14
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -199,7 +214,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 65
+   "bookingCount": 66
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -229,7 +244,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 35
+   "bookingCount": 36
   },
   "100312579922": {
    "sku": "100312579922",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 129
+   "bookingCount": 133
   },
   "100056875074": {
    "sku": "100056875074",
