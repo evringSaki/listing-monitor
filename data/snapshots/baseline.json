@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-10 15:20",
+ "capturedAt": "2026-12-10 15:25",
  "count": 39,
  "complete": true,
  "channel": "ssr",
@@ -94,7 +94,7 @@
    "remainNum": 70,
    "totalStock": 100,
    "soldPercent": 30,
-   "bookingCount": 316
+   "bookingCount": 315
   },
   "100185666589": {
    "sku": "100185666589",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 2605
+   "bookingCount": 2592
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 405
+   "bookingCount": 403
   },
   "100310139606": {
    "sku": "100310139606",
@@ -139,22 +139,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 2137
-  },
-  "100076134649": {
-   "sku": "100076134649",
-   "name": "普拉达PRADA唇膏107-赤裸棕",
-   "price": 194.99,
-   "listPrice": 410,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-10 20:00",
-   "startTs": 1796904000000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 0
+   "bookingCount": 2132
   },
   "100448031490": {
    "sku": "100448031490",
@@ -199,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 123
+   "bookingCount": 122
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -259,7 +244,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 19
+   "bookingCount": 18
   },
   "10239555591436": {
    "sku": "10239555591436",
@@ -290,6 +275,21 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 3
+  },
+  "100076134649": {
+   "sku": "100076134649",
+   "name": "普拉达PRADA唇膏107-赤裸棕",
+   "price": 194.99,
+   "listPrice": 410,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-10 20:00",
+   "startTs": 1796904000000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "100056044153": {
    "sku": "100056044153",
