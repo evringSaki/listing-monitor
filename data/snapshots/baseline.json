@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-10 21:05",
+ "capturedAt": "2026-12-10 21:10",
  "count": 45,
  "complete": true,
  "channel": "ssr",
@@ -13,28 +13,13 @@
    "listPrice": 239.01,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩7件",
+   "stockText": "仅剩6件",
    "start": "2026-12-10 20:00",
    "startTs": 1796904000000,
-   "remainNum": 7,
+   "remainNum": 6,
    "totalStock": 10,
-   "soldPercent": 30,
+   "soldPercent": 40,
    "bookingCount": 51
-  },
-  "10211420694162": {
-   "sku": "10211420694162",
-   "name": "兰蔻是我香水10ml",
-   "price": 45.4,
-   "listPrice": 105,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩4件",
-   "start": "2026-12-10 20:00",
-   "startTs": 1796904000000,
-   "remainNum": 4,
-   "totalStock": 10,
-   "soldPercent": 60,
-   "bookingCount": 76
   },
   "100418850908": {
    "sku": "100418850908",
@@ -43,13 +28,13 @@
    "listPrice": 132.79,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩55件",
+   "stockText": "仅剩54件",
    "start": "2026-12-10 20:00",
    "startTs": 1796904000000,
-   "remainNum": 55,
+   "remainNum": 54,
    "totalStock": 56,
-   "soldPercent": 2,
-   "bookingCount": 39
+   "soldPercent": 4,
+   "bookingCount": 46
   },
   "100061708063": {
    "sku": "100061708063",
@@ -73,13 +58,13 @@
    "listPrice": 17.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩3件",
+   "stockText": "仅剩2件",
    "start": "2026-12-10 20:00",
    "startTs": 1796904000000,
-   "remainNum": 3,
+   "remainNum": 2,
    "totalStock": 5,
-   "soldPercent": 40,
-   "bookingCount": 13
+   "soldPercent": 60,
+   "bookingCount": 15
   },
   "10237508094727": {
    "sku": "10237508094727",
@@ -109,7 +94,7 @@
    "remainNum": 1952,
    "totalStock": 2000,
    "soldPercent": 2,
-   "bookingCount": 397
+   "bookingCount": 401
   },
   "100289637302": {
    "sku": "100289637302",
@@ -124,7 +109,7 @@
    "remainNum": 30,
    "totalStock": 36,
    "soldPercent": 17,
-   "bookingCount": 34
+   "bookingCount": 36
   },
   "100309259533": {
    "sku": "100309259533",
@@ -139,7 +124,7 @@
    "remainNum": 41,
    "totalStock": 100,
    "soldPercent": 59,
-   "bookingCount": 466
+   "bookingCount": 469
   },
   "100215868252": {
    "sku": "100215868252",
@@ -148,10 +133,10 @@
    "listPrice": 89.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩99865件",
+   "stockText": "仅剩99864件",
    "start": "2026-11-18 20:12",
    "startTs": 1795003977000,
-   "remainNum": 99865,
+   "remainNum": 99864,
    "totalStock": 100000,
    "soldPercent": 0,
    "bookingCount": 556
@@ -178,13 +163,13 @@
    "listPrice": 67.1,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩37件",
+   "stockText": "仅剩36件",
    "start": "2026-12-10 20:00",
    "startTs": 1796904000000,
-   "remainNum": 37,
+   "remainNum": 36,
    "totalStock": 38,
-   "soldPercent": 3,
-   "bookingCount": 18
+   "soldPercent": 5,
+   "bookingCount": 20
   },
   "100341612760": {
    "sku": "100341612760",
@@ -199,7 +184,7 @@
    "remainNum": 70,
    "totalStock": 100,
    "soldPercent": 30,
-   "bookingCount": 323
+   "bookingCount": 325
   },
   "100185666589": {
    "sku": "100185666589",
@@ -261,6 +246,36 @@
    "soldPercent": null,
    "bookingCount": 37
   },
+  "100448031490": {
+   "sku": "100448031490",
+   "name": "科德宝蓝肺空调滤+空气滤",
+   "price": 1.11,
+   "listPrice": 110,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-10 20:00",
+   "startTs": 1796904000000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 356
+  },
+  "10211420694162": {
+   "sku": "10211420694162",
+   "name": "兰蔻是我香水10ml",
+   "price": 45.4,
+   "listPrice": 105,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩4件",
+   "start": "2026-12-10 20:00",
+   "startTs": 1796904000000,
+   "remainNum": 4,
+   "totalStock": 10,
+   "soldPercent": 60,
+   "bookingCount": 76
+  },
   "10218997771842": {
    "sku": "10218997771842",
    "name": "飘柔芦荟滋润去屑洗发水80g",
@@ -290,21 +305,6 @@
    "totalStock": 2000,
    "soldPercent": 0,
    "bookingCount": 0
-  },
-  "100448031490": {
-   "sku": "100448031490",
-   "name": "科德宝蓝肺空调滤+空气滤",
-   "price": 1.11,
-   "listPrice": 110,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-10 20:00",
-   "startTs": 1796904000000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 251
   },
   "100454787648": {
    "sku": "100454787648",
