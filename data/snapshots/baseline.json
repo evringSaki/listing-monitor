@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-10 13:30",
+ "capturedAt": "2026-12-10 13:35",
  "count": 38,
  "complete": true,
  "channel": "ssr",
@@ -34,7 +34,7 @@
    "remainNum": 1954,
    "totalStock": 2000,
    "soldPercent": 2,
-   "bookingCount": 379
+   "bookingCount": 380
   },
   "100309259533": {
    "sku": "100309259533",
@@ -94,7 +94,7 @@
    "remainNum": 70,
    "totalStock": 100,
    "soldPercent": 30,
-   "bookingCount": 311
+   "bookingCount": 312
   },
   "100185666589": {
    "sku": "100185666589",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 2448
+   "bookingCount": 2476
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 391
+   "bookingCount": 395
   },
   "100310139606": {
    "sku": "100310139606",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 2010
+   "bookingCount": 2040
   },
   "100448031490": {
    "sku": "100448031490",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 135
+   "bookingCount": 136
   },
   "100454787648": {
    "sku": "100454787648",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 113
+   "bookingCount": 114
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 102
+   "bookingCount": 104
   },
   "100435203032": {
    "sku": "100435203032",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 80
+   "bookingCount": 82
   },
   "100448018842": {
    "sku": "100448018842",
@@ -274,7 +274,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 0
+   "bookingCount": 1
   },
   "100056044153": {
    "sku": "100056044153",
