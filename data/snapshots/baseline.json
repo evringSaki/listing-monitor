@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-10 17:25",
- "count": 40,
+ "capturedAt": "2026-12-10 17:30",
+ "count": 41,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -34,7 +34,7 @@
    "remainNum": 1954,
    "totalStock": 2000,
    "soldPercent": 2,
-   "bookingCount": 386
+   "bookingCount": 388
   },
   "100309259533": {
    "sku": "100309259533",
@@ -43,13 +43,13 @@
    "listPrice": 35.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩42件",
+   "stockText": "仅剩41件",
    "start": "2026-12-02 20:29",
    "startTs": 1796214562000,
-   "remainNum": 42,
+   "remainNum": 41,
    "totalStock": 100,
-   "soldPercent": 58,
-   "bookingCount": 451
+   "soldPercent": 59,
+   "bookingCount": 455
   },
   "100215868252": {
    "sku": "100215868252",
@@ -94,7 +94,7 @@
    "remainNum": 70,
    "totalStock": 100,
    "soldPercent": 30,
-   "bookingCount": 318
+   "bookingCount": 319
   },
   "100185666589": {
    "sku": "100185666589",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 2748
+   "bookingCount": 2801
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 416
+   "bookingCount": 419
   },
   "100310139606": {
    "sku": "100310139606",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 2258
+   "bookingCount": 2289
   },
   "100076134649": {
    "sku": "100076134649",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 8
+   "bookingCount": 10
   },
   "100448031490": {
    "sku": "100448031490",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 211
+   "bookingCount": 215
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 153
+   "bookingCount": 156
   },
   "100454787648": {
    "sku": "100454787648",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 133
+   "bookingCount": 135
   },
   "100173633877": {
    "sku": "100173633877",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 11
+   "bookingCount": 12
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -229,7 +229,22 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 115
+   "bookingCount": 118
+  },
+  "100289637302": {
+   "sku": "100289637302",
+   "name": "【京东专属】粉色水光粉膏",
+   "price": 64.5,
+   "listPrice": 147,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-10 20:00",
+   "startTs": 1796904000000,
+   "remainNum": null,
+   "totalStock": 36,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "100435203032": {
    "sku": "100435203032",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 93
+   "bookingCount": 94
   },
   "100448018842": {
    "sku": "100448018842",
@@ -259,7 +274,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 85
+   "bookingCount": 86
   },
   "100061708063": {
    "sku": "100061708063",
