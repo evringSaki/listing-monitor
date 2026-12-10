@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-11 01:50",
+ "capturedAt": "2026-12-11 01:55",
  "count": 52,
  "complete": true,
  "channel": "ssr",
@@ -50,6 +50,21 @@
    "totalStock": 100000,
    "soldPercent": 0,
    "bookingCount": 562
+  },
+  "100153293659": {
+   "sku": "100153293659",
+   "name": "京觅 有机胡萝卜 4.5斤",
+   "price": 16.4,
+   "listPrice": 33.38,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩16件",
+   "start": "2026-12-08 09:18",
+   "startTs": 1796692714000,
+   "remainNum": 16,
+   "totalStock": 30,
+   "soldPercent": 47,
+   "bookingCount": 0
   },
   "100341612760": {
    "sku": "100341612760",
@@ -275,21 +290,6 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 66
-  },
-  "100153293659": {
-   "sku": "100153293659",
-   "name": "京觅 有机胡萝卜 4.5斤",
-   "price": 16.4,
-   "listPrice": 33.38,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩16件",
-   "start": "2026-12-08 09:18",
-   "startTs": 1796692714000,
-   "remainNum": 16,
-   "totalStock": 30,
-   "soldPercent": 47,
-   "bookingCount": 0
   },
   "100173633877": {
    "sku": "100173633877",
