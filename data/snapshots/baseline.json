@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-10 12:05",
- "count": 37,
+ "capturedAt": "2026-12-10 12:10",
+ "count": 38,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -49,7 +49,7 @@
    "remainNum": 44,
    "totalStock": 100,
    "soldPercent": 56,
-   "bookingCount": 436
+   "bookingCount": 440
   },
   "100215868252": {
    "sku": "100215868252",
@@ -58,10 +58,10 @@
    "listPrice": 89.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩99874件",
+   "stockText": "仅剩99873件",
    "start": "2026-11-18 20:12",
    "startTs": 1795003977000,
-   "remainNum": 99874,
+   "remainNum": 99873,
    "totalStock": 100000,
    "soldPercent": 0,
    "bookingCount": 539
@@ -94,7 +94,7 @@
    "remainNum": 71,
    "totalStock": 100,
    "soldPercent": 29,
-   "bookingCount": 309
+   "bookingCount": 310
   },
   "100185666589": {
    "sku": "100185666589",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 2378
+   "bookingCount": 2403
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 383
+   "bookingCount": 388
   },
   "100310139606": {
    "sku": "100310139606",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1918
+   "bookingCount": 1959
   },
   "100448031490": {
    "sku": "100448031490",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 180
+   "bookingCount": 183
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 131
+   "bookingCount": 133
   },
   "100454787648": {
    "sku": "100454787648",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 106
+   "bookingCount": 110
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 100
+   "bookingCount": 101
   },
   "100435203032": {
    "sku": "100435203032",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 78
+   "bookingCount": 79
   },
   "100448018842": {
    "sku": "100448018842",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 70
+   "bookingCount": 73
   },
   "100061708063": {
    "sku": "100061708063",
@@ -251,6 +251,21 @@
    "name": "车用融雪除冰剂2瓶300ML带喷头",
    "price": 8.89,
    "listPrice": 17.44,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-10 20:00",
+   "startTs": 1796904000000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "10031119943335": {
+   "sku": "10031119943335",
+   "name": "窝小芽 儿童非油炸方便面 10袋",
+   "price": 15,
+   "listPrice": 33.92,
    "status": "upcoming",
    "statusText": "20:00开抢",
    "stockText": "未开抢",
