@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-11 20:55",
+ "capturedAt": "2026-12-11 21:00",
  "count": 57,
  "complete": true,
  "channel": "ssr",
@@ -13,13 +13,13 @@
    "listPrice": 664,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩11件",
+   "stockText": "仅剩9件",
    "start": "2026-12-11 20:00",
    "startTs": 1796990400000,
-   "remainNum": 11,
+   "remainNum": 9,
    "totalStock": 12,
-   "soldPercent": 8,
-   "bookingCount": 29
+   "soldPercent": 25,
+   "bookingCount": 35
   },
   "10215603676986": {
    "sku": "10215603676986",
@@ -28,10 +28,10 @@
    "listPrice": 6.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩840件",
+   "stockText": "仅剩841件",
    "start": "2026-12-11 08:56",
    "startTs": 1796950560000,
-   "remainNum": 840,
+   "remainNum": 841,
    "totalStock": 1000,
    "soldPercent": 16,
    "bookingCount": 0
@@ -43,13 +43,13 @@
    "listPrice": 29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩20件",
+   "stockText": "仅剩19件",
    "start": "2026-12-11 20:00",
    "startTs": 1796990400000,
-   "remainNum": 20,
+   "remainNum": 19,
    "totalStock": 30,
-   "soldPercent": 33,
-   "bookingCount": 88
+   "soldPercent": 37,
+   "bookingCount": 96
   },
   "100276869664": {
    "sku": "100276869664",
@@ -64,7 +64,7 @@
    "remainNum": 20,
    "totalStock": 20,
    "soldPercent": 0,
-   "bookingCount": 43
+   "bookingCount": 48
   },
   "100141691456": {
    "sku": "100141691456",
@@ -81,21 +81,6 @@
    "soldPercent": 3,
    "bookingCount": 484
   },
-  "100027122995": {
-   "sku": "100027122995",
-   "name": "保罗史密斯男士商务短袖Polo衫",
-   "price": 99,
-   "listPrice": 464,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩15件",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": 15,
-   "totalStock": 35,
-   "soldPercent": 57,
-   "bookingCount": 74
-  },
   "100309259533": {
    "sku": "100309259533",
    "name": "麦田与你无糖全麦饼干880g",
@@ -103,13 +88,13 @@
    "listPrice": 35.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩35件",
+   "stockText": "仅剩34件",
    "start": "2026-12-02 20:29",
    "startTs": 1796214562000,
-   "remainNum": 35,
+   "remainNum": 34,
    "totalStock": 100,
-   "soldPercent": 65,
-   "bookingCount": 525
+   "soldPercent": 66,
+   "bookingCount": 526
   },
   "10217628742744": {
    "sku": "10217628742744",
@@ -124,7 +109,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 16
+   "bookingCount": 22
   },
   "100215868252": {
    "sku": "100215868252",
@@ -139,7 +124,7 @@
    "remainNum": 99857,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 584
+   "bookingCount": 586
   },
   "100153293659": {
    "sku": "100153293659",
@@ -163,13 +148,13 @@
    "listPrice": 33.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩67件",
+   "stockText": "仅剩66件",
    "start": "2026-12-02 20:28",
    "startTs": 1796214509000,
-   "remainNum": 67,
+   "remainNum": 66,
    "totalStock": 100,
-   "soldPercent": 33,
-   "bookingCount": 361
+   "soldPercent": 34,
+   "bookingCount": 362
   },
   "100216432406": {
    "sku": "100216432406",
@@ -290,6 +275,21 @@
    "totalStock": 20,
    "soldPercent": 95,
    "bookingCount": 480
+  },
+  "100027122995": {
+   "sku": "100027122995",
+   "name": "保罗史密斯男士商务短袖Polo衫",
+   "price": 99,
+   "listPrice": 464,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩15件",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": 15,
+   "totalStock": 35,
+   "soldPercent": 57,
+   "bookingCount": 74
   },
   "10223615453729": {
    "sku": "10223615453729",
