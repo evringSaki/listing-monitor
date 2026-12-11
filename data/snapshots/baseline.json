@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-11 09:10",
+ "capturedAt": "2026-12-11 09:15",
  "count": 52,
  "complete": true,
  "channel": "ssr",
@@ -28,12 +28,12 @@
    "listPrice": 35.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩39件",
+   "stockText": "仅剩38件",
    "start": "2026-12-02 20:29",
    "startTs": 1796214562000,
-   "remainNum": 39,
+   "remainNum": 38,
    "totalStock": 100,
-   "soldPercent": 61,
+   "soldPercent": 62,
    "bookingCount": 498
   },
   "100215868252": {
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 2000,
    "soldPercent": null,
-   "bookingCount": 1639
+   "bookingCount": 1667
   },
   "100113242657": {
    "sku": "100113242657",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 243
+   "bookingCount": 249
   },
   "100276178242": {
    "sku": "100276178242",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1304
+   "bookingCount": 1320
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -169,67 +169,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 83
-  },
-  "100344633945": {
-   "sku": "100344633945",
-   "name": "曼牌空气滤 大众丰田本田",
-   "price": 1.11,
-   "listPrice": 63.92,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 150
-  },
-  "100448031970": {
-   "sku": "100448031970",
-   "name": "科德宝蓝肺空调滤+空气滤",
-   "price": 1.11,
-   "listPrice": 155,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 74
-  },
-  "10223615453729": {
-   "sku": "10223615453729",
-   "name": "潘婷雪松玫瑰香2ml+山茶香2ml",
-   "price": 1,
-   "listPrice": 19.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 70
-  },
-  "100435203032": {
-   "sku": "100435203032",
-   "name": "茅台2026年 飞天 酱香型白酒 53度 500ml 单瓶装【名酒鉴真】",
-   "price": 1639,
-   "listPrice": 1999,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 43
+   "bookingCount": 86
   },
   "100312579922": {
    "sku": "100312579922",
@@ -244,7 +184,67 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
+   "bookingCount": 155
+  },
+  "10223615453729": {
+   "sku": "10223615453729",
+   "name": "潘婷雪松玫瑰香2ml+山茶香2ml",
+   "price": 1,
+   "listPrice": 19.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 71
+  },
+  "100344633945": {
+   "sku": "100344633945",
+   "name": "曼牌空气滤 大众丰田本田",
+   "price": 1.11,
+   "listPrice": 63.92,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
    "bookingCount": 153
+  },
+  "100448031970": {
+   "sku": "100448031970",
+   "name": "科德宝蓝肺空调滤+空气滤",
+   "price": 1.11,
+   "listPrice": 155,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 76
+  },
+  "100435203032": {
+   "sku": "100435203032",
+   "name": "茅台2026年 飞天 酱香型白酒 53度 500ml 单瓶装【名酒鉴真】",
+   "price": 1639,
+   "listPrice": 1999,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 44
   },
   "100056875074": {
    "sku": "100056875074",
@@ -259,7 +259,7 @@
    "remainNum": null,
    "totalStock": 12,
    "soldPercent": null,
-   "bookingCount": 12
+   "bookingCount": 13
   },
   "100448018312": {
    "sku": "100448018312",
@@ -274,7 +274,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 77
+   "bookingCount": 78
   },
   "100247227411": {
    "sku": "100247227411",
