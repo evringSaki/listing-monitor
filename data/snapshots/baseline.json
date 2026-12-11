@@ -1,11 +1,26 @@
 {
  "version": 1,
- "capturedAt": "2026-12-11 09:35",
+ "capturedAt": "2026-12-11 09:40",
  "count": 52,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
+  "10215603676986": {
+   "sku": "10215603676986",
+   "name": "黄金手机贴送妈妈",
+   "price": 0.88,
+   "listPrice": 6.8,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩997件",
+   "start": "2026-12-11 08:56",
+   "startTs": 1796950560000,
+   "remainNum": 997,
+   "totalStock": 1000,
+   "soldPercent": 0,
+   "bookingCount": 0
+  },
   "100141691456": {
    "sku": "100141691456",
    "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
@@ -13,13 +28,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1945件",
+   "stockText": "仅剩1944件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1945,
+   "remainNum": 1944,
    "totalStock": 2000,
    "soldPercent": 3,
-   "bookingCount": 437
+   "bookingCount": 439
   },
   "100309259533": {
    "sku": "100309259533",
@@ -34,7 +49,7 @@
    "remainNum": 38,
    "totalStock": 100,
    "soldPercent": 62,
-   "bookingCount": 498
+   "bookingCount": 499
   },
   "100215868252": {
    "sku": "100215868252",
@@ -94,7 +109,7 @@
    "remainNum": null,
    "totalStock": 2000,
    "soldPercent": null,
-   "bookingCount": 1668
+   "bookingCount": 1707
   },
   "100113242657": {
    "sku": "100113242657",
@@ -109,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 249
+   "bookingCount": 251
   },
   "100276178242": {
    "sku": "100276178242",
@@ -154,7 +169,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1320
+   "bookingCount": 1335
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -184,7 +199,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 155
+   "bookingCount": 161
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -229,7 +244,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 76
+   "bookingCount": 77
   },
   "100435203032": {
    "sku": "100435203032",
@@ -440,21 +455,6 @@
    "totalStock": 10,
    "soldPercent": 60,
    "bookingCount": 76
-  },
-  "10215603676986": {
-   "sku": "10215603676986",
-   "name": "黄金手机贴送妈妈",
-   "price": 0.99,
-   "listPrice": 6.8,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1992件",
-   "start": "2026-12-10 18:00",
-   "startTs": 1796896820000,
-   "remainNum": 1992,
-   "totalStock": 2000,
-   "soldPercent": 0,
-   "bookingCount": 0
   },
   "100454787648": {
    "sku": "100454787648",
