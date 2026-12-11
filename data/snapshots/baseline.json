@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-11 19:45",
+ "capturedAt": "2026-12-11 19:50",
  "count": 53,
  "complete": true,
  "channel": "ssr",
@@ -13,12 +13,12 @@
    "listPrice": 6.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩926件",
+   "stockText": "仅剩924件",
    "start": "2026-12-11 08:56",
    "startTs": 1796950560000,
-   "remainNum": 926,
+   "remainNum": 924,
    "totalStock": 1000,
-   "soldPercent": 7,
+   "soldPercent": 8,
    "bookingCount": 0
   },
   "100141691456": {
@@ -34,7 +34,7 @@
    "remainNum": 1939,
    "totalStock": 2000,
    "soldPercent": 3,
-   "bookingCount": 475
+   "bookingCount": 477
   },
   "100309259533": {
    "sku": "100309259533",
@@ -49,7 +49,7 @@
    "remainNum": 36,
    "totalStock": 100,
    "soldPercent": 64,
-   "bookingCount": 520
+   "bookingCount": 521
   },
   "100215868252": {
    "sku": "100215868252",
@@ -64,7 +64,7 @@
    "remainNum": 99857,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 577
+   "bookingCount": 578
   },
   "100153293659": {
    "sku": "100153293659",
@@ -94,7 +94,7 @@
    "remainNum": 67,
    "totalStock": 100,
    "soldPercent": 33,
-   "bookingCount": 356
+   "bookingCount": 357
   },
   "100185666589": {
    "sku": "100185666589",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 2000,
    "soldPercent": null,
-   "bookingCount": 2826
+   "bookingCount": 3415
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 343
+   "bookingCount": 350
   },
   "100276178242": {
    "sku": "100276178242",
@@ -169,7 +169,112 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1910
+   "bookingCount": 2023
+  },
+  "10218997771842": {
+   "sku": "10218997771842",
+   "name": "飘柔芦荟滋润去屑洗发水80g",
+   "price": 1,
+   "listPrice": 12.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 20,
+   "soldPercent": null,
+   "bookingCount": 152
+  },
+  "100312579922": {
+   "sku": "100312579922",
+   "name": "蒂佳婷积雪草密集修护精华30ml",
+   "price": 6.9,
+   "listPrice": 268,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 20,
+   "soldPercent": null,
+   "bookingCount": 284
+  },
+  "10223615453729": {
+   "sku": "10223615453729",
+   "name": "潘婷雪松玫瑰香2ml+山茶香2ml",
+   "price": 1,
+   "listPrice": 19.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 109
+  },
+  "100344633945": {
+   "sku": "100344633945",
+   "name": "曼牌空气滤 大众丰田本田",
+   "price": 1.11,
+   "listPrice": 63.92,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 258
+  },
+  "100317991541": {
+   "sku": "100317991541",
+   "name": "【重磅新品】防晒水散粉8g",
+   "price": 1,
+   "listPrice": 88.11,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 164
+  },
+  "100448031970": {
+   "sku": "100448031970",
+   "name": "科德宝蓝肺空调滤+空气滤",
+   "price": 1.11,
+   "listPrice": 155,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 115
+  },
+  "100435203032": {
+   "sku": "100435203032",
+   "name": "茅台2026年 飞天 酱香型白酒 53度 500ml 单瓶装【名酒鉴真】",
+   "price": 1639,
+   "listPrice": 1999,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 89
   },
   "100247227411": {
    "sku": "100247227411",
@@ -185,111 +290,6 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 23
-  },
-  "10218997771842": {
-   "sku": "10218997771842",
-   "name": "飘柔芦荟滋润去屑洗发水80g",
-   "price": 1,
-   "listPrice": 12.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 20,
-   "soldPercent": null,
-   "bookingCount": 142
-  },
-  "100312579922": {
-   "sku": "100312579922",
-   "name": "蒂佳婷积雪草密集修护精华30ml",
-   "price": 6.9,
-   "listPrice": 268,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 20,
-   "soldPercent": null,
-   "bookingCount": 248
-  },
-  "10223615453729": {
-   "sku": "10223615453729",
-   "name": "潘婷雪松玫瑰香2ml+山茶香2ml",
-   "price": 1,
-   "listPrice": 19.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 101
-  },
-  "100344633945": {
-   "sku": "100344633945",
-   "name": "曼牌空气滤 大众丰田本田",
-   "price": 1.11,
-   "listPrice": 63.92,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 232
-  },
-  "100317991541": {
-   "sku": "100317991541",
-   "name": "【重磅新品】防晒水散粉8g",
-   "price": 1,
-   "listPrice": 88.11,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 102
-  },
-  "100448031970": {
-   "sku": "100448031970",
-   "name": "科德宝蓝肺空调滤+空气滤",
-   "price": 1.11,
-   "listPrice": 155,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 109
-  },
-  "100435203032": {
-   "sku": "100435203032",
-   "name": "茅台2026年 飞天 酱香型白酒 53度 500ml 单瓶装【名酒鉴真】",
-   "price": 1639,
-   "listPrice": 1999,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 69
   },
   "100056875074": {
    "sku": "100056875074",
