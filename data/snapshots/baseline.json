@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-12 04:00",
+ "capturedAt": "2026-12-12 04:05",
  "count": 64,
  "complete": true,
  "channel": "ssr",
@@ -34,7 +34,7 @@
    "remainNum": 1935,
    "totalStock": 2000,
    "soldPercent": 3,
-   "bookingCount": 504
+   "bookingCount": 505
   },
   "100309259533": {
    "sku": "100309259533",
@@ -49,7 +49,7 @@
    "remainNum": 33,
    "totalStock": 100,
    "soldPercent": 67,
-   "bookingCount": 544
+   "bookingCount": 547
   },
   "100215868252": {
    "sku": "100215868252",
@@ -73,12 +73,12 @@
    "listPrice": 33.38,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩14件",
+   "stockText": "仅剩13件",
    "start": "2026-12-08 09:18",
    "startTs": 1796692714000,
-   "remainNum": 14,
+   "remainNum": 13,
    "totalStock": 30,
-   "soldPercent": 53,
+   "soldPercent": 57,
    "bookingCount": 0
   },
   "10215603676986": {
@@ -109,7 +109,7 @@
    "remainNum": 66,
    "totalStock": 100,
    "soldPercent": 34,
-   "bookingCount": 378
+   "bookingCount": 380
   },
   "100234312431": {
    "sku": "100234312431",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 83
+   "bookingCount": 85
   },
   "100185666589": {
    "sku": "100185666589",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 1164
+   "bookingCount": 1180
   },
   "100113242657": {
    "sku": "100113242657",
@@ -160,7 +160,7 @@
    "sku": "100216432406",
    "name": "拜灭士呋虫胺泡沫杀虫剂150ml",
    "price": 9.9,
-   "listPrice": 9.9,
+   "listPrice": 19.9,
    "status": "upcoming",
    "statusText": "20:00开抢",
    "stockText": "未开抢",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 838
+   "bookingCount": 843
   },
   "100339744435": {
    "sku": "100339744435",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 140
+   "bookingCount": 141
   },
   "100339000627": {
    "sku": "100339000627",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 195
+   "bookingCount": 203
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 42
+   "bookingCount": 43
   },
   "100435203032": {
    "sku": "100435203032",
@@ -289,7 +289,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 34
+   "bookingCount": 35
   },
   "100056875074": {
    "sku": "100056875074",
