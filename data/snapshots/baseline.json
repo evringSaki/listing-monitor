@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-11 20:05",
+ "capturedAt": "2026-12-11 20:10",
  "count": 53,
  "complete": true,
  "channel": "ssr",
@@ -13,10 +13,10 @@
    "listPrice": 6.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩924件",
+   "stockText": "仅剩923件",
    "start": "2026-12-11 08:56",
    "startTs": 1796950560000,
-   "remainNum": 924,
+   "remainNum": 923,
    "totalStock": 1000,
    "soldPercent": 8,
    "bookingCount": 0
@@ -49,7 +49,7 @@
    "remainNum": 36,
    "totalStock": 100,
    "soldPercent": 64,
-   "bookingCount": 521
+   "bookingCount": 522
   },
   "100215868252": {
    "sku": "100215868252",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 2000,
    "soldPercent": null,
-   "bookingCount": 3415
+   "bookingCount": 3463
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 350
+   "bookingCount": 353
   },
   "100276178242": {
    "sku": "100276178242",
@@ -169,7 +169,22 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 2023
+   "bookingCount": 2035
+  },
+  "100247227411": {
+   "sku": "100247227411",
+   "name": "【颜值百搭】德施曼U3F",
+   "price": 803,
+   "listPrice": 1839,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-11 20:00",
+   "startTs": 1796990400000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 25
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -184,7 +199,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 152
+   "bookingCount": 154
   },
   "100312579922": {
    "sku": "100312579922",
@@ -199,7 +214,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 284
+   "bookingCount": 288
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -229,7 +244,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 258
+   "bookingCount": 262
   },
   "100317991541": {
    "sku": "100317991541",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 164
+   "bookingCount": 167
   },
   "100448031970": {
    "sku": "100448031970",
@@ -259,7 +274,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 115
+   "bookingCount": 119
   },
   "100435203032": {
    "sku": "100435203032",
@@ -275,21 +290,6 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 89
-  },
-  "100247227411": {
-   "sku": "100247227411",
-   "name": "【颜值百搭】德施曼U3F",
-   "price": 803,
-   "listPrice": 1839,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-11 20:00",
-   "startTs": 1796990400000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 23
   },
   "100056875074": {
    "sku": "100056875074",
