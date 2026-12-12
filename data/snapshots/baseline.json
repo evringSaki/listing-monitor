@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-12 21:30",
+ "capturedAt": "2026-12-12 21:35",
  "count": 66,
  "complete": true,
  "channel": "ssr",
@@ -28,28 +28,13 @@
    "listPrice": 33.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩95件",
+   "stockText": "仅剩94件",
    "start": "2026-12-12 20:00",
    "startTs": 1797076800000,
-   "remainNum": 95,
+   "remainNum": 94,
    "totalStock": 100,
-   "soldPercent": 5,
+   "soldPercent": 6,
    "bookingCount": 0
-  },
-  "100056044151": {
-   "sku": "100056044151",
-   "name": "Paul Smith短袖Polo衫七夕礼物",
-   "price": 99,
-   "listPrice": 454.42,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩12件",
-   "start": "2026-12-12 20:00",
-   "startTs": 1797076800000,
-   "remainNum": 12,
-   "totalStock": 32,
-   "soldPercent": 63,
-   "bookingCount": 73
   },
   "100141691456": {
    "sku": "100141691456",
@@ -58,13 +43,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1922件",
+   "stockText": "仅剩1921件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1922,
+   "remainNum": 1921,
    "totalStock": 2000,
    "soldPercent": 4,
-   "bookingCount": 556
+   "bookingCount": 559
   },
   "100309259533": {
    "sku": "100309259533",
@@ -79,7 +64,7 @@
    "remainNum": 25,
    "totalStock": 100,
    "soldPercent": 75,
-   "bookingCount": 604
+   "bookingCount": 608
   },
   "100215868252": {
    "sku": "100215868252",
@@ -88,10 +73,10 @@
    "listPrice": 89.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩99848件",
+   "stockText": "仅剩99847件",
    "start": "2026-11-18 20:12",
    "startTs": 1795003977000,
-   "remainNum": 99848,
+   "remainNum": 99847,
    "totalStock": 100000,
    "soldPercent": 0,
    "bookingCount": 620
@@ -118,12 +103,12 @@
    "listPrice": 6.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩739件",
+   "stockText": "仅剩734件",
    "start": "2026-12-11 08:56",
    "startTs": 1796950560000,
-   "remainNum": 739,
+   "remainNum": 734,
    "totalStock": 1000,
-   "soldPercent": 26,
+   "soldPercent": 27,
    "bookingCount": 0
   },
   "100341612760": {
@@ -139,7 +124,7 @@
    "remainNum": 63,
    "totalStock": 100,
    "soldPercent": 37,
-   "bookingCount": 415
+   "bookingCount": 416
   },
   "100234312431": {
    "sku": "100234312431",
@@ -290,6 +275,21 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 132
+  },
+  "100056044151": {
+   "sku": "100056044151",
+   "name": "Paul Smith短袖Polo衫七夕礼物",
+   "price": 99,
+   "listPrice": 454.42,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩12件",
+   "start": "2026-12-12 20:00",
+   "startTs": 1797076800000,
+   "remainNum": 12,
+   "totalStock": 32,
+   "soldPercent": 63,
+   "bookingCount": 73
   },
   "100448031676": {
    "sku": "100448031676",
