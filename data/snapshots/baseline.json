@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-12 08:55",
- "count": 64,
+ "capturedAt": "2026-12-12 09:01",
+ "count": 65,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -275,6 +275,21 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 56
+  },
+  "100193106175": {
+   "sku": "100193106175",
+   "name": "恒洁智能马桶云卫士G20Max",
+   "price": 1,
+   "listPrice": 2821,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-12 20:00",
+   "startTs": 1797076800000,
+   "remainNum": null,
+   "totalStock": 4,
+   "soldPercent": null,
+   "bookingCount": 17
   },
   "100448031676": {
    "sku": "100448031676",
