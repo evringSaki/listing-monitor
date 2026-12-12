@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-12 09:10",
+ "capturedAt": "2026-12-12 09:15",
  "count": 65,
  "complete": true,
  "channel": "ssr",
@@ -19,7 +19,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 137
+   "bookingCount": 142
   },
   "100141691456": {
    "sku": "100141691456",
@@ -28,13 +28,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1934件",
+   "stockText": "仅剩1933件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1934,
+   "remainNum": 1933,
    "totalStock": 2000,
    "soldPercent": 3,
-   "bookingCount": 514
+   "bookingCount": 516
   },
   "100309259533": {
    "sku": "100309259533",
@@ -49,7 +49,7 @@
    "remainNum": 33,
    "totalStock": 100,
    "soldPercent": 67,
-   "bookingCount": 559
+   "bookingCount": 560
   },
   "100215868252": {
    "sku": "100215868252",
@@ -64,7 +64,7 @@
    "remainNum": 99855,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 595
+   "bookingCount": 596
   },
   "100153293659": {
    "sku": "100153293659",
@@ -88,12 +88,12 @@
    "listPrice": 6.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩790件",
+   "stockText": "仅剩821件",
    "start": "2026-12-11 08:56",
    "startTs": 1796950560000,
-   "remainNum": 790,
+   "remainNum": 821,
    "totalStock": 1000,
-   "soldPercent": 21,
+   "soldPercent": 18,
    "bookingCount": 0
   },
   "100341612760": {
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 103
+   "bookingCount": 104
   },
   "100185666589": {
    "sku": "100185666589",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 1275
+   "bookingCount": 1301
   },
   "100113242657": {
    "sku": "100113242657",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 161
+   "bookingCount": 164
   },
   "100216432406": {
    "sku": "100216432406",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 937
+   "bookingCount": 953
   },
   "100339744435": {
    "sku": "100339744435",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 152
+   "bookingCount": 156
   },
   "100339000627": {
    "sku": "100339000627",
@@ -216,21 +216,6 @@
    "soldPercent": null,
    "bookingCount": 0
   },
-  "100180855755": {
-   "sku": "100180855755",
-   "name": "【清透防晒】蒂洛薇幻彩防晒气垫",
-   "price": 1,
-   "listPrice": 180.2,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-12 20:00",
-   "startTs": 1797076800000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 237
-  },
   "10223615453729": {
    "sku": "10223615453729",
    "name": "潘婷雪松玫瑰香2ml+山茶香2ml",
@@ -244,7 +229,22 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 49
+   "bookingCount": 51
+  },
+  "100180855755": {
+   "sku": "100180855755",
+   "name": "【清透防晒】蒂洛薇幻彩防晒气垫",
+   "price": 1,
+   "listPrice": 180.2,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-12 20:00",
+   "startTs": 1797076800000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 240
   },
   "100435203032": {
    "sku": "100435203032",
@@ -259,7 +259,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 58
+   "bookingCount": 61
   },
   "100448031772": {
    "sku": "100448031772",
@@ -274,7 +274,22 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 56
+   "bookingCount": 58
+  },
+  "100448031676": {
+   "sku": "100448031676",
+   "name": "科德宝蓝肺空调滤+空气滤",
+   "price": 1.11,
+   "listPrice": 233,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-12 20:00",
+   "startTs": 1797076800000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 41
   },
   "100193106175": {
    "sku": "100193106175",
@@ -290,21 +305,6 @@
    "totalStock": 4,
    "soldPercent": null,
    "bookingCount": 17
-  },
-  "100448031676": {
-   "sku": "100448031676",
-   "name": "科德宝蓝肺空调滤+空气滤",
-   "price": 1.11,
-   "listPrice": 233,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-12 20:00",
-   "startTs": 1797076800000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 39
   },
   "100056875074": {
    "sku": "100056875074",
