@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-12 20:55",
- "count": 65,
+ "capturedAt": "2026-12-12 21:00",
+ "count": 66,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -36,6 +36,21 @@
    "soldPercent": 5,
    "bookingCount": 0
   },
+  "100056044151": {
+   "sku": "100056044151",
+   "name": "Paul Smith短袖Polo衫七夕礼物",
+   "price": 99,
+   "listPrice": 454.42,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩12件",
+   "start": "2026-12-12 20:00",
+   "startTs": 1797076800000,
+   "remainNum": 12,
+   "totalStock": 32,
+   "soldPercent": 63,
+   "bookingCount": 73
+  },
   "100141691456": {
    "sku": "100141691456",
    "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
@@ -43,10 +58,10 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1923件",
+   "stockText": "仅剩1922件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1923,
+   "remainNum": 1922,
    "totalStock": 2000,
    "soldPercent": 4,
    "bookingCount": 556
@@ -58,13 +73,13 @@
    "listPrice": 35.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩26件",
+   "stockText": "仅剩25件",
    "start": "2026-12-02 20:29",
    "startTs": 1796214562000,
-   "remainNum": 26,
+   "remainNum": 25,
    "totalStock": 100,
-   "soldPercent": 74,
-   "bookingCount": 603
+   "soldPercent": 75,
+   "bookingCount": 604
   },
   "100215868252": {
    "sku": "100215868252",
@@ -73,10 +88,10 @@
    "listPrice": 89.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩99849件",
+   "stockText": "仅剩99848件",
    "start": "2026-11-18 20:12",
    "startTs": 1795003977000,
-   "remainNum": 99849,
+   "remainNum": 99848,
    "totalStock": 100000,
    "soldPercent": 0,
    "bookingCount": 620
@@ -103,12 +118,12 @@
    "listPrice": 6.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩746件",
+   "stockText": "仅剩739件",
    "start": "2026-12-11 08:56",
    "startTs": 1796950560000,
-   "remainNum": 746,
+   "remainNum": 739,
    "totalStock": 1000,
-   "soldPercent": 25,
+   "soldPercent": 26,
    "bookingCount": 0
   },
   "100341612760": {
@@ -124,7 +139,7 @@
    "remainNum": 63,
    "totalStock": 100,
    "soldPercent": 37,
-   "bookingCount": 411
+   "bookingCount": 415
   },
   "100234312431": {
    "sku": "100234312431",
@@ -151,10 +166,10 @@
    "stockText": "已售罄",
    "start": "2026-12-12 20:00",
    "startTs": 1797076800000,
-   "remainNum": 6,
+   "remainNum": 7,
    "totalStock": 1000,
    "soldPercent": 99,
-   "bookingCount": 5694
+   "bookingCount": 5695
   },
   "100310139606": {
    "sku": "100310139606",
@@ -169,7 +184,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 2091
+   "bookingCount": 2092
   },
   "100339744435": {
    "sku": "100339744435",
@@ -214,7 +229,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 329
+   "bookingCount": 330
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -259,7 +274,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 149
+   "bookingCount": 150
   },
   "100448031772": {
    "sku": "100448031772",
