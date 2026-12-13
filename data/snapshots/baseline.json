@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-13 14:55",
+ "capturedAt": "2026-12-13 15:00",
  "count": 14,
  "complete": true,
  "channel": "ssr",
@@ -34,7 +34,7 @@
    "remainNum": 17,
    "totalStock": 100,
    "soldPercent": 83,
-   "bookingCount": 656
+   "bookingCount": 658
   },
   "100215868252": {
    "sku": "100215868252",
@@ -49,7 +49,7 @@
    "remainNum": 99838,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 630
+   "bookingCount": 632
   },
   "100153293659": {
    "sku": "100153293659",
@@ -73,10 +73,10 @@
    "listPrice": 6.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩663件",
+   "stockText": "仅剩661件",
    "start": "2026-12-11 08:56",
    "startTs": 1796950560000,
-   "remainNum": 663,
+   "remainNum": 661,
    "totalStock": 1000,
    "soldPercent": 34,
    "bookingCount": 0
@@ -94,7 +94,7 @@
    "remainNum": 57,
    "totalStock": 100,
    "soldPercent": 43,
-   "bookingCount": 447
+   "bookingCount": 448
   },
   "100234312431": {
    "sku": "100234312431",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 185
+   "bookingCount": 194
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 319
+   "bookingCount": 324
   },
   "100216432406": {
    "sku": "100216432406",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1525
+   "bookingCount": 1572
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 97
+   "bookingCount": 98
   },
   "100435203032": {
    "sku": "100435203032",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 15,
    "soldPercent": null,
-   "bookingCount": 18
+   "bookingCount": 19
   },
   "100352878917": {
    "sku": "100352878917",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 10000,
    "soldPercent": null,
-   "bookingCount": 903
+   "bookingCount": 936
   }
  }
 }
