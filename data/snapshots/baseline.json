@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-14 00:30",
- "count": 14,
+ "capturedAt": "2026-12-14 00:35",
+ "count": 12,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -185,36 +185,6 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 17
-  },
-  "100061708069": {
-   "sku": "100061708069",
-   "name": "保罗史密斯（Paul Smith） PS男士斑马连帽外套[圣诞礼物]",
-   "price": 299,
-   "listPrice": 664,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-13 20:00",
-   "startTs": 1797163200000,
-   "remainNum": 13,
-   "totalStock": 15,
-   "soldPercent": 13,
-   "bookingCount": 79
-  },
-  "100352878917": {
-   "sku": "100352878917",
-   "name": "黄金搭档富铁软糖补养气血含维生素c铁元素营养品1盒",
-   "price": 0.1,
-   "listPrice": 9.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-13 20:00",
-   "startTs": 1797163200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 13244
   }
  }
 }
