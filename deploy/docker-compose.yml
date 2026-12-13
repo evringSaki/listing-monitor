@@ -1,0 +1,28 @@
+services:
+  listing-monitor:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: listing-monitor:latest
+    container_name: listing-monitor
+    restart: always
+    environment:
+      TZ: Asia/Shanghai
+      PUSH_INTERVAL: "5"
+      # 推送通道：wecom / feishu / dingtalk / bark / serverchan / pushplus / telegram / generic
+      NOTIFY_CHANNEL: "${NOTIFY_CHANNEL:-pushplus}"
+      NOTIFY_URL: "${NOTIFY_URL:-}"
+      NOTIFY_TOKEN: "${NOTIFY_TOKEN:-}"
+      NOTIFY_MODE: "${NOTIFY_MODE:-new}"   # new=只推上新；change=含下架/变动；always=每轮
+      # 显示文案与源码解耦：在 .env 里配置，源码保持中性
+      NOTIFY_SUBJECT: "${NOTIFY_SUBJECT:-}"
+      NOTIFY_TITLE: "${NOTIFY_TITLE:-}"
+      ACTIVITY_NAME: "${ACTIVITY_NAME:-}"
+      # 无需登录 Cookie：由容器内浏览器通道补齐完整列表
+    volumes:
+      - ../data:/app/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"

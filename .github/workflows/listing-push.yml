@@ -1,0 +1,58 @@
+name: listing-monitor
+
+on:
+  # 由 cron-job.org 每 5 分钟 POST 触发（GitHub 自带 schedule 不精准，会延迟几十分钟）
+  workflow_dispatch: {}
+
+permissions:
+  contents: write         # 允许提交基线文件，实现跨运行持久化
+
+concurrency:
+  group: listing-monitor
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install deps
+        run: npm ci || npm install
+
+      - name: Crawl & push (SSR only, no browser)
+        env:
+          NOTIFY_CHANNEL: ${{ secrets.NOTIFY_CHANNEL }}
+          NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
+          NOTIFY_URL: ${{ secrets.NOTIFY_URL }}
+          NOTIFY_MODE: new
+          NOTIFY_SUBJECT: "\u52a0\u500d\u8865"
+        run: node src/cli.js --push --notify "$NOTIFY_CHANNEL" --notify-token "$NOTIFY_TOKEN"
+
+      - name: Persist baseline (so next run can diff)
+        if: always()
+        run: |
+          mkdir -p data/snapshots
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f data/snapshots/baseline.json
+          if git diff --cached --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git commit -m "chore: update baseline $(date -u +%FT%TZ)" || echo "commit failed"
+          for i in 1 2 3 4; do
+            git fetch origin main --quiet || true
+            git reset --quiet origin/main 2>/dev/null || true
+            git add -f data/snapshots/baseline.json
+            if git diff --cached --quiet; then echo "baseline synced"; exit 0; fi
+            git commit -q -m "chore: update baseline $(date -u +%FT%TZ)" || true
+            if git push origin HEAD:main; then echo "pushed"; exit 0; fi
+            echo "push failed, retry $i/4"; sleep 5
+          done
+          echo "baseline persist failed (不影响推送)"
