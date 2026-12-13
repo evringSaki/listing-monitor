@@ -40,7 +40,7 @@ jobs:
           mkdir -p data/snapshots
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f data/snapshots/baseline.json
+          git add -f data/snapshots/baseline.json data/push/miss-state.json data/push/notified.json data/push/degrade-state.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "no change"
             exit 0
@@ -49,7 +49,7 @@ jobs:
           for i in 1 2 3 4; do
             git fetch origin main --quiet || true
             git reset --quiet origin/main 2>/dev/null || true
-            git add -f data/snapshots/baseline.json
+            git add -f data/snapshots/baseline.json data/push/miss-state.json data/push/notified.json data/push/degrade-state.json 2>/dev/null || true
             if git diff --cached --quiet; then echo "baseline synced"; exit 0; fi
             git commit -q -m "chore: update baseline $(date -u +%FT%TZ)" || true
             if git push origin HEAD:main; then echo "pushed"; exit 0; fi
