@@ -1,11 +1,26 @@
 {
  "version": 1,
- "capturedAt": "2026-12-14 11:35",
- "count": 12,
+ "capturedAt": "2026-12-14 11:40",
+ "count": 13,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
+  "10237508094727": {
+   "sku": "10237508094727",
+   "name": "益生菌冻干山楂条60g",
+   "price": 11,
+   "listPrice": 29.87,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩200件",
+   "start": "2026-12-14 11:11",
+   "startTs": 1797217876000,
+   "remainNum": 200,
+   "totalStock": 200,
+   "soldPercent": 0,
+   "bookingCount": 0
+  },
   "100141691456": {
    "sku": "100141691456",
    "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
@@ -34,7 +49,7 @@
    "remainNum": 10,
    "totalStock": 100,
    "soldPercent": 90,
-   "bookingCount": 726
+   "bookingCount": 728
   },
   "100215868252": {
    "sku": "100215868252",
@@ -49,7 +64,7 @@
    "remainNum": 99836,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 652
+   "bookingCount": 653
   },
   "10215603676986": {
    "sku": "10215603676986",
@@ -79,7 +94,7 @@
    "remainNum": 55,
    "totalStock": 100,
    "soldPercent": 45,
-   "bookingCount": 503
+   "bookingCount": 505
   },
   "100234312431": {
    "sku": "100234312431",
@@ -94,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 182
+   "bookingCount": 185
   },
   "100113242657": {
    "sku": "100113242657",
@@ -109,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 347
+   "bookingCount": 349
   },
   "100216432406": {
    "sku": "100216432406",
@@ -139,7 +154,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1461
+   "bookingCount": 1474
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -154,7 +169,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 89
+   "bookingCount": 91
   },
   "100435203032": {
    "sku": "100435203032",
@@ -169,7 +184,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 70
+   "bookingCount": 71
   },
   "100048342208": {
    "sku": "100048342208",
