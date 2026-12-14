@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-14 23:20",
+ "capturedAt": "2026-12-14 23:25",
  "count": 11,
  "complete": true,
  "channel": "ssr",
@@ -13,12 +13,12 @@
    "listPrice": 33.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩94件",
+   "stockText": "仅剩93件",
    "start": "2026-12-14 20:00",
    "startTs": 1797249600000,
-   "remainNum": 94,
+   "remainNum": 93,
    "totalStock": 100,
-   "soldPercent": 6,
+   "soldPercent": 7,
    "bookingCount": 0
   },
   "10237508094727": {
@@ -28,13 +28,13 @@
    "listPrice": 29.87,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩193件",
+   "stockText": "仅剩192件",
    "start": "2026-12-14 11:11",
    "startTs": 1797217876000,
-   "remainNum": 193,
+   "remainNum": 192,
    "totalStock": 200,
    "soldPercent": 4,
-   "bookingCount": 58
+   "bookingCount": 63
   },
   "100141691456": {
    "sku": "100141691456",
@@ -43,13 +43,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1900件",
+   "stockText": "仅剩1899件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1900,
+   "remainNum": 1899,
    "totalStock": 2000,
    "soldPercent": 5,
-   "bookingCount": 695
+   "bookingCount": 699
   },
   "100309259533": {
    "sku": "100309259533",
@@ -58,13 +58,13 @@
    "listPrice": 35.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩2件",
+   "stockText": "仅剩3件",
    "start": "2026-12-02 20:29",
    "startTs": 1796214562000,
-   "remainNum": 2,
+   "remainNum": 3,
    "totalStock": 100,
-   "soldPercent": 98,
-   "bookingCount": 777
+   "soldPercent": 97,
+   "bookingCount": 782
   },
   "100215868252": {
    "sku": "100215868252",
@@ -79,7 +79,7 @@
    "remainNum": 99831,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 667
+   "bookingCount": 669
   },
   "100341612760": {
    "sku": "100341612760",
@@ -94,7 +94,7 @@
    "remainNum": 51,
    "totalStock": 100,
    "soldPercent": 49,
-   "bookingCount": 541
+   "bookingCount": 542
   },
   "100234312431": {
    "sku": "100234312431",
