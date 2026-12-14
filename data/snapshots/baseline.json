@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-15 00:25",
- "count": 13,
+ "capturedAt": "2026-12-15 00:30",
+ "count": 11,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -170,36 +170,6 @@
    "totalStock": 3,
    "soldPercent": null,
    "bookingCount": 9
-  },
-  "100216432406": {
-   "sku": "100216432406",
-   "name": "拜灭士呋虫胺泡沫杀虫剂150ml",
-   "price": 9.9,
-   "listPrice": 33.39,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-14 20:00",
-   "startTs": 1797249600000,
-   "remainNum": 93,
-   "totalStock": 100,
-   "soldPercent": 7,
-   "bookingCount": 0
-  },
-  "100310139606": {
-   "sku": "100310139606",
-   "name": "【茅台文创】316钢保温随行杯",
-   "price": 1,
-   "listPrice": 88,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-14 20:00",
-   "startTs": 1797249600000,
-   "remainNum": 1,
-   "totalStock": 30,
-   "soldPercent": 97,
-   "bookingCount": 2760
   }
  }
 }
