@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-14 23:55",
+ "capturedAt": "2026-12-15 00:00",
  "count": 11,
  "complete": true,
  "channel": "ssr",
@@ -11,9 +11,9 @@
    "name": "拜灭士呋虫胺泡沫杀虫剂150ml",
    "price": 9.9,
    "listPrice": 33.39,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩93件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-14 20:00",
    "startTs": 1797249600000,
    "remainNum": 93,
@@ -34,7 +34,7 @@
    "remainNum": 192,
    "totalStock": 200,
    "soldPercent": 4,
-   "bookingCount": 63
+   "bookingCount": 66
   },
   "100141691456": {
    "sku": "100141691456",
@@ -43,13 +43,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1899件",
+   "stockText": "仅剩1898件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1899,
+   "remainNum": 1898,
    "totalStock": 2000,
    "soldPercent": 5,
-   "bookingCount": 699
+   "bookingCount": 701
   },
   "100309259533": {
    "sku": "100309259533",
@@ -64,7 +64,7 @@
    "remainNum": 3,
    "totalStock": 100,
    "soldPercent": 97,
-   "bookingCount": 782
+   "bookingCount": 783
   },
   "100215868252": {
    "sku": "100215868252",
@@ -73,13 +73,13 @@
    "listPrice": 89.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩99831件",
+   "stockText": "仅剩99830件",
    "start": "2026-11-18 20:12",
    "startTs": 1795003977000,
-   "remainNum": 99831,
+   "remainNum": 99830,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 669
+   "bookingCount": 670
   },
   "100341612760": {
    "sku": "100341612760",
@@ -94,7 +94,7 @@
    "remainNum": 51,
    "totalStock": 100,
    "soldPercent": 49,
-   "bookingCount": 542
+   "bookingCount": 547
   },
   "100234312431": {
    "sku": "100234312431",
