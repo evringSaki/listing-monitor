@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-14 20:40",
- "count": 12,
+ "capturedAt": "2026-12-14 20:45",
+ "count": 11,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -170,21 +170,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 160
-  },
-  "100048342208": {
-   "sku": "100048342208",
-   "name": "Paul Smith（Paul Smith） PS男士运动衫[礼物]",
-   "price": 299,
-   "listPrice": 796.67,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-14 20:00",
-   "startTs": 1797249600000,
-   "remainNum": 1,
-   "totalStock": 5,
-   "soldPercent": 80,
-   "bookingCount": 31
   }
  }
 }
