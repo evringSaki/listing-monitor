@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-14 20:10",
- "count": 13,
+ "capturedAt": "2026-12-14 20:15",
+ "count": 12,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -185,21 +185,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 160
-  },
-  "10215603676986": {
-   "sku": "10215603676986",
-   "name": "黄金手机贴送妈妈",
-   "price": 0.88,
-   "listPrice": 6.8,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩539件",
-   "start": "2026-12-11 08:56",
-   "startTs": 1796950560000,
-   "remainNum": 539,
-   "totalStock": 1000,
-   "soldPercent": 46,
-   "bookingCount": 0
   }
  }
 }
