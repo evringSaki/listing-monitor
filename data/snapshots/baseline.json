@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-15 20:35",
- "count": 18,
+ "capturedAt": "2026-12-15 20:40",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,13 +13,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩486件",
+   "stockText": "仅剩482件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 486,
+   "remainNum": 482,
    "totalStock": 500,
-   "soldPercent": 3,
-   "bookingCount": 68
+   "soldPercent": 4,
+   "bookingCount": 81
   },
   "100057229800": {
    "sku": "100057229800",
@@ -34,7 +34,7 @@
    "remainNum": 2,
    "totalStock": 3,
    "soldPercent": 33,
-   "bookingCount": 29
+   "bookingCount": 35
   },
   "10240828483253": {
    "sku": "10240828483253",
@@ -43,13 +43,13 @@
    "listPrice": 9.99,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩48件",
+   "stockText": "仅剩44件",
    "start": "2026-12-15 20:00",
    "startTs": 1797336000000,
-   "remainNum": 48,
+   "remainNum": 44,
    "totalStock": 50,
-   "soldPercent": 4,
-   "bookingCount": 35
+   "soldPercent": 12,
+   "bookingCount": 52
   },
   "100141691456": {
    "sku": "100141691456",
@@ -64,22 +64,7 @@
    "remainNum": 1892,
    "totalStock": 2000,
    "soldPercent": 5,
-   "bookingCount": 738
-  },
-  "10240687778267": {
-   "sku": "10240687778267",
-   "name": "桃木剑葫芦斧钥匙扣",
-   "price": 1,
-   "listPrice": 8.19,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩478件",
-   "start": "2026-12-15 13:50",
-   "startTs": 1797313817000,
-   "remainNum": 478,
-   "totalStock": 500,
-   "soldPercent": 4,
-   "bookingCount": 82
+   "bookingCount": 741
   },
   "100215868252": {
    "sku": "100215868252",
@@ -88,13 +73,28 @@
    "listPrice": 89.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩99824件",
+   "stockText": "仅剩99823件",
    "start": "2026-11-18 20:12",
    "startTs": 1795003977000,
-   "remainNum": 99824,
+   "remainNum": 99823,
    "totalStock": 100000,
    "soldPercent": 0,
    "bookingCount": 693
+  },
+  "10240687778267": {
+   "sku": "10240687778267",
+   "name": "桃木剑葫芦斧钥匙扣",
+   "price": 1,
+   "listPrice": 8.19,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩470件",
+   "start": "2026-12-15 13:50",
+   "startTs": 1797313817000,
+   "remainNum": 470,
+   "totalStock": 500,
+   "soldPercent": 6,
+   "bookingCount": 98
   },
   "10240798568795": {
    "sku": "10240798568795",
@@ -103,13 +103,13 @@
    "listPrice": 5.18,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩32件",
+   "stockText": "仅剩34件",
    "start": "2026-12-15 20:00",
    "startTs": 1797336000000,
-   "remainNum": 32,
+   "remainNum": 34,
    "totalStock": 50,
-   "soldPercent": 36,
-   "bookingCount": 114
+   "soldPercent": 32,
+   "bookingCount": 132
   },
   "100341612760": {
    "sku": "100341612760",
@@ -124,7 +124,22 @@
    "remainNum": 45,
    "totalStock": 100,
    "soldPercent": 55,
-   "bookingCount": 584
+   "bookingCount": 585
+  },
+  "10237508094727": {
+   "sku": "10237508094727",
+   "name": "益生菌冻干山楂条60g",
+   "price": 11,
+   "listPrice": 29.87,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩174件",
+   "start": "2026-12-14 11:11",
+   "startTs": 1797217876000,
+   "remainNum": 174,
+   "totalStock": 200,
+   "soldPercent": 13,
+   "bookingCount": 120
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -141,21 +156,6 @@
    "soldPercent": 1,
    "bookingCount": 0
   },
-  "10237508094727": {
-   "sku": "10237508094727",
-   "name": "益生菌冻干山楂条60g",
-   "price": 11,
-   "listPrice": 29.87,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩175件",
-   "start": "2026-12-14 11:11",
-   "startTs": 1797217876000,
-   "remainNum": 175,
-   "totalStock": 200,
-   "soldPercent": 13,
-   "bookingCount": 119
-  },
   "10147798520206": {
    "sku": "10147798520206",
    "name": "【已售90万+】纳米胶带透明双面",
@@ -163,13 +163,13 @@
    "listPrice": 8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩47件",
+   "stockText": "仅剩48件",
    "start": "2026-12-15 20:00",
    "startTs": 1797336000000,
-   "remainNum": 47,
+   "remainNum": 48,
    "totalStock": 50,
-   "soldPercent": 6,
-   "bookingCount": 25
+   "soldPercent": 4,
+   "bookingCount": 32
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -178,10 +178,10 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩495件",
+   "stockText": "仅剩494件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 495,
+   "remainNum": 494,
    "totalStock": 500,
    "soldPercent": 1,
    "bookingCount": 0
@@ -193,13 +193,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩469件",
+   "stockText": "仅剩466件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 469,
+   "remainNum": 466,
    "totalStock": 500,
-   "soldPercent": 6,
-   "bookingCount": 127
+   "soldPercent": 7,
+   "bookingCount": 140
   },
   "10240048651320": {
    "sku": "10240048651320",
@@ -208,13 +208,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩486件",
+   "stockText": "仅剩484件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 486,
+   "remainNum": 484,
    "totalStock": 500,
    "soldPercent": 3,
-   "bookingCount": 66
+   "bookingCount": 79
   },
   "10238743494969": {
    "sku": "10238743494969",
@@ -223,13 +223,13 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩15件",
+   "stockText": "仅剩13件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313077000,
-   "remainNum": 15,
+   "remainNum": 13,
    "totalStock": 30,
-   "soldPercent": 50,
-   "bookingCount": 95
+   "soldPercent": 57,
+   "bookingCount": 102
   },
   "10238743494973": {
    "sku": "10238743494973",
@@ -238,13 +238,13 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩18件",
+   "stockText": "仅剩15件",
    "start": "2026-12-15 13:39",
    "startTs": 1797313144000,
-   "remainNum": 18,
+   "remainNum": 15,
    "totalStock": 30,
-   "soldPercent": 40,
-   "bookingCount": 73
+   "soldPercent": 50,
+   "bookingCount": 83
   },
   "10238743494970": {
    "sku": "10238743494970",
@@ -253,13 +253,13 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩17件",
+   "stockText": "仅剩16件",
    "start": "2026-12-15 13:38",
    "startTs": 1797313109000,
-   "remainNum": 17,
+   "remainNum": 16,
    "totalStock": 30,
-   "soldPercent": 43,
-   "bookingCount": 73
+   "soldPercent": 47,
+   "bookingCount": 79
   },
   "100234312431": {
    "sku": "100234312431",
@@ -275,6 +275,21 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 275
+  },
+  "10223615453729": {
+   "sku": "10223615453729",
+   "name": "潘婷雪松玫瑰香2ml+山茶香2ml",
+   "price": 1,
+   "listPrice": 19.9,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 195
   }
  }
 }
