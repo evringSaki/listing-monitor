@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-15 12:50",
- "count": 19,
+ "capturedAt": "2026-12-15 12:55",
+ "count": 21,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,13 +13,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1896件",
+   "stockText": "仅剩1895件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1896,
+   "remainNum": 1895,
    "totalStock": 2000,
    "soldPercent": 5,
-   "bookingCount": 720
+   "bookingCount": 721
   },
   "100215868252": {
    "sku": "100215868252",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 72
+   "bookingCount": 73
   },
   "100435203032": {
    "sku": "100435203032",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 48
+   "bookingCount": 49
   },
   "100057229800": {
    "sku": "100057229800",
@@ -140,6 +140,21 @@
    "totalStock": 3,
    "soldPercent": null,
    "bookingCount": 18
+  },
+  "10240843752804": {
+   "sku": "10240843752804",
+   "name": "新年网格对联双面胶春联贴",
+   "price": 3.1,
+   "listPrice": 9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "10240828483253": {
    "sku": "10240828483253",
@@ -229,7 +244,22 @@
    "remainNum": null,
    "totalStock": 50,
    "soldPercent": null,
-   "bookingCount": 3
+   "bookingCount": 4
+  },
+  "10240544447471": {
+   "sku": "10240544447471",
+   "name": "米乐奇L型黄色定位贴60个",
+   "price": 3.6,
+   "listPrice": 10.8,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "10238542989529": {
    "sku": "10238542989529",
