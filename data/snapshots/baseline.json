@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-15 14:40",
- "count": 20,
+ "capturedAt": "2026-12-15 14:45",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 1
-  },
-  "100062975745": {
-   "sku": "100062975745",
-   "name": "保罗史密斯（Paul Smith） PS男士斑马拉链连帽外套[圣诞礼物]",
-   "price": 299,
-   "listPrice": 699,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-15 20:00",
-   "startTs": 1797336000000,
-   "remainNum": null,
-   "totalStock": 3,
-   "soldPercent": null,
-   "bookingCount": 13
   }
  }
 }
