@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-15 11:35",
- "count": 12,
+ "capturedAt": "2026-12-15 11:40",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -28,13 +28,13 @@
    "listPrice": 35.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩2件",
+   "stockText": "仅剩1件",
    "start": "2026-12-02 20:29",
    "startTs": 1796214562000,
-   "remainNum": 2,
+   "remainNum": 1,
    "totalStock": 100,
-   "soldPercent": 98,
-   "bookingCount": 797
+   "soldPercent": 99,
+   "bookingCount": 798
   },
   "100215868252": {
    "sku": "100215868252",
@@ -43,13 +43,13 @@
    "listPrice": 89.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩99829件",
+   "stockText": "仅剩99828件",
    "start": "2026-11-18 20:12",
    "startTs": 1795003977000,
-   "remainNum": 99829,
+   "remainNum": 99828,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 675
+   "bookingCount": 677
   },
   "10237508094727": {
    "sku": "10237508094727",
@@ -58,13 +58,13 @@
    "listPrice": 29.87,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩185件",
+   "stockText": "仅剩184件",
    "start": "2026-12-14 11:11",
    "startTs": 1797217876000,
-   "remainNum": 185,
+   "remainNum": 184,
    "totalStock": 200,
-   "soldPercent": 7,
-   "bookingCount": 86
+   "soldPercent": 8,
+   "bookingCount": 87
   },
   "100341612760": {
    "sku": "100341612760",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 141
+   "bookingCount": 144
   },
   "100113242657": {
    "sku": "100113242657",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 234
+   "bookingCount": 240
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -156,6 +156,96 @@
    "soldPercent": null,
    "bookingCount": 17
   },
+  "10240827893991": {
+   "sku": "10240827893991",
+   "name": "大门贴春联对联双面胶带",
+   "price": 3,
+   "listPrice": 8.88,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "10240848468731": {
+   "sku": "10240848468731",
+   "name": "春联双面胶2027贴对联专用胶带",
+   "price": 3.1,
+   "listPrice": 9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "10240851205930": {
+   "sku": "10240851205930",
+   "name": "新年贴对联春联专用双面胶",
+   "price": 3.4,
+   "listPrice": 9.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "10240845436566": {
+   "sku": "10240845436566",
+   "name": "贴春联对联双面胶2027新款片装",
+   "price": 3.4,
+   "listPrice": 9.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "10240828483253": {
+   "sku": "10240828483253",
+   "name": "过年贴春联对联双面胶",
+   "price": 3.5,
+   "listPrice": 11,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 2
+  },
+  "10238542989529": {
+   "sku": "10238542989529",
+   "name": "错题转印胶带免抄题粘贴复印",
+   "price": 6.8,
+   "listPrice": 9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
   "100062975745": {
    "sku": "100062975745",
    "name": "保罗史密斯（Paul Smith） PS男士斑马拉链连帽外套[圣诞礼物]",
@@ -170,6 +260,36 @@
    "totalStock": 3,
    "soldPercent": null,
    "bookingCount": 12
+  },
+  "10200054213533": {
+   "sku": "10200054213533",
+   "name": "魔力扣双面胶挂画",
+   "price": 4.5,
+   "listPrice": 8.29,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "10199990428446": {
+   "sku": "10199990428446",
+   "name": "大门贴对联双面胶带透明",
+   "price": 6.8,
+   "listPrice": 8,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "10147798520206": {
    "sku": "10147798520206",
