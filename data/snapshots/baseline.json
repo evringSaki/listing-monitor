@@ -1,11 +1,26 @@
 {
  "version": 1,
- "capturedAt": "2026-12-15 14:35",
- "count": 19,
+ "capturedAt": "2026-12-15 14:40",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
+  "10240688212060": {
+   "sku": "10240688212060",
+   "name": "桃木平安扣宝宝手链",
+   "price": 1,
+   "listPrice": 7.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩500件",
+   "start": "2026-12-15 13:50",
+   "startTs": 1797313833000,
+   "remainNum": 500,
+   "totalStock": 500,
+   "soldPercent": 0,
+   "bookingCount": 0
+  },
   "100141691456": {
    "sku": "100141691456",
    "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
@@ -34,7 +49,7 @@
    "remainNum": 99825,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 685
+   "bookingCount": 686
   },
   "10237508094727": {
    "sku": "10237508094727",
@@ -49,7 +64,7 @@
    "remainNum": 180,
    "totalStock": 200,
    "soldPercent": 10,
-   "bookingCount": 95
+   "bookingCount": 97
   },
   "100341612760": {
    "sku": "100341612760",
@@ -64,7 +79,7 @@
    "remainNum": 46,
    "totalStock": 100,
    "soldPercent": 54,
-   "bookingCount": 571
+   "bookingCount": 572
   },
   "100234312431": {
    "sku": "100234312431",
@@ -79,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 153
+   "bookingCount": 155
   },
   "100113242657": {
    "sku": "100113242657",
@@ -94,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 254
+   "bookingCount": 256
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -109,7 +124,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 76
+   "bookingCount": 77
   },
   "100435203032": {
    "sku": "100435203032",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 50,
    "soldPercent": null,
-   "bookingCount": 11
+   "bookingCount": 12
   },
   "10240544447471": {
    "sku": "10240544447471",
