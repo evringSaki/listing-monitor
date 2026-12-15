@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-16 04:00",
- "count": 17,
+ "capturedAt": "2026-12-16 04:05",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 1889,
    "totalStock": 2000,
    "soldPercent": 6,
-   "bookingCount": 756
+   "bookingCount": 757
   },
   "100215868252": {
    "sku": "100215868252",
@@ -49,7 +49,7 @@
    "remainNum": 458,
    "totalStock": 500,
    "soldPercent": 8,
-   "bookingCount": 191
+   "bookingCount": 193
   },
   "100341612760": {
    "sku": "100341612760",
@@ -79,7 +79,7 @@
    "remainNum": 454,
    "totalStock": 500,
    "soldPercent": 9,
-   "bookingCount": 138
+   "bookingCount": 140
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -103,10 +103,10 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩490件",
+   "stockText": "仅剩488件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 490,
+   "remainNum": 488,
    "totalStock": 500,
    "soldPercent": 2,
    "bookingCount": 0
@@ -124,7 +124,7 @@
    "remainNum": 444,
    "totalStock": 500,
    "soldPercent": 11,
-   "bookingCount": 197
+   "bookingCount": 198
   },
   "10240048651320": {
    "sku": "10240048651320",
@@ -133,13 +133,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩471件",
+   "stockText": "仅剩470件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 471,
+   "remainNum": 470,
    "totalStock": 500,
    "soldPercent": 6,
-   "bookingCount": 122
+   "bookingCount": 125
   },
   "10238743494973": {
    "sku": "10238743494973",
@@ -184,7 +184,7 @@
    "remainNum": 7,
    "totalStock": 30,
    "soldPercent": 77,
-   "bookingCount": 116
+   "bookingCount": 117
   },
   "100234312431": {
    "sku": "100234312431",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 77
+   "bookingCount": 80
   },
   "100113242657": {
    "sku": "100113242657",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 139
+   "bookingCount": 141
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 2159,
    "soldPercent": null,
-   "bookingCount": 575
+   "bookingCount": 583
   },
   "10237118513974": {
    "sku": "10237118513974",
@@ -260,6 +260,21 @@
    "totalStock": 30,
    "soldPercent": null,
    "bookingCount": 26
+  },
+  "100061708565": {
+   "sku": "100061708565",
+   "name": "Paul Smith（Paul Smith） PS男士斑马连帽外套[圣诞礼物]",
+   "price": 299,
+   "listPrice": 699,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-16 20:00",
+   "startTs": 1797422400000,
+   "remainNum": null,
+   "totalStock": 4,
+   "soldPercent": null,
+   "bookingCount": 20
   }
  }
 }
