@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-15 12:25",
- "count": 20,
+ "capturedAt": "2026-12-15 12:30",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 0
-  },
-  "100309259533": {
-   "sku": "100309259533",
-   "name": "麦田与你无糖全麦饼干880g",
-   "price": 26.9,
-   "listPrice": 35.8,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-02 20:29",
-   "startTs": 1796214562000,
-   "remainNum": 1,
-   "totalStock": 100,
-   "soldPercent": 99,
-   "bookingCount": 800
   }
  }
 }
