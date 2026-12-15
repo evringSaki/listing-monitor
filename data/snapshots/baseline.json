@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-15 15:05",
- "count": 19,
+ "capturedAt": "2026-12-15 15:10",
+ "count": 21,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -34,7 +34,7 @@
    "remainNum": 1894,
    "totalStock": 2000,
    "soldPercent": 5,
-   "bookingCount": 725
+   "bookingCount": 728
   },
   "100215868252": {
    "sku": "100215868252",
@@ -58,13 +58,13 @@
    "listPrice": 29.87,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩180件",
+   "stockText": "仅剩179件",
    "start": "2026-12-14 11:11",
    "startTs": 1797217876000,
-   "remainNum": 180,
+   "remainNum": 179,
    "totalStock": 200,
    "soldPercent": 10,
-   "bookingCount": 97
+   "bookingCount": 98
   },
   "100341612760": {
    "sku": "100341612760",
@@ -79,7 +79,7 @@
    "remainNum": 46,
    "totalStock": 100,
    "soldPercent": 54,
-   "bookingCount": 572
+   "bookingCount": 573
   },
   "100234312431": {
    "sku": "100234312431",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 155
+   "bookingCount": 158
   },
   "100113242657": {
    "sku": "100113242657",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 256
+   "bookingCount": 259
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 77
+   "bookingCount": 78
   },
   "100435203032": {
    "sku": "100435203032",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 51
+   "bookingCount": 54
   },
   "100057229800": {
    "sku": "100057229800",
@@ -156,21 +156,6 @@
    "soldPercent": null,
    "bookingCount": 19
   },
-  "10240843752804": {
-   "sku": "10240843752804",
-   "name": "新年网格对联双面胶春联贴",
-   "price": 3.1,
-   "listPrice": 9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-15 20:00",
-   "startTs": 1797336000000,
-   "remainNum": null,
-   "totalStock": 50,
-   "soldPercent": null,
-   "bookingCount": 0
-  },
   "10240828483253": {
    "sku": "10240828483253",
    "name": "过年贴春联对联双面胶",
@@ -185,6 +170,66 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 3
+  },
+  "10240798568795": {
+   "sku": "10240798568795",
+   "name": "贴春联对联专用双面胶",
+   "price": 1.9,
+   "listPrice": 5.5,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 13
+  },
+  "100062975745": {
+   "sku": "100062975745",
+   "name": "保罗史密斯（Paul Smith） PS男士斑马拉链连帽外套[圣诞礼物]",
+   "price": 299,
+   "listPrice": 699,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 3,
+   "soldPercent": null,
+   "bookingCount": 13
+  },
+  "10147798520206": {
+   "sku": "10147798520206",
+   "name": "【已售90万+】纳米胶带透明双面",
+   "price": 7,
+   "listPrice": 9.88,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 1
+  },
+  "10240843752804": {
+   "sku": "10240843752804",
+   "name": "新年网格对联双面胶春联贴",
+   "price": 3.1,
+   "listPrice": 9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-15 20:00",
+   "startTs": 1797336000000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "10240827893991": {
    "sku": "10240827893991",
@@ -245,21 +290,6 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 0
-  },
-  "10240798568795": {
-   "sku": "10240798568795",
-   "name": "贴春联对联专用双面胶",
-   "price": 1.9,
-   "listPrice": 5.5,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-15 20:00",
-   "startTs": 1797336000000,
-   "remainNum": null,
-   "totalStock": 50,
-   "soldPercent": null,
-   "bookingCount": 12
   },
   "10240544447471": {
    "sku": "10240544447471",
