@@ -32,7 +32,7 @@ jobs:
           NOTIFY_URL: ${{ secrets.NOTIFY_URL }}
           NOTIFY_MODE: new
           NOTIFY_SUBJECT: "\u52a0\u500d\u8865"
-        run: node src/cli.js --push --notify "$NOTIFY_CHANNEL" --notify-token "$NOTIFY_TOKEN"
+        run: node src/cli.js --push --notify "$NOTIFY_CHANNEL" --notify-token "$NOTIFY_TOKEN" --no-strict
 
       - name: Persist baseline (so next run can diff)
         if: always()
