@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-16 16:50",
- "count": 21,
+ "capturedAt": "2026-12-16 16:55",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,36 +290,6 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 0
-  },
-  "10237118513974": {
-   "sku": "10237118513974",
-   "name": "新中式绿檀木手链女",
-   "price": 1,
-   "listPrice": 9.3,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-16 20:00",
-   "startTs": 1797422400000,
-   "remainNum": null,
-   "totalStock": 30,
-   "soldPercent": null,
-   "bookingCount": 50
-  },
-  "10118845254819": {
-   "sku": "10118845254819",
-   "name": "新疆吐鲁番特产 葡萄干250g",
-   "price": 5.4,
-   "listPrice": 10.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-16 20:00",
-   "startTs": 1797422400000,
-   "remainNum": null,
-   "totalStock": 30,
-   "soldPercent": null,
-   "bookingCount": 40
   }
  }
 }
