@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-16 20:50",
- "count": 19,
+ "capturedAt": "2026-12-16 20:55",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -275,21 +275,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 251
-  },
-  "10237118513974": {
-   "sku": "10237118513974",
-   "name": "新中式绿檀木手链女",
-   "price": 1,
-   "listPrice": 9.3,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-16 20:00",
-   "startTs": 1797422400000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 132
   }
  }
 }
