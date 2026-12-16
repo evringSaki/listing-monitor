@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-16 23:55",
+ "capturedAt": "2026-12-17 00:00",
  "count": 18,
  "complete": true,
  "channel": "ssr",
@@ -11,9 +11,9 @@
    "name": "榴芒一刻 榴莲蛋卷礼盒320g",
    "price": 53,
    "listPrice": 99,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩3件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-16 20:00",
    "startTs": 1797422400000,
    "remainNum": 3,
@@ -26,54 +26,54 @@
    "name": "新疆吐鲁番特产 葡萄干250g",
    "price": 5.4,
    "listPrice": 10.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩17件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-16 20:00",
    "startTs": 1797422400000,
    "remainNum": 17,
    "totalStock": 30,
    "soldPercent": 43,
-   "bookingCount": 160
+   "bookingCount": 161
   },
   "100452512752": {
    "sku": "100452512752",
    "name": "澳门英记迷你蛋黄杏仁饼140g",
    "price": 42,
    "listPrice": 71.33,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩6件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-16 20:00",
    "startTs": 1797422400000,
    "remainNum": 6,
    "totalStock": 10,
    "soldPercent": 40,
-   "bookingCount": 71
+   "bookingCount": 74
   },
   "100455368564": {
    "sku": "100455368564",
    "name": "比比赞小麻花礼盒1.2kg",
    "price": 19.9,
    "listPrice": 39.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩8件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-16 20:00",
    "startTs": 1797422400000,
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 43
+   "bookingCount": 44
   },
   "10161189262392": {
    "sku": "10161189262392",
    "name": "强粘EVA黑色阻燃海绵胶",
    "price": 4,
    "listPrice": 8.23,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩47件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-16 20:00",
    "startTs": 1797422400000,
    "remainNum": 47,
@@ -86,15 +86,15 @@
    "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 龙-龍华富贵",
    "price": 1,
    "listPrice": 9.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩15件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-16 20:00",
    "startTs": 1797422400000,
-   "remainNum": 15,
+   "remainNum": 14,
    "totalStock": 30,
-   "soldPercent": 50,
-   "bookingCount": 132
+   "soldPercent": 53,
+   "bookingCount": 135
   },
   "100215868252": {
    "sku": "100215868252",
@@ -103,10 +103,10 @@
    "listPrice": 89.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩99814件",
+   "stockText": "仅剩99813件",
    "start": "2026-11-18 20:12",
    "startTs": 1795003977000,
-   "remainNum": 99814,
+   "remainNum": 99813,
    "totalStock": 100000,
    "soldPercent": 0,
    "bookingCount": 721
@@ -131,15 +131,15 @@
    "name": "强力双面胶etc专用背胶贴",
    "price": 2.3,
    "listPrice": 8.5,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩47件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-16 20:00",
    "startTs": 1797422400000,
    "remainNum": 47,
    "totalStock": 50,
    "soldPercent": 6,
-   "bookingCount": 33
+   "bookingCount": 34
   },
   "10226266434929": {
    "sku": "10226266434929",
@@ -154,7 +154,7 @@
    "remainNum": 427,
    "totalStock": 500,
    "soldPercent": 15,
-   "bookingCount": 298
+   "bookingCount": 299
   },
   "100141691456": {
    "sku": "100141691456",
@@ -184,7 +184,7 @@
    "remainNum": 416,
    "totalStock": 500,
    "soldPercent": 17,
-   "bookingCount": 359
+   "bookingCount": 362
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -229,7 +229,7 @@
    "remainNum": 387,
    "totalStock": 500,
    "soldPercent": 23,
-   "bookingCount": 465
+   "bookingCount": 467
   },
   "10240048651320": {
    "sku": "10240048651320",
@@ -244,7 +244,7 @@
    "remainNum": 388,
    "totalStock": 500,
    "soldPercent": 22,
-   "bookingCount": 318
+   "bookingCount": 319
   },
   "100384776474": {
    "sku": "100384776474",
