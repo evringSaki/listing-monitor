@@ -1,26 +1,11 @@
 {
  "version": 1,
- "capturedAt": "2026-12-16 09:10",
- "count": 18,
+ "capturedAt": "2026-12-16 09:15",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
-  "100141691456": {
-   "sku": "100141691456",
-   "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
-   "price": 13.9,
-   "listPrice": 16.8,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1887件",
-   "start": "2026-12-03 20:00",
-   "startTs": 1796299203000,
-   "remainNum": 1887,
-   "totalStock": 2000,
-   "soldPercent": 6,
-   "bookingCount": 763
-  },
   "100215868252": {
    "sku": "100215868252",
    "name": "城市理享樱花白茶木薯砂5斤*4",
@@ -34,22 +19,7 @@
    "remainNum": 99820,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 698
-  },
-  "10226266434929": {
-   "sku": "10226266434929",
-   "name": "女盘玩配饰金丝檀8mm",
-   "price": 1,
-   "listPrice": 3.7,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩451件",
-   "start": "2026-12-15 13:37",
-   "startTs": 1797313039000,
-   "remainNum": 451,
-   "totalStock": 500,
-   "soldPercent": 10,
-   "bookingCount": 211
+   "bookingCount": 699
   },
   "100341612760": {
    "sku": "100341612760",
@@ -66,6 +36,36 @@
    "soldPercent": 56,
    "bookingCount": 597
   },
+  "10226266434929": {
+   "sku": "10226266434929",
+   "name": "女盘玩配饰金丝檀8mm",
+   "price": 1,
+   "listPrice": 3.7,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩449件",
+   "start": "2026-12-15 13:37",
+   "startTs": 1797313039000,
+   "remainNum": 449,
+   "totalStock": 500,
+   "soldPercent": 10,
+   "bookingCount": 213
+  },
+  "100141691456": {
+   "sku": "100141691456",
+   "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
+   "price": 13.9,
+   "listPrice": 16.8,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩1887件",
+   "start": "2026-12-03 20:00",
+   "startTs": 1796299203000,
+   "remainNum": 1887,
+   "totalStock": 2000,
+   "soldPercent": 6,
+   "bookingCount": 763
+  },
   "10240687778267": {
    "sku": "10240687778267",
    "name": "桃木剑葫芦斧钥匙扣",
@@ -73,28 +73,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩448件",
+   "stockText": "仅剩447件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 448,
+   "remainNum": 447,
    "totalStock": 500,
-   "soldPercent": 10,
+   "soldPercent": 11,
    "bookingCount": 158
-  },
-  "10240687880740": {
-   "sku": "10240687880740",
-   "name": "桃木无事牌儿童平安挂件",
-   "price": 1,
-   "listPrice": 8.39,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩490件",
-   "start": "2026-12-15 13:54",
-   "startTs": 1797314079000,
-   "remainNum": 490,
-   "totalStock": 500,
-   "soldPercent": 2,
-   "bookingCount": 0
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -118,13 +103,28 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩439件",
+   "stockText": "仅剩438件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 439,
+   "remainNum": 438,
    "totalStock": 500,
    "soldPercent": 12,
-   "bookingCount": 219
+   "bookingCount": 225
+  },
+  "10240687880740": {
+   "sku": "10240687880740",
+   "name": "桃木无事牌儿童平安挂件",
+   "price": 1,
+   "listPrice": 8.39,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩490件",
+   "start": "2026-12-15 13:54",
+   "startTs": 1797314079000,
+   "remainNum": 490,
+   "totalStock": 500,
+   "soldPercent": 2,
+   "bookingCount": 0
   },
   "10240048651320": {
    "sku": "10240048651320",
@@ -133,43 +133,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩467件",
+   "stockText": "仅剩466件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 467,
+   "remainNum": 466,
    "totalStock": 500,
    "soldPercent": 7,
-   "bookingCount": 139
-  },
-  "10238743494973": {
-   "sku": "10238743494973",
-   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 蛇-多财多亿",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩10件",
-   "start": "2026-12-15 13:39",
-   "startTs": 1797313144000,
-   "remainNum": 10,
-   "totalStock": 30,
-   "soldPercent": 67,
-   "bookingCount": 114
-  },
-  "10238743494969": {
-   "sku": "10238743494969",
-   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 鸡-鸡星高照",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩7件",
-   "start": "2026-12-15 13:37",
-   "startTs": 1797313077000,
-   "remainNum": 7,
-   "totalStock": 30,
-   "soldPercent": 77,
-   "bookingCount": 173
+   "bookingCount": 140
   },
   "10238743494970": {
    "sku": "10238743494970",
@@ -184,7 +154,37 @@
    "remainNum": 7,
    "totalStock": 30,
    "soldPercent": 77,
-   "bookingCount": 119
+   "bookingCount": 122
+  },
+  "10238743494973": {
+   "sku": "10238743494973",
+   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 蛇-多财多亿",
+   "price": 1,
+   "listPrice": 9.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩10件",
+   "start": "2026-12-15 13:39",
+   "startTs": 1797313144000,
+   "remainNum": 10,
+   "totalStock": 30,
+   "soldPercent": 67,
+   "bookingCount": 115
+  },
+  "10238743494969": {
+   "sku": "10238743494969",
+   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 鸡-鸡星高照",
+   "price": 1,
+   "listPrice": 9.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩7件",
+   "start": "2026-12-15 13:37",
+   "startTs": 1797313077000,
+   "remainNum": 7,
+   "totalStock": 30,
+   "soldPercent": 77,
+   "bookingCount": 174
   },
   "100234312431": {
    "sku": "100234312431",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 89
+   "bookingCount": 92
   },
   "100113242657": {
    "sku": "100113242657",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 149
+   "bookingCount": 150
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 46
+   "bookingCount": 48
   },
   "100040167177": {
    "sku": "100040167177",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 2159,
    "soldPercent": null,
-   "bookingCount": 644
+   "bookingCount": 658
   },
   "10237118513974": {
    "sku": "10237118513974",
@@ -259,7 +259,22 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 29
+   "bookingCount": 34
+  },
+  "10118845254819": {
+   "sku": "10118845254819",
+   "name": "新疆吐鲁番特产 葡萄干250g",
+   "price": 5.4,
+   "listPrice": 10.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-16 20:00",
+   "startTs": 1797422400000,
+   "remainNum": null,
+   "totalStock": 30,
+   "soldPercent": null,
+   "bookingCount": 20
   },
   "100061708565": {
    "sku": "100061708565",
