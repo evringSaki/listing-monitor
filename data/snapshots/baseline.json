@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-16 14:45",
+ "capturedAt": "2026-12-16 14:50",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -28,13 +28,13 @@
    "listPrice": 33.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩44件",
+   "stockText": "仅剩43件",
    "start": "2026-12-02 20:28",
    "startTs": 1796214509000,
-   "remainNum": 44,
+   "remainNum": 43,
    "totalStock": 100,
-   "soldPercent": 56,
-   "bookingCount": 607
+   "soldPercent": 57,
+   "bookingCount": 608
   },
   "10226266434929": {
    "sku": "10226266434929",
@@ -49,7 +49,7 @@
    "remainNum": 442,
    "totalStock": 500,
    "soldPercent": 12,
-   "bookingCount": 236
+   "bookingCount": 238
   },
   "100141691456": {
    "sku": "100141691456",
@@ -64,7 +64,7 @@
    "remainNum": 1887,
    "totalStock": 2000,
    "soldPercent": 6,
-   "bookingCount": 770
+   "bookingCount": 771
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -73,13 +73,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩438件",
+   "stockText": "仅剩437件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 438,
+   "remainNum": 437,
    "totalStock": 500,
-   "soldPercent": 12,
-   "bookingCount": 223
+   "soldPercent": 13,
+   "bookingCount": 229
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -103,13 +103,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩424件",
+   "stockText": "仅剩423件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 424,
+   "remainNum": 423,
    "totalStock": 500,
    "soldPercent": 15,
-   "bookingCount": 302
+   "bookingCount": 306
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -139,7 +139,7 @@
    "remainNum": 452,
    "totalStock": 500,
    "soldPercent": 10,
-   "bookingCount": 197
+   "bookingCount": 199
   },
   "10238743494970": {
    "sku": "10238743494970",
@@ -154,7 +154,7 @@
    "remainNum": 6,
    "totalStock": 30,
    "soldPercent": 80,
-   "bookingCount": 144
+   "bookingCount": 146
   },
   "10238743494973": {
    "sku": "10238743494973",
@@ -163,13 +163,13 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩9件",
+   "stockText": "仅剩8件",
    "start": "2026-12-15 13:39",
    "startTs": 1797313144000,
-   "remainNum": 9,
+   "remainNum": 8,
    "totalStock": 30,
-   "soldPercent": 70,
-   "bookingCount": 133
+   "soldPercent": 73,
+   "bookingCount": 134
   },
   "10238743494969": {
    "sku": "10238743494969",
@@ -178,13 +178,13 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩7件",
+   "stockText": "仅剩6件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313077000,
-   "remainNum": 7,
+   "remainNum": 6,
    "totalStock": 30,
-   "soldPercent": 77,
-   "bookingCount": 196
+   "soldPercent": 80,
+   "bookingCount": 199
   },
   "100384776474": {
    "sku": "100384776474",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 114
+   "bookingCount": 117
   },
   "100113242657": {
    "sku": "100113242657",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 176
+   "bookingCount": 177
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 75
+   "bookingCount": 76
   },
   "100040167177": {
    "sku": "100040167177",
@@ -259,7 +259,7 @@
    "remainNum": null,
    "totalStock": 2159,
    "soldPercent": null,
-   "bookingCount": 870
+   "bookingCount": 894
   },
   "10237118513974": {
    "sku": "10237118513974",
@@ -274,7 +274,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 45
+   "bookingCount": 46
   },
   "10118845254819": {
    "sku": "10118845254819",
@@ -289,7 +289,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 36
+   "bookingCount": 38
   }
  }
 }
