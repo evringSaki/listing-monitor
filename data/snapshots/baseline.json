@@ -1,26 +1,11 @@
 {
  "version": 1,
- "capturedAt": "2026-12-16 20:45",
- "count": 18,
+ "capturedAt": "2026-12-16 20:50",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
-  "100384776474": {
-   "sku": "100384776474",
-   "name": "【重症适用】飞利浦AVAPS 30肺病",
-   "price": 11072,
-   "listPrice": 16745.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-16 20:00",
-   "startTs": 1797422400000,
-   "remainNum": 1,
-   "totalStock": 5,
-   "soldPercent": 80,
-   "bookingCount": 0
-  },
   "100048989625": {
    "sku": "100048989625",
    "name": "榴芒一刻 榴莲蛋卷礼盒320g",
@@ -28,13 +13,13 @@
    "listPrice": 99,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩9件",
+   "stockText": "仅剩8件",
    "start": "2026-12-16 20:00",
    "startTs": 1797422400000,
-   "remainNum": 9,
+   "remainNum": 8,
    "totalStock": 15,
-   "soldPercent": 40,
-   "bookingCount": 66
+   "soldPercent": 47,
+   "bookingCount": 74
   },
   "10118845254819": {
    "sku": "10118845254819",
@@ -49,7 +34,7 @@
    "remainNum": 21,
    "totalStock": 30,
    "soldPercent": 30,
-   "bookingCount": 114
+   "bookingCount": 118
   },
   "100452512752": {
    "sku": "100452512752",
@@ -64,7 +49,7 @@
    "remainNum": 6,
    "totalStock": 10,
    "soldPercent": 40,
-   "bookingCount": 57
+   "bookingCount": 61
   },
   "100455368564": {
    "sku": "100455368564",
@@ -73,12 +58,12 @@
    "listPrice": 39.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩7件",
+   "stockText": "仅剩8件",
    "start": "2026-12-16 20:00",
    "startTs": 1797422400000,
-   "remainNum": 7,
+   "remainNum": 8,
    "totalStock": 10,
-   "soldPercent": 30,
+   "soldPercent": 20,
    "bookingCount": 32
   },
   "10161189262392": {
@@ -94,7 +79,7 @@
    "remainNum": 47,
    "totalStock": 50,
    "soldPercent": 6,
-   "bookingCount": 12
+   "bookingCount": 14
   },
   "10238743494972": {
    "sku": "10238743494972",
@@ -103,13 +88,13 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩20件",
+   "stockText": "仅剩17件",
    "start": "2026-12-16 20:00",
    "startTs": 1797422400000,
-   "remainNum": 20,
+   "remainNum": 17,
    "totalStock": 30,
-   "soldPercent": 33,
-   "bookingCount": 86
+   "soldPercent": 43,
+   "bookingCount": 95
   },
   "100215868252": {
    "sku": "100215868252",
@@ -124,7 +109,7 @@
    "remainNum": 99816,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 717
+   "bookingCount": 718
   },
   "100341612760": {
    "sku": "100341612760",
@@ -139,7 +124,7 @@
    "remainNum": 44,
    "totalStock": 100,
    "soldPercent": 56,
-   "bookingCount": 620
+   "bookingCount": 622
   },
   "10240940123564": {
    "sku": "10240940123564",
@@ -154,7 +139,7 @@
    "remainNum": 48,
    "totalStock": 50,
    "soldPercent": 4,
-   "bookingCount": 24
+   "bookingCount": 26
   },
   "10226266434929": {
    "sku": "10226266434929",
@@ -163,13 +148,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩433件",
+   "stockText": "仅剩432件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 433,
+   "remainNum": 432,
    "totalStock": 500,
-   "soldPercent": 13,
-   "bookingCount": 280
+   "soldPercent": 14,
+   "bookingCount": 283
   },
   "100141691456": {
    "sku": "100141691456",
@@ -178,13 +163,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1884件",
+   "stockText": "仅剩1883件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1884,
+   "remainNum": 1883,
    "totalStock": 2000,
    "soldPercent": 6,
-   "bookingCount": 788
+   "bookingCount": 789
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -193,13 +178,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩420件",
+   "stockText": "仅剩419件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 420,
+   "remainNum": 419,
    "totalStock": 500,
    "soldPercent": 16,
-   "bookingCount": 313
+   "bookingCount": 323
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -208,10 +193,10 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩481件",
+   "stockText": "仅剩478件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 481,
+   "remainNum": 478,
    "totalStock": 500,
    "soldPercent": 4,
    "bookingCount": 0
@@ -223,10 +208,10 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩482件",
+   "stockText": "仅剩481件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 482,
+   "remainNum": 481,
    "totalStock": 500,
    "soldPercent": 4,
    "bookingCount": 0
@@ -238,13 +223,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩400件",
+   "stockText": "仅剩399件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 400,
+   "remainNum": 399,
    "totalStock": 500,
    "soldPercent": 20,
-   "bookingCount": 418
+   "bookingCount": 429
   },
   "10240048651320": {
    "sku": "10240048651320",
@@ -253,13 +238,43 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩428件",
+   "stockText": "仅剩403件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 428,
+   "remainNum": 403,
    "totalStock": 500,
-   "soldPercent": 14,
-   "bookingCount": 263
+   "soldPercent": 19,
+   "bookingCount": 270
+  },
+  "100384776474": {
+   "sku": "100384776474",
+   "name": "【重症适用】飞利浦AVAPS 30肺病",
+   "price": 11072,
+   "listPrice": 19490,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-16 20:00",
+   "startTs": 1797422400000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "100234312431": {
+   "sku": "100234312431",
+   "name": "【NO.1牙医认证】欧乐B iO儿童刷",
+   "price": 1,
+   "listPrice": 560.99,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-16 20:00",
+   "startTs": 1797422400000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 251
   },
   "10237118513974": {
    "sku": "10237118513974",
