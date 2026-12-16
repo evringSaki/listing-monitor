@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-17 06:15",
+ "capturedAt": "2026-12-17 06:20",
  "count": 17,
  "complete": true,
  "channel": "ssr",
@@ -96,21 +96,6 @@
    "soldPercent": 5,
    "bookingCount": 0
   },
-  "10240688212060": {
-   "sku": "10240688212060",
-   "name": "桃木平安扣宝宝手链",
-   "price": 1,
-   "listPrice": 7.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩476件",
-   "start": "2026-12-15 13:50",
-   "startTs": 1797313833000,
-   "remainNum": 476,
-   "totalStock": 500,
-   "soldPercent": 5,
-   "bookingCount": 0
-  },
   "10240683098639": {
    "sku": "10240683098639",
    "name": "桃木剑刀斧挂件福字雕纹",
@@ -125,6 +110,21 @@
    "totalStock": 500,
    "soldPercent": 23,
    "bookingCount": 488
+  },
+  "10240688212060": {
+   "sku": "10240688212060",
+   "name": "桃木平安扣宝宝手链",
+   "price": 1,
+   "listPrice": 7.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩476件",
+   "start": "2026-12-15 13:50",
+   "startTs": 1797313833000,
+   "remainNum": 476,
+   "totalStock": 500,
+   "soldPercent": 5,
+   "bookingCount": 0
   },
   "10240048651320": {
    "sku": "10240048651320",
