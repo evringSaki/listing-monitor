@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-16 09:15",
- "count": 19,
+ "capturedAt": "2026-12-16 09:20",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -79,7 +79,7 @@
    "remainNum": 447,
    "totalStock": 500,
    "soldPercent": 11,
-   "bookingCount": 158
+   "bookingCount": 159
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -275,21 +275,6 @@
    "totalStock": 30,
    "soldPercent": null,
    "bookingCount": 20
-  },
-  "100061708565": {
-   "sku": "100061708565",
-   "name": "Paul Smith（Paul Smith） PS男士斑马连帽外套[圣诞礼物]",
-   "price": 299,
-   "listPrice": 699,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-16 20:00",
-   "startTs": 1797422400000,
-   "remainNum": null,
-   "totalStock": 4,
-   "soldPercent": null,
-   "bookingCount": 21
   }
  }
 }
