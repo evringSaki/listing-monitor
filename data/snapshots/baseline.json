@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-17 23:55",
+ "capturedAt": "2026-12-18 00:00",
  "count": 17,
  "complete": true,
  "channel": "ssr",
@@ -11,30 +11,30 @@
    "name": "知味观 锦绣江南礼盒534g(9味)",
    "price": 73.75,
    "listPrice": 118,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩10件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 42
+   "bookingCount": 43
   },
   "100429529122": {
    "sku": "100429529122",
    "name": "【磁力风扇】科学动手探",
    "price": 1,
    "listPrice": 6.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩307件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
-   "remainNum": 307,
+   "remainNum": 256,
    "totalStock": 500,
-   "soldPercent": 39,
-   "bookingCount": 775
+   "soldPercent": 49,
+   "bookingCount": 832
   },
   "100268301739": {
    "sku": "100268301739",
@@ -43,12 +43,12 @@
    "listPrice": 11.85,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1752件",
+   "stockText": "仅剩1582件",
    "start": "2026-12-17 10:49",
    "startTs": 1797475782000,
-   "remainNum": 1752,
+   "remainNum": 1582,
    "totalStock": 4000,
-   "soldPercent": 56,
+   "soldPercent": 60,
    "bookingCount": 0
   },
   "100289979341": {
@@ -56,9 +56,9 @@
    "name": "伊琳堡菜刀家用菜刀进口刀具",
    "price": 66,
    "listPrice": 183.46,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩11件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
    "remainNum": 11,
@@ -71,45 +71,45 @@
    "name": "6味广式零食一合锦酥礼盒580g",
    "price": 54,
    "listPrice": 128.71,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩238件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
    "remainNum": 238,
    "totalStock": 245,
    "soldPercent": 3,
-   "bookingCount": 57
+   "bookingCount": 58
   },
   "100385510828": {
    "sku": "100385510828",
    "name": "高颜值女生多功能咖啡杯420ML",
    "price": 34.49,
    "listPrice": 99,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩50件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
    "remainNum": 50,
    "totalStock": 50,
    "soldPercent": 0,
-   "bookingCount": 55
+   "bookingCount": 57
   },
   "10238743494965": {
    "sku": "10238743494965",
    "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 虎-虎然有钱",
    "price": 1,
    "listPrice": 9.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩8件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
-   "remainNum": 8,
+   "remainNum": 6,
    "totalStock": 30,
-   "soldPercent": 73,
-   "bookingCount": 188
+   "soldPercent": 80,
+   "bookingCount": 204
   },
   "100141691456": {
    "sku": "100141691456",
@@ -124,37 +124,37 @@
    "remainNum": 1874,
    "totalStock": 2000,
    "soldPercent": 6,
-   "bookingCount": 850
+   "bookingCount": 852
   },
   "100096279413": {
    "sku": "100096279413",
    "name": "知味观中式糕点礼盒196g",
    "price": 20,
    "listPrice": 30.88,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩8件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 66
+   "bookingCount": 67
   },
   "100299578017": {
    "sku": "100299578017",
    "name": "便携旋盖学生粉色牛奶保温杯",
    "price": 34.49,
    "listPrice": 99,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩49件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
    "remainNum": 49,
    "totalStock": 50,
    "soldPercent": 2,
-   "bookingCount": 66
+   "bookingCount": 68
   },
   "100215868252": {
    "sku": "100215868252",
@@ -169,7 +169,7 @@
    "remainNum": 99800,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 742
+   "bookingCount": 744
   },
   "100341612760": {
    "sku": "100341612760",
@@ -184,22 +184,22 @@
    "remainNum": 38,
    "totalStock": 100,
    "soldPercent": 62,
-   "bookingCount": 692
+   "bookingCount": 693
   },
   "100226142853": {
    "sku": "100226142853",
    "name": "集味轩糕点礼盒零食年货768g",
    "price": 31.9,
    "listPrice": 78.74,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩44件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
    "remainNum": 44,
    "totalStock": 50,
    "soldPercent": 12,
-   "bookingCount": 75
+   "bookingCount": 80
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -208,28 +208,28 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩354件",
+   "stockText": "仅剩350件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 354,
+   "remainNum": 350,
    "totalStock": 500,
-   "soldPercent": 29,
-   "bookingCount": 583
+   "soldPercent": 30,
+   "bookingCount": 588
   },
   "100110060041": {
    "sku": "100110060041",
    "name": "集味轩饼干礼盒500g伴手礼品",
    "price": 33.9,
    "listPrice": 72.45,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩48件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
    "remainNum": 48,
    "totalStock": 50,
    "soldPercent": 4,
-   "bookingCount": 70
+   "bookingCount": 72
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -238,10 +238,10 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩465件",
+   "stockText": "仅剩464件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 465,
+   "remainNum": 464,
    "totalStock": 500,
    "soldPercent": 7,
    "bookingCount": 0
@@ -253,13 +253,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩320件",
+   "stockText": "仅剩318件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 320,
+   "remainNum": 318,
    "totalStock": 500,
    "soldPercent": 36,
-   "bookingCount": 700
+   "bookingCount": 706
   }
  }
 }
