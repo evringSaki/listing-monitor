@@ -1,11 +1,26 @@
 {
  "version": 1,
- "capturedAt": "2026-12-17 11:25",
- "count": 18,
+ "capturedAt": "2026-12-17 11:30",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
+  "100268301739": {
+   "sku": "100268301739",
+   "name": "飞鹤聚高星铂金装20g*1",
+   "price": 1,
+   "listPrice": 11.85,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩3956件",
+   "start": "2026-12-17 10:49",
+   "startTs": 1797475782000,
+   "remainNum": 3956,
+   "totalStock": 4000,
+   "soldPercent": 1,
+   "bookingCount": 0
+  },
   "100141691456": {
    "sku": "100141691456",
    "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
@@ -19,7 +34,7 @@
    "remainNum": 1879,
    "totalStock": 2000,
    "soldPercent": 6,
-   "bookingCount": 808
+   "bookingCount": 809
   },
   "100215868252": {
    "sku": "100215868252",
@@ -34,7 +49,7 @@
    "remainNum": 99809,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 724
+   "bookingCount": 725
   },
   "10226266434929": {
    "sku": "10226266434929",
@@ -43,13 +58,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩411件",
+   "stockText": "仅剩409件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 411,
+   "remainNum": 409,
    "totalStock": 500,
    "soldPercent": 18,
-   "bookingCount": 362
+   "bookingCount": 368
   },
   "100341612760": {
    "sku": "100341612760",
@@ -79,7 +94,7 @@
    "remainNum": 405,
    "totalStock": 500,
    "soldPercent": 19,
-   "bookingCount": 427
+   "bookingCount": 429
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -103,13 +118,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩374件",
+   "stockText": "仅剩372件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 374,
+   "remainNum": 372,
    "totalStock": 500,
-   "soldPercent": 25,
-   "bookingCount": 534
+   "soldPercent": 26,
+   "bookingCount": 538
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -139,7 +154,7 @@
    "remainNum": 373,
    "totalStock": 500,
    "soldPercent": 25,
-   "bookingCount": 401
+   "bookingCount": 405
   },
   "100234312431": {
    "sku": "100234312431",
@@ -154,7 +169,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 86
+   "bookingCount": 87
   },
   "100185666589": {
    "sku": "100185666589",
@@ -169,7 +184,7 @@
    "remainNum": null,
    "totalStock": 200,
    "soldPercent": null,
-   "bookingCount": 952
+   "bookingCount": 974
   },
   "100113242657": {
    "sku": "100113242657",
@@ -184,7 +199,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 128
+   "bookingCount": 133
   },
   "100367530924": {
    "sku": "100367530924",
@@ -199,7 +214,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 17
+   "bookingCount": 19
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -214,7 +229,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 73
+   "bookingCount": 74
   },
   "100030608582": {
    "sku": "100030608582",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 500,
    "soldPercent": null,
-   "bookingCount": 67
+   "bookingCount": 72
   },
   "100096279413": {
    "sku": "100096279413",
@@ -259,7 +274,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 14
+   "bookingCount": 15
   },
   "100446855716": {
    "sku": "100446855716",
@@ -274,7 +289,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 32
+   "bookingCount": 33
   }
  }
 }
