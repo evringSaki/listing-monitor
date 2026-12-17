@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-17 16:45",
+ "capturedAt": "2026-12-17 16:50",
  "count": 18,
  "complete": true,
  "channel": "ssr",
@@ -13,10 +13,10 @@
    "listPrice": 11.85,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩3239件",
+   "stockText": "仅剩3241件",
    "start": "2026-12-17 10:49",
    "startTs": 1797475782000,
-   "remainNum": 3239,
+   "remainNum": 3241,
    "totalStock": 4000,
    "soldPercent": 19,
    "bookingCount": 0
