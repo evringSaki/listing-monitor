@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-17 21:55",
+ "capturedAt": "2026-12-17 22:01",
  "count": 16,
  "complete": true,
  "channel": "ssr",
@@ -19,7 +19,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 37
+   "bookingCount": 39
   },
   "100268301739": {
    "sku": "100268301739",
@@ -28,12 +28,12 @@
    "listPrice": 11.85,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩2266件",
+   "stockText": "仅剩2170件",
    "start": "2026-12-17 10:49",
    "startTs": 1797475782000,
-   "remainNum": 2266,
+   "remainNum": 2170,
    "totalStock": 4000,
-   "soldPercent": 43,
+   "soldPercent": 46,
    "bookingCount": 0
   },
   "100289979341": {
@@ -43,13 +43,13 @@
    "listPrice": 183.46,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩14件",
+   "stockText": "仅剩13件",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
-   "remainNum": 14,
+   "remainNum": 13,
    "totalStock": 20,
-   "soldPercent": 30,
-   "bookingCount": 59
+   "soldPercent": 35,
+   "bookingCount": 62
   },
   "100408216974": {
    "sku": "100408216974",
@@ -64,7 +64,7 @@
    "remainNum": 238,
    "totalStock": 245,
    "soldPercent": 3,
-   "bookingCount": 47
+   "bookingCount": 49
   },
   "100385510828": {
    "sku": "100385510828",
@@ -79,7 +79,7 @@
    "remainNum": 48,
    "totalStock": 50,
    "soldPercent": 4,
-   "bookingCount": 41
+   "bookingCount": 43
   },
   "10238743494965": {
    "sku": "10238743494965",
@@ -88,13 +88,13 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩17件",
+   "stockText": "仅剩15件",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
-   "remainNum": 17,
+   "remainNum": 15,
    "totalStock": 30,
-   "soldPercent": 43,
-   "bookingCount": 135
+   "soldPercent": 50,
+   "bookingCount": 148
   },
   "100141691456": {
    "sku": "100141691456",
@@ -109,7 +109,7 @@
    "remainNum": 1875,
    "totalStock": 2000,
    "soldPercent": 6,
-   "bookingCount": 836
+   "bookingCount": 837
   },
   "100096279413": {
    "sku": "100096279413",
@@ -124,7 +124,7 @@
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 62
+   "bookingCount": 65
   },
   "100299578017": {
    "sku": "100299578017",
@@ -133,13 +133,13 @@
    "listPrice": 99,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩47件",
+   "stockText": "仅剩48件",
    "start": "2026-12-17 20:00",
    "startTs": 1797508800000,
-   "remainNum": 47,
+   "remainNum": 48,
    "totalStock": 50,
-   "soldPercent": 6,
-   "bookingCount": 54
+   "soldPercent": 4,
+   "bookingCount": 57
   },
   "100215868252": {
    "sku": "100215868252",
@@ -154,7 +154,7 @@
    "remainNum": 99800,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 737
+   "bookingCount": 738
   },
   "100341612760": {
    "sku": "100341612760",
@@ -169,7 +169,7 @@
    "remainNum": 38,
    "totalStock": 100,
    "soldPercent": 62,
-   "bookingCount": 685
+   "bookingCount": 686
   },
   "100226142853": {
    "sku": "100226142853",
@@ -193,13 +193,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩376件",
+   "stockText": "仅剩370件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 376,
+   "remainNum": 370,
    "totalStock": 500,
-   "soldPercent": 25,
-   "bookingCount": 536
+   "soldPercent": 26,
+   "bookingCount": 547
   },
   "100110060041": {
    "sku": "100110060041",
@@ -214,7 +214,7 @@
    "remainNum": 48,
    "totalStock": 50,
    "soldPercent": 4,
-   "bookingCount": 63
+   "bookingCount": 64
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -238,13 +238,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩335件",
+   "stockText": "仅剩330件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 335,
+   "remainNum": 330,
    "totalStock": 500,
-   "soldPercent": 33,
-   "bookingCount": 647
+   "soldPercent": 34,
+   "bookingCount": 662
   }
  }
 }
