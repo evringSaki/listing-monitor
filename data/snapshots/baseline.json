@@ -1,26 +1,11 @@
 {
  "version": 1,
- "capturedAt": "2026-12-18 22:25",
- "count": 14,
+ "capturedAt": "2026-12-18 22:30",
+ "count": 15,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
-  "100304227346": {
-   "sku": "100304227346",
-   "name": "知味观 中式糕点礼盒270g(9味)",
-   "price": 31.18,
-   "listPrice": 49.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": 1,
-   "totalStock": 10,
-   "soldPercent": 90,
-   "bookingCount": 80
-  },
   "100389387824": {
    "sku": "100389387824",
    "name": "佰草集淡纹精华油霜膜体验装5g",
@@ -28,13 +13,13 @@
    "listPrice": 10,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩206件",
+   "stockText": "仅剩169件",
    "start": "2026-12-18 20:00",
    "startTs": 1797595200000,
-   "remainNum": 206,
+   "remainNum": 169,
    "totalStock": 1000,
-   "soldPercent": 79,
-   "bookingCount": 1741
+   "soldPercent": 83,
+   "bookingCount": 1835
   },
   "100327303691": {
    "sku": "100327303691",
@@ -43,12 +28,12 @@
    "listPrice": 29.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩443件",
+   "stockText": "仅剩439件",
    "start": "2026-12-18 20:00",
    "startTs": 1797595200000,
-   "remainNum": 443,
+   "remainNum": 439,
    "totalStock": 500,
-   "soldPercent": 11,
+   "soldPercent": 12,
    "bookingCount": 0
   },
   "100336863096": {
@@ -58,13 +43,43 @@
    "listPrice": 117.85,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩12件",
+   "stockText": "仅剩11件",
    "start": "2026-12-18 20:00",
    "startTs": 1797595200000,
-   "remainNum": 12,
+   "remainNum": 11,
    "totalStock": 20,
-   "soldPercent": 40,
-   "bookingCount": 85
+   "soldPercent": 45,
+   "bookingCount": 89
+  },
+  "100029029916": {
+   "sku": "100029029916",
+   "name": "五芳斋桃酥缤纷礼盒600g",
+   "price": 16.9,
+   "listPrice": 48.5,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩71件",
+   "start": "2026-12-18 20:00",
+   "startTs": 1797595200000,
+   "remainNum": 71,
+   "totalStock": 100,
+   "soldPercent": 29,
+   "bookingCount": 128
+  },
+  "100096279413": {
+   "sku": "100096279413",
+   "name": "知味观中式糕点礼盒196g",
+   "price": 20,
+   "listPrice": 30.88,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩10件",
+   "start": "2026-12-18 20:00",
+   "startTs": 1797595200000,
+   "remainNum": 10,
+   "totalStock": 10,
+   "soldPercent": 0,
+   "bookingCount": 53
   },
   "100452512752": {
    "sku": "100452512752",
@@ -94,37 +109,7 @@
    "remainNum": 50,
    "totalStock": 50,
    "soldPercent": 0,
-   "bookingCount": 6
-  },
-  "100096279413": {
-   "sku": "100096279413",
-   "name": "知味观中式糕点礼盒196g",
-   "price": 20,
-   "listPrice": 30.88,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩10件",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": 10,
-   "totalStock": 10,
-   "soldPercent": 0,
-   "bookingCount": 53
-  },
-  "100029029916": {
-   "sku": "100029029916",
-   "name": "五芳斋桃酥缤纷礼盒600g",
-   "price": 16.9,
-   "listPrice": 48.5,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩74件",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": 74,
-   "totalStock": 100,
-   "soldPercent": 26,
-   "bookingCount": 121
+   "bookingCount": 7
   },
   "100141691456": {
    "sku": "100141691456",
@@ -139,7 +124,7 @@
    "remainNum": 1847,
    "totalStock": 2000,
    "soldPercent": 8,
-   "bookingCount": 925
+   "bookingCount": 928
   },
   "10226266434929": {
    "sku": "10226266434929",
@@ -148,13 +133,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩280件",
+   "stockText": "仅剩278件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 280,
+   "remainNum": 278,
    "totalStock": 500,
    "soldPercent": 44,
-   "bookingCount": 820
+   "bookingCount": 825
   },
   "100110060041": {
    "sku": "100110060041",
@@ -169,7 +154,7 @@
    "remainNum": 50,
    "totalStock": 50,
    "soldPercent": 0,
-   "bookingCount": 40
+   "bookingCount": 42
   },
   "100341612760": {
    "sku": "100341612760",
@@ -184,7 +169,7 @@
    "remainNum": 29,
    "totalStock": 100,
    "soldPercent": 71,
-   "bookingCount": 753
+   "bookingCount": 755
   },
   "10240683098639": {
    "sku": "10240683098639",
@@ -193,13 +178,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩248件",
+   "stockText": "仅剩246件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 248,
+   "remainNum": 246,
    "totalStock": 500,
-   "soldPercent": 50,
-   "bookingCount": 952
+   "soldPercent": 51,
+   "bookingCount": 959
   },
   "100455368564": {
    "sku": "100455368564",
@@ -214,7 +199,37 @@
    "remainNum": 6,
    "totalStock": 10,
    "soldPercent": 40,
-   "bookingCount": 43
+   "bookingCount": 49
+  },
+  "10240687778267": {
+   "sku": "10240687778267",
+   "name": "桃木剑葫芦斧钥匙扣",
+   "price": 1,
+   "listPrice": 8.19,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩287件",
+   "start": "2026-12-15 13:50",
+   "startTs": 1797313817000,
+   "remainNum": 287,
+   "totalStock": 500,
+   "soldPercent": 43,
+   "bookingCount": 826
+  },
+  "100304227346": {
+   "sku": "100304227346",
+   "name": "知味观 中式糕点礼盒270g(9味)",
+   "price": 31.18,
+   "listPrice": 62.38,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-18 20:00",
+   "startTs": 1797595200000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 85
   }
  }
 }
