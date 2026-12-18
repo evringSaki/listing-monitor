@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-18 21:00",
- "count": 15,
+ "capturedAt": "2026-12-18 21:05",
+ "count": 14,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -28,13 +28,13 @@
    "listPrice": 10,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩296件",
+   "stockText": "仅剩295件",
    "start": "2026-12-18 20:00",
    "startTs": 1797595200000,
-   "remainNum": 296,
+   "remainNum": 295,
    "totalStock": 1000,
-   "soldPercent": 70,
-   "bookingCount": 1551
+   "soldPercent": 71,
+   "bookingCount": 1556
   },
   "100327303691": {
    "sku": "100327303691",
@@ -215,21 +215,6 @@
    "totalStock": 10,
    "soldPercent": 40,
    "bookingCount": 35
-  },
-  "100166072042": {
-   "sku": "100166072042",
-   "name": "五芳斋物华四时礼盒720g",
-   "price": 39.9,
-   "listPrice": 71.81,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩50件",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": 50,
-   "totalStock": 50,
-   "soldPercent": 0,
-   "bookingCount": 23
   }
  }
 }
