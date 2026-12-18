@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-18 23:01",
- "count": 16,
+ "capturedAt": "2026-12-18 23:05",
+ "count": 15,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 139,
    "totalStock": 1000,
    "soldPercent": 86,
-   "bookingCount": 1907
+   "bookingCount": 1909
   },
   "100327303691": {
    "sku": "100327303691",
@@ -230,21 +230,6 @@
    "totalStock": 500,
    "soldPercent": 43,
    "bookingCount": 838
-  },
-  "100304227346": {
-   "sku": "100304227346",
-   "name": "知味观 中式糕点礼盒270g(9味)",
-   "price": 31.18,
-   "listPrice": 62.38,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 85
   }
  }
 }
