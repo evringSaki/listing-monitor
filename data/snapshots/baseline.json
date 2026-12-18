@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-18 09:20",
+ "capturedAt": "2026-12-18 09:25",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -28,10 +28,10 @@
    "listPrice": 89.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩99798件",
+   "stockText": "仅剩99797件",
    "start": "2026-11-18 20:12",
    "startTs": 1795003977000,
-   "remainNum": 99798,
+   "remainNum": 99797,
    "totalStock": 100000,
    "soldPercent": 0,
    "bookingCount": 761
@@ -43,13 +43,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩334件",
+   "stockText": "仅剩332件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 334,
+   "remainNum": 332,
    "totalStock": 500,
-   "soldPercent": 33,
-   "bookingCount": 620
+   "soldPercent": 34,
+   "bookingCount": 624
   },
   "100268301739": {
    "sku": "100268301739",
@@ -58,12 +58,12 @@
    "listPrice": 11.85,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩578件",
+   "stockText": "仅剩490件",
    "start": "2026-12-17 10:49",
    "startTs": 1797475782000,
-   "remainNum": 578,
+   "remainNum": 490,
    "totalStock": 4000,
-   "soldPercent": 86,
+   "soldPercent": 88,
    "bookingCount": 0
   },
   "100341612760": {
@@ -79,37 +79,7 @@
    "remainNum": 38,
    "totalStock": 100,
    "soldPercent": 62,
-   "bookingCount": 706
-  },
-  "10240687778267": {
-   "sku": "10240687778267",
-   "name": "桃木剑葫芦斧钥匙扣",
-   "price": 1,
-   "listPrice": 8.19,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩336件",
-   "start": "2026-12-15 13:50",
-   "startTs": 1797313817000,
-   "remainNum": 336,
-   "totalStock": 500,
-   "soldPercent": 33,
-   "bookingCount": 636
-  },
-  "10240687880740": {
-   "sku": "10240687880740",
-   "name": "桃木无事牌儿童平安挂件",
-   "price": 1,
-   "listPrice": 8.39,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩464件",
-   "start": "2026-12-15 13:54",
-   "startTs": 1797314079000,
-   "remainNum": 464,
-   "totalStock": 500,
-   "soldPercent": 7,
-   "bookingCount": 0
+   "bookingCount": 707
   },
   "10240683098639": {
    "sku": "10240683098639",
@@ -124,7 +94,22 @@
    "remainNum": 301,
    "totalStock": 500,
    "soldPercent": 40,
-   "bookingCount": 777
+   "bookingCount": 779
+  },
+  "10240687778267": {
+   "sku": "10240687778267",
+   "name": "桃木剑葫芦斧钥匙扣",
+   "price": 1,
+   "listPrice": 8.19,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩335件",
+   "start": "2026-12-15 13:50",
+   "startTs": 1797313817000,
+   "remainNum": 335,
+   "totalStock": 500,
+   "soldPercent": 33,
+   "bookingCount": 638
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -141,6 +126,21 @@
    "soldPercent": 7,
    "bookingCount": 0
   },
+  "10240687880740": {
+   "sku": "10240687880740",
+   "name": "桃木无事牌儿童平安挂件",
+   "price": 1,
+   "listPrice": 8.39,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩464件",
+   "start": "2026-12-15 13:54",
+   "startTs": 1797314079000,
+   "remainNum": 464,
+   "totalStock": 500,
+   "soldPercent": 7,
+   "bookingCount": 0
+  },
   "10240048651320": {
    "sku": "10240048651320",
    "name": "国潮生肖小羊福字吊牌羊年本命年手链女新年转运礼物送女朋友礼物 红色【小羊】",
@@ -148,13 +148,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩308件",
+   "stockText": "仅剩305件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 308,
+   "remainNum": 305,
    "totalStock": 500,
-   "soldPercent": 38,
-   "bookingCount": 692
+   "soldPercent": 39,
+   "bookingCount": 705
   },
   "100447059470": {
    "sku": "100447059470",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 375,
    "soldPercent": null,
-   "bookingCount": 4005
+   "bookingCount": 4050
   },
   "100234312431": {
    "sku": "100234312431",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 137
+   "bookingCount": 140
   },
   "100185666589": {
    "sku": "100185666589",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 1405
+   "bookingCount": 1434
   },
   "100113242657": {
    "sku": "100113242657",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 220
+   "bookingCount": 224
   },
   "100211801205": {
    "sku": "100211801205",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 23
+   "bookingCount": 25
   },
   "100367530924": {
    "sku": "100367530924",
@@ -274,7 +274,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 81
+   "bookingCount": 86
   },
   "100096279413": {
    "sku": "100096279413",
