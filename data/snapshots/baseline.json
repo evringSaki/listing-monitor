@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-18 18:20",
- "count": 19,
+ "capturedAt": "2026-12-18 18:25",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -275,21 +275,6 @@
    "totalStock": 20,
    "soldPercent": null,
    "bookingCount": 122
-  },
-  "100096279413": {
-   "sku": "100096279413",
-   "name": "知味观中式糕点礼盒196g",
-   "price": 20,
-   "listPrice": 40,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 24
   }
  }
 }
