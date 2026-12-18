@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-18 10:20",
- "count": 20,
+ "capturedAt": "2026-12-18 10:25",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -58,10 +58,10 @@
    "listPrice": 11.85,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩210件",
+   "stockText": "仅剩211件",
    "start": "2026-12-17 10:49",
    "startTs": 1797475782000,
-   "remainNum": 210,
+   "remainNum": 211,
    "totalStock": 4000,
    "soldPercent": 95,
    "bookingCount": 0
@@ -109,7 +109,7 @@
    "remainNum": 328,
    "totalStock": 500,
    "soldPercent": 34,
-   "bookingCount": 662
+   "bookingCount": 661
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 1635
+   "bookingCount": 1636
   },
   "100113242657": {
    "sku": "100113242657",
@@ -290,21 +290,6 @@
    "totalStock": 125,
    "soldPercent": null,
    "bookingCount": 1321
-  },
-  "100447059470": {
-   "sku": "100447059470",
-   "name": "MOONY尤妮佳皇家夜用拉拉裤试用装L4整夜亲肤睡睡裤尿不湿婴儿纸尿裤",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "upcoming",
-   "statusText": "10:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-18 10:00",
-   "startTs": 1797559200000,
-   "remainNum": null,
-   "totalStock": 375,
-   "soldPercent": null,
-   "bookingCount": 4264
   }
  }
 }
