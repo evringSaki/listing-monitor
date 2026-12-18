@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-18 20:40",
- "count": 21,
+ "capturedAt": "2026-12-18 20:45",
+ "count": 15,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -34,7 +34,7 @@
    "remainNum": 383,
    "totalStock": 1000,
    "soldPercent": 62,
-   "bookingCount": 1383
+   "bookingCount": 1378
   },
   "100327303691": {
    "sku": "100327303691",
@@ -230,96 +230,6 @@
    "totalStock": 10,
    "soldPercent": 40,
    "bookingCount": 30
-  },
-  "100211801205": {
-   "sku": "100211801205",
-   "name": "海尔浴霸母婴HJC免费安装",
-   "price": 264.12,
-   "listPrice": 529,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 66
-  },
-  "100367530924": {
-   "sku": "100367530924",
-   "name": "徐福记蛋酥厚蛋沙琪玛230g",
-   "price": 5.5,
-   "listPrice": 11,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 86
-  },
-  "100449629448": {
-   "sku": "100449629448",
-   "name": "鲜窝窝 纯碱烤馍片原味360g",
-   "price": 6.9,
-   "listPrice": 13.8,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 84
-  },
-  "100446855716": {
-   "sku": "100446855716",
-   "name": "鲜窝窝 蓼花糖300克",
-   "price": 9.9,
-   "listPrice": 19.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 60
-  },
-  "100453712268": {
-   "sku": "100453712268",
-   "name": "好丽友巧克力派12枚新春装",
-   "price": 11.4,
-   "listPrice": 22,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 205
-  },
-  "100318263493": {
-   "sku": "100318263493",
-   "name": "【新品首发】金丝柔敏感肌纸尿裤NB5片超柔超吸超防漏",
-   "price": 1,
-   "listPrice": 12.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 1732
   }
  }
 }
