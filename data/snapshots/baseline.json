@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-18 10:15",
- "count": 19,
+ "capturedAt": "2026-12-18 10:20",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -49,7 +49,7 @@
    "remainNum": 326,
    "totalStock": 500,
    "soldPercent": 35,
-   "bookingCount": 639
+   "bookingCount": 644
   },
   "100268301739": {
    "sku": "100268301739",
@@ -58,12 +58,12 @@
    "listPrice": 11.85,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩354件",
+   "stockText": "仅剩210件",
    "start": "2026-12-17 10:49",
    "startTs": 1797475782000,
-   "remainNum": 354,
+   "remainNum": 210,
    "totalStock": 4000,
-   "soldPercent": 91,
+   "soldPercent": 95,
    "bookingCount": 0
   },
   "100341612760": {
@@ -79,7 +79,7 @@
    "remainNum": 38,
    "totalStock": 100,
    "soldPercent": 62,
-   "bookingCount": 710
+   "bookingCount": 711
   },
   "10240683098639": {
    "sku": "10240683098639",
@@ -88,13 +88,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩296件",
+   "stockText": "仅剩293件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 296,
+   "remainNum": 293,
    "totalStock": 500,
    "soldPercent": 41,
-   "bookingCount": 791
+   "bookingCount": 797
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -103,13 +103,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩330件",
+   "stockText": "仅剩328件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 330,
+   "remainNum": 328,
    "totalStock": 500,
    "soldPercent": 34,
-   "bookingCount": 644
+   "bookingCount": 662
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -118,10 +118,10 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩465件",
+   "stockText": "仅剩464件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 465,
+   "remainNum": 464,
    "totalStock": 500,
    "soldPercent": 7,
    "bookingCount": 0
@@ -148,28 +148,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩304件",
+   "stockText": "仅剩294件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 304,
+   "remainNum": 294,
    "totalStock": 500,
-   "soldPercent": 39,
-   "bookingCount": 718
-  },
-  "100447059470": {
-   "sku": "100447059470",
-   "name": "MOONY尤妮佳皇家夜用拉拉裤试用装L4整夜亲肤睡睡裤尿不湿婴儿纸尿裤",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "upcoming",
-   "statusText": "10:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-18 10:00",
-   "startTs": 1797559200000,
-   "remainNum": null,
-   "totalStock": 375,
-   "soldPercent": null,
-   "bookingCount": 4264
+   "soldPercent": 41,
+   "bookingCount": 730
   },
   "100234312431": {
    "sku": "100234312431",
@@ -184,7 +169,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 146
+   "bookingCount": 149
   },
   "100185666589": {
    "sku": "100185666589",
@@ -199,7 +184,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 1517
+   "bookingCount": 1635
   },
   "100113242657": {
    "sku": "100113242657",
@@ -214,7 +199,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 229
+   "bookingCount": 237
   },
   "100211801205": {
    "sku": "100211801205",
@@ -274,7 +259,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 88
+   "bookingCount": 93
   },
   "100096279413": {
    "sku": "100096279413",
@@ -289,7 +274,37 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 20
+   "bookingCount": 21
+  },
+  "100211775011": {
+   "sku": "100211775011",
+   "name": "海澜之家字母印花小马绣花卫衣",
+   "price": 1,
+   "listPrice": 168,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-18 20:00",
+   "startTs": 1797595200000,
+   "remainNum": null,
+   "totalStock": 125,
+   "soldPercent": null,
+   "bookingCount": 1321
+  },
+  "100447059470": {
+   "sku": "100447059470",
+   "name": "MOONY尤妮佳皇家夜用拉拉裤试用装L4整夜亲肤睡睡裤尿不湿婴儿纸尿裤",
+   "price": 1,
+   "listPrice": 9.9,
+   "status": "upcoming",
+   "statusText": "10:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-18 10:00",
+   "startTs": 1797559200000,
+   "remainNum": null,
+   "totalStock": 375,
+   "soldPercent": null,
+   "bookingCount": 4264
   }
  }
 }
