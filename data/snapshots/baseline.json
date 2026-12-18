@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-18 12:15",
- "count": 18,
+ "capturedAt": "2026-12-18 12:20",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,13 +13,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1866件",
+   "stockText": "仅剩1865件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1866,
+   "remainNum": 1865,
    "totalStock": 2000,
    "soldPercent": 7,
-   "bookingCount": 881
+   "bookingCount": 884
   },
   "100215868252": {
    "sku": "100215868252",
@@ -34,7 +34,7 @@
    "remainNum": 99796,
    "totalStock": 100000,
    "soldPercent": 0,
-   "bookingCount": 765
+   "bookingCount": 766
   },
   "10226266434929": {
    "sku": "10226266434929",
@@ -43,13 +43,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩321件",
+   "stockText": "仅剩320件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 321,
+   "remainNum": 320,
    "totalStock": 500,
    "soldPercent": 36,
-   "bookingCount": 663
+   "bookingCount": 667
   },
   "100341612760": {
    "sku": "100341612760",
@@ -73,13 +73,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩286件",
+   "stockText": "仅剩285件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 286,
+   "remainNum": 285,
    "totalStock": 500,
    "soldPercent": 43,
-   "bookingCount": 823
+   "bookingCount": 827
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -88,13 +88,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩320件",
+   "stockText": "仅剩318件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 320,
+   "remainNum": 318,
    "totalStock": 500,
    "soldPercent": 36,
-   "bookingCount": 678
+   "bookingCount": 682
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -133,13 +133,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩290件",
+   "stockText": "仅剩289件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 290,
+   "remainNum": 289,
    "totalStock": 500,
    "soldPercent": 42,
-   "bookingCount": 752
+   "bookingCount": 756
   },
   "100234312431": {
    "sku": "100234312431",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 155
+   "bookingCount": 157
   },
   "100185666589": {
    "sku": "100185666589",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 1746
+   "bookingCount": 1762
   },
   "100113242657": {
    "sku": "100113242657",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 245
+   "bookingCount": 250
   },
   "100211801205": {
    "sku": "100211801205",
@@ -231,6 +231,21 @@
    "soldPercent": null,
    "bookingCount": 28
   },
+  "100166072042": {
+   "sku": "100166072042",
+   "name": "五芳斋物华四时礼盒720g",
+   "price": 39.9,
+   "listPrice": 129,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-18 20:00",
+   "startTs": 1797595200000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 1
+  },
   "10218997771842": {
    "sku": "10218997771842",
    "name": "飘柔芦荟滋润去屑洗发水80g",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 103
+   "bookingCount": 104
   },
   "100096279413": {
    "sku": "100096279413",
