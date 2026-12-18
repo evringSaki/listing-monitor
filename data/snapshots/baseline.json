@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-18 13:30",
- "count": 19,
+ "capturedAt": "2026-12-18 13:35",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -260,36 +260,6 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 22
-  },
-  "100166072042": {
-   "sku": "100166072042",
-   "name": "五芳斋物华四时礼盒720g",
-   "price": 39.9,
-   "listPrice": 129,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": null,
-   "totalStock": 50,
-   "soldPercent": null,
-   "bookingCount": 2
-  },
-  "100449629448": {
-   "sku": "100449629448",
-   "name": "鲜窝窝 纯碱烤馍片原味360g",
-   "price": 6.9,
-   "listPrice": 13.8,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-18 20:00",
-   "startTs": 1797595200000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 5
   }
  }
 }
