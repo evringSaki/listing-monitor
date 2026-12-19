@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-19 11:05",
+ "capturedAt": "2026-12-19 11:10",
  "count": 17,
  "complete": true,
  "channel": "ssr",
@@ -13,13 +13,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩243件",
+   "stockText": "仅剩241件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 243,
+   "remainNum": 241,
    "totalStock": 500,
-   "soldPercent": 51,
-   "bookingCount": 898
+   "soldPercent": 52,
+   "bookingCount": 907
   },
   "100141691456": {
    "sku": "100141691456",
@@ -73,13 +73,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩257件",
+   "stockText": "仅剩256件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 257,
+   "remainNum": 256,
    "totalStock": 500,
    "soldPercent": 49,
-   "bookingCount": 918
+   "bookingCount": 924
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -88,12 +88,12 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩448件",
+   "stockText": "仅剩446件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 448,
+   "remainNum": 446,
    "totalStock": 500,
-   "soldPercent": 10,
+   "soldPercent": 11,
    "bookingCount": 0
   },
   "10240687880740": {
@@ -118,13 +118,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩236件",
+   "stockText": "仅剩234件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 236,
+   "remainNum": 234,
    "totalStock": 500,
    "soldPercent": 53,
-   "bookingCount": 959
+   "bookingCount": 964
   },
   "100011926482": {
    "sku": "100011926482",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 951
+   "bookingCount": 972
   },
   "100234312431": {
    "sku": "100234312431",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 164
+   "bookingCount": 165
   },
   "100113242657": {
    "sku": "100113242657",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 281
+   "bookingCount": 287
   },
   "100032848299": {
    "sku": "100032848299",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 2000,
    "soldPercent": null,
-   "bookingCount": 1025
+   "bookingCount": 1046
   },
   "100008081993": {
    "sku": "100008081993",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 930
+   "bookingCount": 952
   },
   "100367530924": {
    "sku": "100367530924",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 35
+   "bookingCount": 37
   },
   "100030608582": {
    "sku": "100030608582",
