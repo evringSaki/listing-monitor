@@ -1,26 +1,11 @@
 {
  "version": 1,
- "capturedAt": "2026-12-19 12:25",
+ "capturedAt": "2026-12-19 12:30",
  "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
-  "10226266434929": {
-   "sku": "10226266434929",
-   "name": "女盘玩配饰金丝檀8mm",
-   "price": 1,
-   "listPrice": 3.7,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩234件",
-   "start": "2026-12-15 13:37",
-   "startTs": 1797313039000,
-   "remainNum": 234,
-   "totalStock": 500,
-   "soldPercent": 53,
-   "bookingCount": 920
-  },
   "100141691456": {
    "sku": "100141691456",
    "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
@@ -28,28 +13,28 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1843件",
+   "stockText": "仅剩1842件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1843,
+   "remainNum": 1842,
    "totalStock": 2000,
    "soldPercent": 8,
-   "bookingCount": 961
+   "bookingCount": 963
   },
-  "10240683098639": {
-   "sku": "10240683098639",
-   "name": "桃木剑刀斧挂件福字雕纹",
+  "10226266434929": {
+   "sku": "10226266434929",
+   "name": "女盘玩配饰金丝檀8mm",
    "price": 1,
-   "listPrice": 8.29,
+   "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩199件",
-   "start": "2026-12-15 13:54",
-   "startTs": 1797314061000,
-   "remainNum": 199,
+   "stockText": "仅剩233件",
+   "start": "2026-12-15 13:37",
+   "startTs": 1797313039000,
+   "remainNum": 233,
    "totalStock": 500,
-   "soldPercent": 60,
-   "bookingCount": 1084
+   "soldPercent": 53,
+   "bookingCount": 927
   },
   "100341612760": {
    "sku": "100341612760",
@@ -64,7 +49,22 @@
    "remainNum": 27,
    "totalStock": 100,
    "soldPercent": 73,
-   "bookingCount": 791
+   "bookingCount": 795
+  },
+  "10240683098639": {
+   "sku": "10240683098639",
+   "name": "桃木剑刀斧挂件福字雕纹",
+   "price": 1,
+   "listPrice": 8.29,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩197件",
+   "start": "2026-12-15 13:54",
+   "startTs": 1797314061000,
+   "remainNum": 197,
+   "totalStock": 500,
+   "soldPercent": 61,
+   "bookingCount": 1088
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -73,13 +73,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩255件",
+   "stockText": "仅剩254件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 255,
+   "remainNum": 254,
    "totalStock": 500,
    "soldPercent": 49,
-   "bookingCount": 931
+   "bookingCount": 935
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -124,7 +124,7 @@
    "remainNum": 232,
    "totalStock": 500,
    "soldPercent": 54,
-   "bookingCount": 972
+   "bookingCount": 975
   },
   "100011926482": {
    "sku": "100011926482",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 1001
+   "bookingCount": 1013
   },
   "100234312431": {
    "sku": "100234312431",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 295
+   "bookingCount": 297
   },
   "100032848299": {
    "sku": "100032848299",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 2000,
    "soldPercent": null,
-   "bookingCount": 1081
+   "bookingCount": 1096
   },
   "100008081993": {
    "sku": "100008081993",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 1000,
    "soldPercent": null,
-   "bookingCount": 979
+   "bookingCount": 992
   },
   "100367530924": {
    "sku": "100367530924",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 42
+   "bookingCount": 43
   },
   "100344531795": {
    "sku": "100344531795",
