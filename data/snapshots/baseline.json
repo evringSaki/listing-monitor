@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-19 23:35",
+ "capturedAt": "2026-12-19 23:40",
  "count": 17,
  "complete": true,
  "channel": "ssr",
@@ -13,28 +13,13 @@
    "listPrice": 118,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩10件",
+   "stockText": "仅剩9件",
    "start": "2026-12-19 20:00",
    "startTs": 1797681600000,
-   "remainNum": 10,
+   "remainNum": 9,
    "totalStock": 10,
-   "soldPercent": 0,
-   "bookingCount": 43
-  },
-  "10240798568795": {
-   "sku": "10240798568795",
-   "name": "【已售40万+】贴春联对联专用双",
-   "price": 1.8,
-   "listPrice": 5.05,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩24件",
-   "start": "2026-12-19 20:00",
-   "startTs": 1797681600000,
-   "remainNum": 24,
-   "totalStock": 50,
-   "soldPercent": 52,
-   "bookingCount": 153
+   "soldPercent": 10,
+   "bookingCount": 44
   },
   "100452512752": {
    "sku": "100452512752",
@@ -49,7 +34,7 @@
    "remainNum": 9,
    "totalStock": 10,
    "soldPercent": 10,
-   "bookingCount": 53
+   "bookingCount": 54
   },
   "100110060041": {
    "sku": "100110060041",
@@ -64,7 +49,7 @@
    "remainNum": 48,
    "totalStock": 50,
    "soldPercent": 4,
-   "bookingCount": 42
+   "bookingCount": 43
   },
   "100296526169": {
    "sku": "100296526169",
@@ -79,7 +64,7 @@
    "remainNum": 49,
    "totalStock": 50,
    "soldPercent": 2,
-   "bookingCount": 48
+   "bookingCount": 49
   },
   "10240845436566": {
    "sku": "10240845436566",
@@ -118,13 +103,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩204件",
+   "stockText": "仅剩200件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 204,
+   "remainNum": 200,
    "totalStock": 500,
-   "soldPercent": 59,
-   "bookingCount": 1053
+   "soldPercent": 60,
+   "bookingCount": 1059
   },
   "100226142853": {
    "sku": "100226142853",
@@ -169,7 +154,7 @@
    "remainNum": 24,
    "totalStock": 100,
    "soldPercent": 76,
-   "bookingCount": 839
+   "bookingCount": 840
   },
   "10240683098639": {
    "sku": "10240683098639",
@@ -178,13 +163,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩157件",
+   "stockText": "仅剩153件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 157,
+   "remainNum": 153,
    "totalStock": 500,
    "soldPercent": 69,
-   "bookingCount": 1256
+   "bookingCount": 1267
   },
   "10240851205930": {
    "sku": "10240851205930",
@@ -199,7 +184,7 @@
    "remainNum": 50,
    "totalStock": 50,
    "soldPercent": 0,
-   "bookingCount": 20
+   "bookingCount": 21
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -208,13 +193,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩224件",
+   "stockText": "仅剩220件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 224,
+   "remainNum": 220,
    "totalStock": 500,
-   "soldPercent": 55,
-   "bookingCount": 1038
+   "soldPercent": 56,
+   "bookingCount": 1044
   },
   "10128165973868": {
    "sku": "10128165973868",
@@ -223,13 +208,13 @@
    "listPrice": 6.53,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩34件",
+   "stockText": "仅剩31件",
    "start": "2026-12-19 20:00",
    "startTs": 1797681600000,
-   "remainNum": 34,
+   "remainNum": 31,
    "totalStock": 50,
-   "soldPercent": 32,
-   "bookingCount": 61
+   "soldPercent": 38,
+   "bookingCount": 67
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -238,10 +223,10 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩437件",
+   "stockText": "仅剩436件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 437,
+   "remainNum": 436,
    "totalStock": 500,
    "soldPercent": 13,
    "bookingCount": 0
@@ -260,6 +245,21 @@
    "totalStock": 50,
    "soldPercent": 0,
    "bookingCount": 21
+  },
+  "10240798568795": {
+   "sku": "10240798568795",
+   "name": "【已售40万+】贴春联对联专用双",
+   "price": 1.8,
+   "listPrice": 5.05,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩24件",
+   "start": "2026-12-19 20:00",
+   "startTs": 1797681600000,
+   "remainNum": 24,
+   "totalStock": 50,
+   "soldPercent": 52,
+   "bookingCount": 153
   }
  }
 }
