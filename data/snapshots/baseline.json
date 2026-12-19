@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-19 23:40",
- "count": 17,
+ "capturedAt": "2026-12-19 23:45",
+ "count": 16,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -64,7 +64,7 @@
    "remainNum": 49,
    "totalStock": 50,
    "soldPercent": 2,
-   "bookingCount": 49
+   "bookingCount": 50
   },
   "10240845436566": {
    "sku": "10240845436566",
@@ -124,7 +124,7 @@
    "remainNum": 48,
    "totalStock": 50,
    "soldPercent": 4,
-   "bookingCount": 62
+   "bookingCount": 63
   },
   "10240939817056": {
    "sku": "10240939817056",
@@ -169,7 +169,7 @@
    "remainNum": 153,
    "totalStock": 500,
    "soldPercent": 69,
-   "bookingCount": 1267
+   "bookingCount": 1268
   },
   "10240851205930": {
    "sku": "10240851205930",
@@ -245,21 +245,6 @@
    "totalStock": 50,
    "soldPercent": 0,
    "bookingCount": 21
-  },
-  "10240798568795": {
-   "sku": "10240798568795",
-   "name": "【已售40万+】贴春联对联专用双",
-   "price": 1.8,
-   "listPrice": 5.05,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩24件",
-   "start": "2026-12-19 20:00",
-   "startTs": 1797681600000,
-   "remainNum": 24,
-   "totalStock": 50,
-   "soldPercent": 52,
-   "bookingCount": 153
   }
  }
 }
