@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-19 20:40",
- "count": 19,
+ "capturedAt": "2026-12-19 20:45",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -260,36 +260,6 @@
    "totalStock": 50,
    "soldPercent": 0,
    "bookingCount": 18
-  },
-  "100097972450": {
-   "sku": "100097972450",
-   "name": "芙清医用胶原膜1片",
-   "price": 1,
-   "listPrice": 21.01,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩601件",
-   "start": "2026-12-19 20:00",
-   "startTs": 1797681600000,
-   "remainNum": 601,
-   "totalStock": 2000,
-   "soldPercent": 70,
-   "bookingCount": 3824
-  },
-  "10238743494966": {
-   "sku": "10238743494966",
-   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 猪-猪事顺利",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩2件",
-   "start": "2026-12-19 20:00",
-   "startTs": 1797681600000,
-   "remainNum": 2,
-   "totalStock": 30,
-   "soldPercent": 93,
-   "bookingCount": 196
   }
  }
 }
