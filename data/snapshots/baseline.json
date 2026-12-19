@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-20 05:45",
- "count": 16,
+ "capturedAt": "2026-12-20 05:50",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -79,7 +79,7 @@
    "remainNum": 211,
    "totalStock": 500,
    "soldPercent": 58,
-   "bookingCount": 1077
+   "bookingCount": 1078
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 88
+   "bookingCount": 89
   },
   "100113242657": {
    "sku": "100113242657",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 149
+   "bookingCount": 150
   },
   "100304227346": {
    "sku": "100304227346",
@@ -170,6 +170,21 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 14
+  },
+  "100237415059": {
+   "sku": "100237415059",
+   "name": "三诺三合一体检仪+50试纸10试纸",
+   "price": 1,
+   "listPrice": 222.36,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-20 20:00",
+   "startTs": 1797768000000,
+   "remainNum": null,
+   "totalStock": 20,
+   "soldPercent": null,
+   "bookingCount": 109
   },
   "100367530924": {
    "sku": "100367530924",
