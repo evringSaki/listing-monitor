@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-21 18:01",
+ "capturedAt": "2026-12-21 18:05",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -19,7 +19,7 @@
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 31
+   "bookingCount": 32
   },
   "100341612760": {
    "sku": "100341612760",
@@ -43,13 +43,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩121件",
+   "stockText": "仅剩119件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 121,
+   "remainNum": 119,
    "totalStock": 500,
    "soldPercent": 76,
-   "bookingCount": 1282
+   "bookingCount": 1286
   },
   "100141691456": {
    "sku": "100141691456",
@@ -79,7 +79,7 @@
    "remainNum": 97,
    "totalStock": 500,
    "soldPercent": 81,
-   "bookingCount": 1383
+   "bookingCount": 1386
   },
   "10240683098639": {
    "sku": "10240683098639",
@@ -88,13 +88,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩45件",
+   "stockText": "仅剩44件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 45,
+   "remainNum": 44,
    "totalStock": 500,
    "soldPercent": 91,
-   "bookingCount": 1591
+   "bookingCount": 1593
   },
   "10240048651320": {
    "sku": "10240048651320",
@@ -103,13 +103,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩79件",
+   "stockText": "仅剩78件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 79,
+   "remainNum": 78,
    "totalStock": 500,
    "soldPercent": 84,
-   "bookingCount": 1503
+   "bookingCount": 1508
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 101
+   "bookingCount": 102
   },
   "100113242657": {
    "sku": "100113242657",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 173
+   "bookingCount": 174
   },
   "100261125628": {
    "sku": "100261125628",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 150,
    "soldPercent": null,
-   "bookingCount": 477
+   "bookingCount": 482
   },
   "100207580273": {
    "sku": "100207580273",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 225,
    "soldPercent": null,
-   "bookingCount": 720
+   "bookingCount": 738
   },
   "100454615864": {
    "sku": "100454615864",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 34
+   "bookingCount": 35
   },
   "100454609828": {
    "sku": "100454609828",
@@ -261,6 +261,21 @@
    "soldPercent": null,
    "bookingCount": 15
   },
+  "100430893496": {
+   "sku": "100430893496",
+   "name": "经典大容量吸管保温杯",
+   "price": 10,
+   "listPrice": 288,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-21 20:00",
+   "startTs": 1797854400000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 370
+  },
   "100434238778": {
    "sku": "100434238778",
    "name": "虎牌抗菌防护不锈钢保温杯",
@@ -275,21 +290,6 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 433
-  },
-  "100430893496": {
-   "sku": "100430893496",
-   "name": "经典大容量吸管保温杯",
-   "price": 10,
-   "listPrice": 288,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-21 20:00",
-   "startTs": 1797854400000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 366
   }
  }
 }
