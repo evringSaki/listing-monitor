@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-21 23:40",
+ "capturedAt": "2026-12-21 23:45",
  "count": 20,
  "complete": true,
  "channel": "ssr",
@@ -19,7 +19,7 @@
    "remainNum": 20,
    "totalStock": 20,
    "soldPercent": 0,
-   "bookingCount": 30
+   "bookingCount": 32
   },
   "100014099282": {
    "sku": "100014099282",
@@ -34,7 +34,7 @@
    "remainNum": 35,
    "totalStock": 50,
    "soldPercent": 30,
-   "bookingCount": 99
+   "bookingCount": 101
   },
   "100452512752": {
    "sku": "100452512752",
@@ -49,7 +49,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 57
+   "bookingCount": 59
   },
   "100455057576": {
    "sku": "100455057576",
@@ -64,7 +64,7 @@
    "remainNum": 7,
    "totalStock": 10,
    "soldPercent": 30,
-   "bookingCount": 59
+   "bookingCount": 61
   },
   "100349340543": {
    "sku": "100349340543",
@@ -124,7 +124,7 @@
    "remainNum": 5,
    "totalStock": 100,
    "soldPercent": 95,
-   "bookingCount": 977
+   "bookingCount": 978
   },
   "10226266434929": {
    "sku": "10226266434929",
@@ -133,28 +133,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩100件",
+   "stockText": "仅剩98件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 100,
+   "remainNum": 98,
    "totalStock": 500,
    "soldPercent": 80,
-   "bookingCount": 1336
-  },
-  "10237508094727": {
-   "sku": "10237508094727",
-   "name": "益生菌冻干山楂条60g",
-   "price": 11,
-   "listPrice": 29.87,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩168件",
-   "start": "2026-12-14 11:11",
-   "startTs": 1797217876000,
-   "remainNum": 168,
-   "totalStock": 200,
-   "soldPercent": 16,
-   "bookingCount": 139
+   "bookingCount": 1344
   },
   "100347096983": {
    "sku": "100347096983",
@@ -169,7 +154,7 @@
    "remainNum": 43,
    "totalStock": 45,
    "soldPercent": 4,
-   "bookingCount": 55
+   "bookingCount": 57
   },
   "100294483985": {
    "sku": "100294483985",
@@ -178,13 +163,13 @@
    "listPrice": 22.97,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩79件",
+   "stockText": "仅剩78件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 79,
+   "remainNum": 78,
    "totalStock": 200,
    "soldPercent": 61,
-   "bookingCount": 373
+   "bookingCount": 384
   },
   "100141691456": {
    "sku": "100141691456",
@@ -199,7 +184,7 @@
    "remainNum": 1816,
    "totalStock": 2000,
    "soldPercent": 9,
-   "bookingCount": 1133
+   "bookingCount": 1135
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -214,7 +199,7 @@
    "remainNum": 76,
    "totalStock": 500,
    "soldPercent": 85,
-   "bookingCount": 1435
+   "bookingCount": 1438
   },
   "100261842222": {
    "sku": "100261842222",
@@ -223,13 +208,13 @@
    "listPrice": 62.4,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩33件",
+   "stockText": "仅剩34件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 33,
+   "remainNum": 34,
    "totalStock": 50,
-   "soldPercent": 34,
-   "bookingCount": 177
+   "soldPercent": 32,
+   "bookingCount": 180
   },
   "10240683098639": {
    "sku": "10240683098639",
@@ -238,13 +223,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩22件",
+   "stockText": "仅剩21件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 22,
+   "remainNum": 21,
    "totalStock": 500,
    "soldPercent": 96,
-   "bookingCount": 1631
+   "bookingCount": 1633
   },
   "100226142853": {
    "sku": "100226142853",
@@ -259,7 +244,7 @@
    "remainNum": 48,
    "totalStock": 50,
    "soldPercent": 4,
-   "bookingCount": 40
+   "bookingCount": 41
   },
   "10240048651320": {
    "sku": "10240048651320",
@@ -268,13 +253,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩48件",
+   "stockText": "仅剩44件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 48,
+   "remainNum": 44,
    "totalStock": 500,
-   "soldPercent": 90,
-   "bookingCount": 1642
+   "soldPercent": 91,
+   "bookingCount": 1653
   },
   "100298229986": {
    "sku": "100298229986",
@@ -283,13 +268,13 @@
    "listPrice": 44.73,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩148件",
+   "stockText": "仅剩147件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 148,
+   "remainNum": 147,
    "totalStock": 200,
-   "soldPercent": 26,
-   "bookingCount": 236
+   "soldPercent": 27,
+   "bookingCount": 246
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -305,6 +290,21 @@
    "totalStock": 500,
    "soldPercent": 21,
    "bookingCount": 0
+  },
+  "10237508094727": {
+   "sku": "10237508094727",
+   "name": "益生菌冻干山楂条60g",
+   "price": 11,
+   "listPrice": 29.87,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩168件",
+   "start": "2026-12-14 11:11",
+   "startTs": 1797217876000,
+   "remainNum": 168,
+   "totalStock": 200,
+   "soldPercent": 16,
+   "bookingCount": 139
   }
  }
 }
