@@ -1,0 +1,19 @@
+node_modules/
+edge-profile-link/
+deploy/.env
+deploy/scf/.stage/
+*.log
+
+# ── 运行时产物一律不入库 ──
+# data/ 里的 trace（含 h5st/eid 签名）、快照历史、推送日志、CSV/JSON 归档
+# 都是易变/敏感数据，GitHub Actions 每次运行会重新生成。
+# baseline.json 含商品 SKU/价格/库存/预约人数（业务数据），一律不入库：
+# 基线只保留在运行主机本地，随仓库分发会导致业务数据公开。
+data/*
+!data/snapshots/
+data/snapshots/*
+
+.DS_Store
+# 部署打包产物
+*.tar.gz
+.git-rewrite/
