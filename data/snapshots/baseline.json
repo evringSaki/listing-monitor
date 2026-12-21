@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-21 21:20",
- "count": 18,
+ "capturedAt": "2026-12-21 21:25",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 20,
    "totalStock": 20,
    "soldPercent": 0,
-   "bookingCount": 26
+   "bookingCount": 27
   },
   "100014099282": {
    "sku": "100014099282",
@@ -28,13 +28,13 @@
    "listPrice": 38,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩40件",
+   "stockText": "仅剩37件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 40,
+   "remainNum": 37,
    "totalStock": 50,
-   "soldPercent": 20,
-   "bookingCount": 88
+   "soldPercent": 26,
+   "bookingCount": 92
   },
   "100452512752": {
    "sku": "100452512752",
@@ -49,7 +49,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 47
+   "bookingCount": 52
   },
   "100455057576": {
    "sku": "100455057576",
@@ -64,7 +64,22 @@
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 52
+   "bookingCount": 54
+  },
+  "10238743494971": {
+   "sku": "10238743494971",
+   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 兔-兔然暴富",
+   "price": 1,
+   "listPrice": 9.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩1件",
+   "start": "2026-12-21 20:00",
+   "startTs": 1797854400000,
+   "remainNum": 1,
+   "totalStock": 30,
+   "soldPercent": 97,
+   "bookingCount": 133
   },
   "100454609828": {
    "sku": "100454609828",
@@ -94,22 +109,7 @@
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 39
-  },
-  "10238743494971": {
-   "sku": "10238743494971",
-   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 兔-兔然暴富",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩4件",
-   "start": "2026-12-21 20:00",
-   "startTs": 1797854400000,
-   "remainNum": 4,
-   "totalStock": 30,
-   "soldPercent": 87,
-   "bookingCount": 127
+   "bookingCount": 43
   },
   "100349340543": {
    "sku": "100349340543",
@@ -118,13 +118,13 @@
    "listPrice": 269,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩5件",
+   "stockText": "仅剩6件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 5,
+   "remainNum": 6,
    "totalStock": 10,
-   "soldPercent": 50,
-   "bookingCount": 43
+   "soldPercent": 40,
+   "bookingCount": 45
   },
   "100341612760": {
    "sku": "100341612760",
@@ -141,6 +141,21 @@
    "soldPercent": 94,
    "bookingCount": 975
   },
+  "10226266434929": {
+   "sku": "10226266434929",
+   "name": "女盘玩配饰金丝檀8mm",
+   "price": 1,
+   "listPrice": 3.7,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩103件",
+   "start": "2026-12-15 13:37",
+   "startTs": 1797313039000,
+   "remainNum": 103,
+   "totalStock": 500,
+   "soldPercent": 79,
+   "bookingCount": 1321
+  },
   "100347096983": {
    "sku": "100347096983",
    "name": "京红运纯钛吸管杯400ml",
@@ -154,7 +169,7 @@
    "remainNum": 44,
    "totalStock": 45,
    "soldPercent": 2,
-   "bookingCount": 47
+   "bookingCount": 49
   },
   "100294483985": {
    "sku": "100294483985",
@@ -163,28 +178,13 @@
    "listPrice": 22.97,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩114件",
+   "stockText": "仅剩103件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 114,
+   "remainNum": 103,
    "totalStock": 200,
-   "soldPercent": 43,
-   "bookingCount": 301
-  },
-  "10226266434929": {
-   "sku": "10226266434929",
-   "name": "女盘玩配饰金丝檀8mm",
-   "price": 1,
-   "listPrice": 3.7,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩106件",
-   "start": "2026-12-15 13:37",
-   "startTs": 1797313039000,
-   "remainNum": 106,
-   "totalStock": 500,
-   "soldPercent": 79,
-   "bookingCount": 1316
+   "soldPercent": 49,
+   "bookingCount": 321
   },
   "100141691456": {
    "sku": "100141691456",
@@ -193,13 +193,28 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1818件",
+   "stockText": "仅剩1817件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1818,
+   "remainNum": 1817,
    "totalStock": 2000,
    "soldPercent": 9,
-   "bookingCount": 1125
+   "bookingCount": 1126
+  },
+  "10240687778267": {
+   "sku": "10240687778267",
+   "name": "桃木剑葫芦斧钥匙扣",
+   "price": 1,
+   "listPrice": 8.19,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩80件",
+   "start": "2026-12-15 13:50",
+   "startTs": 1797313817000,
+   "remainNum": 80,
+   "totalStock": 500,
+   "soldPercent": 84,
+   "bookingCount": 1425
   },
   "100261842222": {
    "sku": "100261842222",
@@ -214,22 +229,22 @@
    "remainNum": 38,
    "totalStock": 50,
    "soldPercent": 24,
-   "bookingCount": 147
+   "bookingCount": 151
   },
-  "10240687778267": {
-   "sku": "10240687778267",
-   "name": "桃木剑葫芦斧钥匙扣",
+  "10240683098639": {
+   "sku": "10240683098639",
+   "name": "桃木剑刀斧挂件福字雕纹",
    "price": 1,
-   "listPrice": 8.19,
+   "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩83件",
-   "start": "2026-12-15 13:50",
-   "startTs": 1797313817000,
-   "remainNum": 83,
+   "stockText": "仅剩31件",
+   "start": "2026-12-15 13:54",
+   "startTs": 1797314061000,
+   "remainNum": 31,
    "totalStock": 500,
-   "soldPercent": 83,
-   "bookingCount": 1420
+   "soldPercent": 94,
+   "bookingCount": 1619
   },
   "100226142853": {
    "sku": "100226142853",
@@ -246,20 +261,20 @@
    "soldPercent": 4,
    "bookingCount": 38
   },
-  "10240683098639": {
-   "sku": "10240683098639",
-   "name": "桃木剑刀斧挂件福字雕纹",
+  "10240048651320": {
+   "sku": "10240048651320",
+   "name": "国潮生肖小羊福字吊牌羊年本命年手链女新年转运礼物送女朋友礼物 红色【小羊】",
    "price": 1,
-   "listPrice": 8.29,
+   "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩34件",
-   "start": "2026-12-15 13:54",
-   "startTs": 1797314061000,
-   "remainNum": 34,
+   "stockText": "仅剩55件",
+   "start": "2026-12-15 13:48",
+   "startTs": 1797313726000,
+   "remainNum": 55,
    "totalStock": 500,
-   "soldPercent": 93,
-   "bookingCount": 1613
+   "soldPercent": 89,
+   "bookingCount": 1607
   },
   "100298229986": {
    "sku": "100298229986",
@@ -268,13 +283,13 @@
    "listPrice": 44.73,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩165件",
+   "stockText": "仅剩161件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 165,
+   "remainNum": 161,
    "totalStock": 200,
-   "soldPercent": 18,
-   "bookingCount": 187
+   "soldPercent": 19,
+   "bookingCount": 199
   }
  }
 }
