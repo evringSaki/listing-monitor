@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-21 20:45",
- "count": 17,
+ "capturedAt": "2026-12-21 20:50",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -36,6 +36,21 @@
    "soldPercent": 18,
    "bookingCount": 84
   },
+  "10240732401583": {
+   "sku": "10240732401583",
+   "name": "【宝宝周岁礼物】六合一忙碌屋桌",
+   "price": 0.8,
+   "listPrice": 499,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩18件",
+   "start": "2026-12-21 20:00",
+   "startTs": 1797854400000,
+   "remainNum": 18,
+   "totalStock": 20,
+   "soldPercent": 10,
+   "bookingCount": 66
+  },
   "100452512752": {
    "sku": "100452512752",
    "name": "澳门英记迷你蛋黄杏仁饼140g",
@@ -50,6 +65,21 @@
    "totalStock": 10,
    "soldPercent": 0,
    "bookingCount": 45
+  },
+  "100281946430": {
+   "sku": "100281946430",
+   "name": "海澜之家字母印花小马绣花卫衣",
+   "price": 1,
+   "listPrice": 138,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩29件",
+   "start": "2026-12-21 20:00",
+   "startTs": 1797854400000,
+   "remainNum": 29,
+   "totalStock": 31,
+   "soldPercent": 6,
+   "bookingCount": 108
   },
   "100454609828": {
    "sku": "100454609828",
@@ -186,6 +216,21 @@
    "soldPercent": 77,
    "bookingCount": 1310
   },
+  "10237508094727": {
+   "sku": "10237508094727",
+   "name": "益生菌冻干山楂条60g",
+   "price": 11,
+   "listPrice": 29.87,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩168件",
+   "start": "2026-12-14 11:11",
+   "startTs": 1797217876000,
+   "remainNum": 168,
+   "totalStock": 200,
+   "soldPercent": 16,
+   "bookingCount": 138
+  },
   "100261842222": {
    "sku": "100261842222",
    "name": "泸溪河 泸家有礼礼盒 1070g",
@@ -253,10 +298,10 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩36件",
+   "stockText": "仅剩37件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 36,
+   "remainNum": 37,
    "totalStock": 500,
    "soldPercent": 93,
    "bookingCount": 1611
