@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 06:30",
+ "capturedAt": "2026-12-22 06:35",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -19,7 +19,7 @@
    "remainNum": 3,
    "totalStock": 100,
    "soldPercent": 97,
-   "bookingCount": 993
+   "bookingCount": 994
   },
   "10226266434929": {
    "sku": "10226266434929",
@@ -34,7 +34,7 @@
    "remainNum": 91,
    "totalStock": 500,
    "soldPercent": 82,
-   "bookingCount": 1359
+   "bookingCount": 1360
   },
   "100141691456": {
    "sku": "100141691456",
@@ -64,7 +64,7 @@
    "remainNum": 72,
    "totalStock": 500,
    "soldPercent": 86,
-   "bookingCount": 1451
+   "bookingCount": 1452
   },
   "10240683098639": {
    "sku": "10240683098639",
@@ -73,13 +73,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩17件",
+   "stockText": "仅剩16件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 17,
+   "remainNum": 16,
    "totalStock": 500,
    "soldPercent": 97,
-   "bookingCount": 1647
+   "bookingCount": 1651
   },
   "10240048651320": {
    "sku": "10240048651320",
@@ -94,7 +94,7 @@
    "remainNum": 31,
    "totalStock": 500,
    "soldPercent": 94,
-   "bookingCount": 1699
+   "bookingCount": 1700
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 85
+   "bookingCount": 86
   },
   "100113242657": {
    "sku": "100113242657",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 144
+   "bookingCount": 146
   },
   "100367530924": {
    "sku": "100367530924",
@@ -274,7 +274,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 43
+   "bookingCount": 44
   },
   "10238743263273": {
    "sku": "10238743263273",
@@ -289,7 +289,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 96
+   "bookingCount": 98
   }
  }
 }
