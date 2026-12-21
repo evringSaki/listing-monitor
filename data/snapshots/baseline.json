@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-21 21:50",
- "count": 20,
+ "capturedAt": "2026-12-21 21:55",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": 500,
    "soldPercent": 21,
    "bookingCount": 0
-  },
-  "10238743494971": {
-   "sku": "10238743494971",
-   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 兔-兔然暴富",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-21 20:00",
-   "startTs": 1797854400000,
-   "remainNum": 1,
-   "totalStock": 30,
-   "soldPercent": 97,
-   "bookingCount": 133
   }
  }
 }
