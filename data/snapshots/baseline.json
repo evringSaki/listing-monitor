@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-21 21:45",
- "count": 19,
+ "capturedAt": "2026-12-21 21:50",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -28,13 +28,13 @@
    "listPrice": 38,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩37件",
+   "stockText": "仅剩35件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 37,
+   "remainNum": 35,
    "totalStock": 50,
-   "soldPercent": 26,
-   "bookingCount": 92
+   "soldPercent": 30,
+   "bookingCount": 93
   },
   "100452512752": {
    "sku": "100452512752",
@@ -49,7 +49,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 52
+   "bookingCount": 53
   },
   "100455057576": {
    "sku": "100455057576",
@@ -58,28 +58,28 @@
    "listPrice": 233.81,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩8件",
+   "stockText": "仅剩7件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 8,
+   "remainNum": 7,
    "totalStock": 10,
-   "soldPercent": 20,
-   "bookingCount": 54
+   "soldPercent": 30,
+   "bookingCount": 58
   },
-  "10238743494971": {
-   "sku": "10238743494971",
-   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 兔-兔然暴富",
-   "price": 1,
-   "listPrice": 9.9,
+  "100349340543": {
+   "sku": "100349340543",
+   "name": "春江月山核桃仁礼盒500g送礼",
+   "price": 113.9,
+   "listPrice": 269,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1件",
+   "stockText": "仅剩6件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 1,
-   "totalStock": 30,
-   "soldPercent": 97,
-   "bookingCount": 133
+   "remainNum": 6,
+   "totalStock": 10,
+   "soldPercent": 40,
+   "bookingCount": 47
   },
   "100454609828": {
    "sku": "100454609828",
@@ -109,22 +109,7 @@
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 43
-  },
-  "100349340543": {
-   "sku": "100349340543",
-   "name": "春江月山核桃仁礼盒500g送礼",
-   "price": 113.9,
-   "listPrice": 269,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩6件",
-   "start": "2026-12-21 20:00",
-   "startTs": 1797854400000,
-   "remainNum": 6,
-   "totalStock": 10,
-   "soldPercent": 40,
-   "bookingCount": 45
+   "bookingCount": 44
   },
   "100341612760": {
    "sku": "100341612760",
@@ -154,7 +139,7 @@
    "remainNum": 103,
    "totalStock": 500,
    "soldPercent": 79,
-   "bookingCount": 1321
+   "bookingCount": 1326
   },
   "100347096983": {
    "sku": "100347096983",
@@ -169,7 +154,7 @@
    "remainNum": 44,
    "totalStock": 45,
    "soldPercent": 2,
-   "bookingCount": 49
+   "bookingCount": 50
   },
   "100294483985": {
    "sku": "100294483985",
@@ -178,13 +163,13 @@
    "listPrice": 22.97,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩103件",
+   "stockText": "仅剩102件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 103,
+   "remainNum": 102,
    "totalStock": 200,
    "soldPercent": 49,
-   "bookingCount": 321
+   "bookingCount": 331
   },
   "100141691456": {
    "sku": "100141691456",
@@ -199,7 +184,7 @@
    "remainNum": 1817,
    "totalStock": 2000,
    "soldPercent": 9,
-   "bookingCount": 1126
+   "bookingCount": 1128
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -208,13 +193,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩80件",
+   "stockText": "仅剩79件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 80,
+   "remainNum": 79,
    "totalStock": 500,
    "soldPercent": 84,
-   "bookingCount": 1425
+   "bookingCount": 1429
   },
   "100261842222": {
    "sku": "100261842222",
@@ -223,13 +208,13 @@
    "listPrice": 62.4,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩38件",
+   "stockText": "仅剩37件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 38,
+   "remainNum": 37,
    "totalStock": 50,
-   "soldPercent": 24,
-   "bookingCount": 151
+   "soldPercent": 26,
+   "bookingCount": 157
   },
   "10240683098639": {
    "sku": "10240683098639",
@@ -238,13 +223,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩31件",
+   "stockText": "仅剩28件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 31,
+   "remainNum": 28,
    "totalStock": 500,
    "soldPercent": 94,
-   "bookingCount": 1619
+   "bookingCount": 1624
   },
   "100226142853": {
    "sku": "100226142853",
@@ -268,13 +253,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩55件",
+   "stockText": "仅剩53件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 55,
+   "remainNum": 53,
    "totalStock": 500,
    "soldPercent": 89,
-   "bookingCount": 1607
+   "bookingCount": 1618
   },
   "100298229986": {
    "sku": "100298229986",
@@ -283,13 +268,43 @@
    "listPrice": 44.73,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩161件",
+   "stockText": "仅剩157件",
    "start": "2026-12-21 20:00",
    "startTs": 1797854400000,
-   "remainNum": 161,
+   "remainNum": 157,
    "totalStock": 200,
-   "soldPercent": 19,
-   "bookingCount": 199
+   "soldPercent": 21,
+   "bookingCount": 208
+  },
+  "10240688212060": {
+   "sku": "10240688212060",
+   "name": "桃木平安扣宝宝手链",
+   "price": 1,
+   "listPrice": 7.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩394件",
+   "start": "2026-12-15 13:50",
+   "startTs": 1797313833000,
+   "remainNum": 394,
+   "totalStock": 500,
+   "soldPercent": 21,
+   "bookingCount": 0
+  },
+  "10238743494971": {
+   "sku": "10238743494971",
+   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 兔-兔然暴富",
+   "price": 1,
+   "listPrice": 9.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩1件",
+   "start": "2026-12-21 20:00",
+   "startTs": 1797854400000,
+   "remainNum": 1,
+   "totalStock": 30,
+   "soldPercent": 97,
+   "bookingCount": 133
   }
  }
 }
