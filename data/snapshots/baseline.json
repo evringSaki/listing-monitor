@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 16:30",
- "count": 19,
+ "capturedAt": "2026-12-22 16:35",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 1809,
    "totalStock": 2000,
    "soldPercent": 10,
-   "bookingCount": 1163
+   "bookingCount": 1164
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -28,13 +28,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩42件",
+   "stockText": "仅剩41件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 42,
+   "remainNum": 41,
    "totalStock": 500,
    "soldPercent": 92,
-   "bookingCount": 1521
+   "bookingCount": 1523
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -79,7 +79,7 @@
    "remainNum": 75,
    "totalStock": 500,
    "soldPercent": 85,
-   "bookingCount": 1403
+   "bookingCount": 1404
   },
   "100234312431": {
    "sku": "100234312431",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 144
+   "bookingCount": 147
   },
   "100113242657": {
    "sku": "100113242657",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 259
+   "bookingCount": 266
   },
   "100367530924": {
    "sku": "100367530924",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 37
+   "bookingCount": 38
   },
   "100462068268": {
    "sku": "100462068268",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 13
+   "bookingCount": 14
   },
   "100452412994": {
    "sku": "100452412994",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 5
+   "bookingCount": 9
   },
   "100260017814": {
    "sku": "100260017814",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 6
+   "bookingCount": 9
   },
   "100048989625": {
    "sku": "100048989625",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 15,
    "soldPercent": null,
-   "bookingCount": 25
+   "bookingCount": 29
   },
   "100233151709": {
    "sku": "100233151709",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 52
+   "bookingCount": 55
   },
   "100134041783": {
    "sku": "100134041783",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 50
+   "bookingCount": 52
   },
   "100452512752": {
    "sku": "100452512752",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 18
+   "bookingCount": 20
   },
   "100345789971": {
    "sku": "100345789971",
@@ -244,7 +244,22 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 20
+   "bookingCount": 21
+  },
+  "100119608705": {
+   "sku": "100119608705",
+   "name": "乐乐桉洗衣机清洁剂250ml*4",
+   "price": 26.4,
+   "listPrice": 55,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-22 20:00",
+   "startTs": 1797940800000,
+   "remainNum": null,
+   "totalStock": 1000,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "100244910423": {
    "sku": "100244910423",
@@ -259,7 +274,7 @@
    "remainNum": null,
    "totalStock": 300,
    "soldPercent": null,
-   "bookingCount": 33
+   "bookingCount": 68
   },
   "100435203032": {
    "sku": "100435203032",
@@ -274,7 +289,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 76
+   "bookingCount": 77
   },
   "10238743494963": {
    "sku": "10238743494963",
