@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 16:35",
- "count": 20,
+ "capturedAt": "2026-12-22 16:40",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 15,
    "soldPercent": null,
-   "bookingCount": 29
+   "bookingCount": 28
   },
   "100233151709": {
    "sku": "100233151709",
@@ -290,21 +290,6 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 77
-  },
-  "10238743494963": {
-   "sku": "10238743494963",
-   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 鼠-鼠你最棒",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-22 20:00",
-   "startTs": 1797940800000,
-   "remainNum": null,
-   "totalStock": 30,
-   "soldPercent": null,
-   "bookingCount": 69
   }
  }
 }
