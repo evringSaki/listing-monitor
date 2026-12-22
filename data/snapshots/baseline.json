@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 20:30",
- "count": 20,
+ "capturedAt": "2026-12-22 20:35",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 77
-  },
-  "100134041783": {
-   "sku": "100134041783",
-   "name": "元朗荣华 蛋卷杂锦礼盒432g",
-   "price": 34,
-   "listPrice": 90.7,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-22 20:00",
-   "startTs": 1797940800000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 85
   }
  }
 }
