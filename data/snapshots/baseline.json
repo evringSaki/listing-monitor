@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 09:10",
- "count": 20,
+ "capturedAt": "2026-12-22 09:15",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": 30,
    "soldPercent": null,
    "bookingCount": 46
-  },
-  "10238743263273": {
-   "sku": "10238743263273",
-   "name": "羊年挂件招财kt猫马上有钱卡通吊坠表成含金包包手机饰品挂件 招财kt猫+小粉绳",
-   "price": 1,
-   "listPrice": 10.5,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-22 20:00",
-   "startTs": 1797940800000,
-   "remainNum": null,
-   "totalStock": 20,
-   "soldPercent": null,
-   "bookingCount": 103
   }
  }
 }
