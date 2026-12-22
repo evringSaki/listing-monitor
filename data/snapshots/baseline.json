@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 23:50",
+ "capturedAt": "2026-12-22 23:55",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -13,13 +13,13 @@
    "listPrice": 254,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩66件",
+   "stockText": "仅剩64件",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 66,
+   "remainNum": 64,
    "totalStock": 100,
-   "soldPercent": 34,
-   "bookingCount": 205
+   "soldPercent": 36,
+   "bookingCount": 214
   },
   "100048989625": {
    "sku": "100048989625",
@@ -28,13 +28,13 @@
    "listPrice": 99,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩7件",
+   "stockText": "仅剩5件",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 7,
+   "remainNum": 5,
    "totalStock": 15,
-   "soldPercent": 53,
-   "bookingCount": 73
+   "soldPercent": 67,
+   "bookingCount": 74
   },
   "100452512752": {
    "sku": "100452512752",
@@ -49,7 +49,7 @@
    "remainNum": 9,
    "totalStock": 10,
    "soldPercent": 10,
-   "bookingCount": 53
+   "bookingCount": 54
   },
   "100119608705": {
    "sku": "100119608705",
@@ -79,7 +79,7 @@
    "remainNum": 1804,
    "totalStock": 2000,
    "soldPercent": 10,
-   "bookingCount": 1186
+   "bookingCount": 1188
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -88,13 +88,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩21件",
+   "stockText": "仅剩18件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 21,
+   "remainNum": 18,
    "totalStock": 500,
    "soldPercent": 96,
-   "bookingCount": 1583
+   "bookingCount": 1587
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -118,10 +118,10 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩389件",
+   "stockText": "仅剩388件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 389,
+   "remainNum": 388,
    "totalStock": 500,
    "soldPercent": 22,
    "bookingCount": 0
@@ -133,13 +133,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩55件",
+   "stockText": "仅剩46件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 55,
+   "remainNum": 46,
    "totalStock": 500,
-   "soldPercent": 89,
-   "bookingCount": 1459
+   "soldPercent": 91,
+   "bookingCount": 1463
   },
   "100234312431": {
    "sku": "100234312431",
