@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 14:01",
+ "capturedAt": "2026-12-22 14:05",
  "count": 20,
  "complete": true,
  "channel": "ssr",
@@ -35,6 +35,21 @@
    "totalStock": 500,
    "soldPercent": 91,
    "bookingCount": 1506
+  },
+  "10237508094727": {
+   "sku": "10237508094727",
+   "name": "益生菌冻干山楂条60g",
+   "price": 11,
+   "listPrice": 29.87,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩168件",
+   "start": "2026-12-14 11:11",
+   "startTs": 1797217876000,
+   "remainNum": 168,
+   "totalStock": 200,
+   "soldPercent": 16,
+   "bookingCount": 139
   },
   "100341612760": {
    "sku": "100341612760",
@@ -290,21 +305,6 @@
    "totalStock": 30,
    "soldPercent": null,
    "bookingCount": 65
-  },
-  "10238743263273": {
-   "sku": "10238743263273",
-   "name": "羊年挂件招财kt猫马上有钱卡通吊坠表成含金包包手机饰品挂件 招财kt猫+小粉绳",
-   "price": 1,
-   "listPrice": 10.5,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-22 20:00",
-   "startTs": 1797940800000,
-   "remainNum": null,
-   "totalStock": 20,
-   "soldPercent": null,
-   "bookingCount": 133
   }
  }
 }
