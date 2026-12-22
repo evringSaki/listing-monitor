@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 22:05",
+ "capturedAt": "2026-12-22 22:10",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -13,13 +13,13 @@
    "listPrice": 254,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩73件",
+   "stockText": "仅剩71件",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 73,
+   "remainNum": 71,
    "totalStock": 100,
-   "soldPercent": 27,
-   "bookingCount": 168
+   "soldPercent": 29,
+   "bookingCount": 170
   },
   "100048989625": {
    "sku": "100048989625",
@@ -28,13 +28,13 @@
    "listPrice": 99,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩8件",
+   "stockText": "仅剩7件",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 8,
+   "remainNum": 7,
    "totalStock": 15,
-   "soldPercent": 47,
-   "bookingCount": 63
+   "soldPercent": 53,
+   "bookingCount": 66
   },
   "100452512752": {
    "sku": "100452512752",
@@ -49,7 +49,7 @@
    "remainNum": 9,
    "totalStock": 10,
    "soldPercent": 10,
-   "bookingCount": 41
+   "bookingCount": 43
   },
   "100119608705": {
    "sku": "100119608705",
@@ -66,21 +66,6 @@
    "soldPercent": 0,
    "bookingCount": 0
   },
-  "10238743494963": {
-   "sku": "10238743494963",
-   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 鼠-鼠你最棒",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-22 20:00",
-   "startTs": 1797940800000,
-   "remainNum": 1,
-   "totalStock": 30,
-   "soldPercent": 97,
-   "bookingCount": 179
-  },
   "100141691456": {
    "sku": "100141691456",
    "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
@@ -94,7 +79,7 @@
    "remainNum": 1804,
    "totalStock": 2000,
    "soldPercent": 10,
-   "bookingCount": 1180
+   "bookingCount": 1181
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -109,7 +94,7 @@
    "remainNum": 31,
    "totalStock": 500,
    "soldPercent": 94,
-   "bookingCount": 1565
+   "bookingCount": 1566
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -118,10 +103,10 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩384件",
+   "stockText": "仅剩383件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 384,
+   "remainNum": 383,
    "totalStock": 500,
    "soldPercent": 23,
    "bookingCount": 0
@@ -154,7 +139,22 @@
    "remainNum": 63,
    "totalStock": 500,
    "soldPercent": 87,
-   "bookingCount": 1436
+   "bookingCount": 1438
+  },
+  "10238743494963": {
+   "sku": "10238743494963",
+   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 鼠-鼠你最棒",
+   "price": 1,
+   "listPrice": 9.9,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-22 20:00",
+   "startTs": 1797940800000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 182
   },
   "100234312431": {
    "sku": "100234312431",
