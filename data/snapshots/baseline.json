@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 22:50",
+ "capturedAt": "2026-12-22 22:55",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -19,7 +19,7 @@
    "remainNum": 71,
    "totalStock": 100,
    "soldPercent": 29,
-   "bookingCount": 185
+   "bookingCount": 180
   },
   "100048989625": {
    "sku": "100048989625",
@@ -34,7 +34,7 @@
    "remainNum": 7,
    "totalStock": 15,
    "soldPercent": 53,
-   "bookingCount": 70
+   "bookingCount": 69
   },
   "100452512752": {
    "sku": "100452512752",
@@ -88,13 +88,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩26件",
+   "stockText": "仅剩28件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 26,
+   "remainNum": 28,
    "totalStock": 500,
-   "soldPercent": 95,
-   "bookingCount": 1575
+   "soldPercent": 94,
+   "bookingCount": 1574
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -103,12 +103,12 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩382件",
+   "stockText": "仅剩383件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 382,
+   "remainNum": 383,
    "totalStock": 500,
-   "soldPercent": 24,
+   "soldPercent": 23,
    "bookingCount": 0
   },
   "10240687880740": {
@@ -133,13 +133,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩58件",
+   "stockText": "仅剩60件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 58,
+   "remainNum": 60,
    "totalStock": 500,
    "soldPercent": 88,
-   "bookingCount": 1448
+   "bookingCount": 1443
   },
   "100234312431": {
    "sku": "100234312431",
@@ -211,10 +211,10 @@
    "stockText": "已售罄",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 44,
+   "remainNum": 43,
    "totalStock": 300,
-   "soldPercent": 85,
-   "bookingCount": 2832
+   "soldPercent": 86,
+   "bookingCount": 2831
   },
   "100113242657": {
    "sku": "100113242657",
