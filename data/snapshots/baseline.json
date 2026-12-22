@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 14:10",
- "count": 20,
+ "capturedAt": "2026-12-22 14:15",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -28,13 +28,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩43件",
+   "stockText": "仅剩44件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 43,
+   "remainNum": 44,
    "totalStock": 500,
    "soldPercent": 91,
-   "bookingCount": 1507
+   "bookingCount": 1506
   },
   "100341612760": {
    "sku": "100341612760",
@@ -290,21 +290,6 @@
    "totalStock": 30,
    "soldPercent": null,
    "bookingCount": 65
-  },
-  "10237508094727": {
-   "sku": "10237508094727",
-   "name": "益生菌冻干山楂条60g",
-   "price": 11,
-   "listPrice": 29.87,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩168件",
-   "start": "2026-12-14 11:11",
-   "startTs": 1797217876000,
-   "remainNum": 168,
-   "totalStock": 200,
-   "soldPercent": 16,
-   "bookingCount": 139
   }
  }
 }
