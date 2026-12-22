@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 15:35",
- "count": 19,
+ "capturedAt": "2026-12-22 15:40",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 1810,
    "totalStock": 2000,
    "soldPercent": 9,
-   "bookingCount": 1160
+   "bookingCount": 1161
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -34,7 +34,7 @@
    "remainNum": 43,
    "totalStock": 500,
    "soldPercent": 91,
-   "bookingCount": 1516
+   "bookingCount": 1517
   },
   "100341612760": {
    "sku": "100341612760",
@@ -88,13 +88,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩77件",
+   "stockText": "仅剩76件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 77,
+   "remainNum": 76,
    "totalStock": 500,
    "soldPercent": 85,
-   "bookingCount": 1401
+   "bookingCount": 1402
   },
   "100234312431": {
    "sku": "100234312431",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 141
+   "bookingCount": 144
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 250
+   "bookingCount": 255
   },
   "100367530924": {
    "sku": "100367530924",
@@ -261,6 +261,21 @@
    "soldPercent": null,
    "bookingCount": 20
   },
+  "100244910423": {
+   "sku": "100244910423",
+   "name": "保湿修护紧致晶透神仙水10ml",
+   "price": 5.9,
+   "listPrice": 200,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-22 20:00",
+   "startTs": 1797940800000,
+   "remainNum": null,
+   "totalStock": 300,
+   "soldPercent": null,
+   "bookingCount": 2
+  },
   "100435203032": {
    "sku": "100435203032",
    "name": "茅台飞天白酒500ml单瓶装",
@@ -274,7 +289,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 73
+   "bookingCount": 74
   },
   "10238743494963": {
    "sku": "10238743494963",
