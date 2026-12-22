@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 12:05",
- "count": 19,
+ "capturedAt": "2026-12-22 12:10",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -28,13 +28,28 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩52件",
+   "stockText": "仅剩51件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 52,
+   "remainNum": 51,
    "totalStock": 500,
    "soldPercent": 90,
-   "bookingCount": 1492
+   "bookingCount": 1493
+  },
+  "10237508094727": {
+   "sku": "10237508094727",
+   "name": "益生菌冻干山楂条60g",
+   "price": 11,
+   "listPrice": 29.87,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩168件",
+   "start": "2026-12-14 11:11",
+   "startTs": 1797217876000,
+   "remainNum": 168,
+   "totalStock": 200,
+   "soldPercent": 16,
+   "bookingCount": 139
   },
   "100341612760": {
    "sku": "100341612760",
@@ -49,22 +64,7 @@
    "remainNum": 2,
    "totalStock": 100,
    "soldPercent": 98,
-   "bookingCount": 1009
-  },
-  "10240048651320": {
-   "sku": "10240048651320",
-   "name": "国潮生肖小羊福字吊牌羊年本命年手链女新年转运礼物送女朋友礼物 红色【小羊】",
-   "price": 1,
-   "listPrice": 4.7,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩3件",
-   "start": "2026-12-15 13:48",
-   "startTs": 1797313726000,
-   "remainNum": 3,
-   "totalStock": 500,
-   "soldPercent": 99,
-   "bookingCount": 1766
+   "bookingCount": 1011
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -109,7 +109,7 @@
    "remainNum": 81,
    "totalStock": 500,
    "soldPercent": 84,
-   "bookingCount": 1379
+   "bookingCount": 1381
   },
   "100234312431": {
    "sku": "100234312431",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 118
+   "bookingCount": 119
   },
   "100113242657": {
    "sku": "100113242657",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 209
+   "bookingCount": 214
   },
   "100367530924": {
    "sku": "100367530924",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 5
+   "bookingCount": 7
   },
   "100048989625": {
    "sku": "100048989625",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 17
+   "bookingCount": 18
   },
   "100345789971": {
    "sku": "100345789971",
@@ -259,7 +259,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 56
+   "bookingCount": 59
   },
   "10238743494963": {
    "sku": "10238743494963",
@@ -289,7 +289,22 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 125
+   "bookingCount": 126
+  },
+  "10240048651320": {
+   "sku": "10240048651320",
+   "name": "国潮生肖小羊福字吊牌羊年本命年手链女新年转运礼物送女朋友礼物 红色【小羊】",
+   "price": 1,
+   "listPrice": 4.7,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩3件",
+   "start": "2026-12-15 13:48",
+   "startTs": 1797313726000,
+   "remainNum": 3,
+   "totalStock": 500,
+   "soldPercent": 99,
+   "bookingCount": 1766
   }
  }
 }
