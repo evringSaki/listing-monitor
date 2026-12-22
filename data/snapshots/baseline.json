@@ -1,11 +1,41 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 09:05",
- "count": 19,
+ "capturedAt": "2026-12-22 09:10",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
+  "100141691456": {
+   "sku": "100141691456",
+   "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
+   "price": 13.9,
+   "listPrice": 16.8,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩1813件",
+   "start": "2026-12-03 20:00",
+   "startTs": 1796299203000,
+   "remainNum": 1813,
+   "totalStock": 2000,
+   "soldPercent": 9,
+   "bookingCount": 1147
+  },
+  "10240687778267": {
+   "sku": "10240687778267",
+   "name": "桃木剑葫芦斧钥匙扣",
+   "price": 1,
+   "listPrice": 8.19,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩64件",
+   "start": "2026-12-15 13:50",
+   "startTs": 1797313817000,
+   "remainNum": 64,
+   "totalStock": 500,
+   "soldPercent": 87,
+   "bookingCount": 1470
+  },
   "100341612760": {
    "sku": "100341612760",
    "name": "麦田与你同款无糖水牛奶蛋糕400g",
@@ -21,51 +51,6 @@
    "soldPercent": 98,
    "bookingCount": 1001
   },
-  "10226266434929": {
-   "sku": "10226266434929",
-   "name": "女盘玩配饰金丝檀8mm",
-   "price": 1,
-   "listPrice": 3.7,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩90件",
-   "start": "2026-12-15 13:37",
-   "startTs": 1797313039000,
-   "remainNum": 90,
-   "totalStock": 500,
-   "soldPercent": 82,
-   "bookingCount": 1366
-  },
-  "100141691456": {
-   "sku": "100141691456",
-   "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
-   "price": 13.9,
-   "listPrice": 16.8,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1814件",
-   "start": "2026-12-03 20:00",
-   "startTs": 1796299203000,
-   "remainNum": 1814,
-   "totalStock": 2000,
-   "soldPercent": 9,
-   "bookingCount": 1145
-  },
-  "10240687778267": {
-   "sku": "10240687778267",
-   "name": "桃木剑葫芦斧钥匙扣",
-   "price": 1,
-   "listPrice": 8.19,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩66件",
-   "start": "2026-12-15 13:50",
-   "startTs": 1797313817000,
-   "remainNum": 66,
-   "totalStock": 500,
-   "soldPercent": 87,
-   "bookingCount": 1468
-  },
   "10240683098639": {
    "sku": "10240683098639",
    "name": "桃木剑刀斧挂件福字雕纹",
@@ -73,13 +58,13 @@
    "listPrice": 8.29,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩5件",
+   "stockText": "仅剩4件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314061000,
-   "remainNum": 5,
+   "remainNum": 4,
    "totalStock": 500,
    "soldPercent": 99,
-   "bookingCount": 1675
+   "bookingCount": 1678
   },
   "10240048651320": {
    "sku": "10240048651320",
@@ -88,13 +73,13 @@
    "listPrice": 4.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩24件",
+   "stockText": "仅剩13件",
    "start": "2026-12-15 13:48",
    "startTs": 1797313726000,
-   "remainNum": 24,
+   "remainNum": 13,
    "totalStock": 500,
-   "soldPercent": 95,
-   "bookingCount": 1722
+   "soldPercent": 97,
+   "bookingCount": 1723
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -126,6 +111,21 @@
    "soldPercent": 18,
    "bookingCount": 0
   },
+  "10226266434929": {
+   "sku": "10226266434929",
+   "name": "女盘玩配饰金丝檀8mm",
+   "price": 1,
+   "listPrice": 3.7,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩88件",
+   "start": "2026-12-15 13:37",
+   "startTs": 1797313039000,
+   "remainNum": 88,
+   "totalStock": 500,
+   "soldPercent": 82,
+   "bookingCount": 1369
+  },
   "100234312431": {
    "sku": "100234312431",
    "name": "【NO.1牙医认证】欧乐B iO儿童刷",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 93
+   "bookingCount": 95
   },
   "100113242657": {
    "sku": "100113242657",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 164
+   "bookingCount": 169
   },
   "100367530924": {
    "sku": "100367530924",
@@ -171,6 +171,21 @@
    "soldPercent": null,
    "bookingCount": 24
   },
+  "100462068268": {
+   "sku": "100462068268",
+   "name": "三只松鼠纯坚果礼盒1620g",
+   "price": 99,
+   "listPrice": 209.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-22 20:00",
+   "startTs": 1797940800000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
   "100048989625": {
    "sku": "100048989625",
    "name": "榴芒一刻 榴莲蛋卷礼盒320g",
@@ -185,6 +200,21 @@
    "totalStock": 15,
    "soldPercent": null,
    "bookingCount": 11
+  },
+  "100233151709": {
+   "sku": "100233151709",
+   "name": "比比赞蛋黄酥双拼礼盒1.2kg",
+   "price": 14.9,
+   "listPrice": 49.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-22 20:00",
+   "startTs": 1797940800000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 37
   },
   "100134041783": {
    "sku": "100134041783",
@@ -201,21 +231,6 @@
    "soldPercent": null,
    "bookingCount": 40
   },
-  "100233151709": {
-   "sku": "100233151709",
-   "name": "比比赞蛋黄酥双拼礼盒1.2kg",
-   "price": 14.9,
-   "listPrice": 49.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-22 20:00",
-   "startTs": 1797940800000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 35
-  },
   "100452512752": {
    "sku": "100452512752",
    "name": "澳门英记迷你蛋黄杏仁饼140g",
@@ -231,21 +246,6 @@
    "soldPercent": null,
    "bookingCount": 13
   },
-  "100435203032": {
-   "sku": "100435203032",
-   "name": "茅台飞天白酒500ml单瓶装",
-   "price": 1639,
-   "listPrice": 1999,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-22 20:00",
-   "startTs": 1797940800000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 42
-  },
   "100345789971": {
    "sku": "100345789971",
    "name": "比比赞无糖五黑桃酥礼盒1kg",
@@ -260,6 +260,21 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 14
+  },
+  "100435203032": {
+   "sku": "100435203032",
+   "name": "茅台飞天白酒500ml单瓶装",
+   "price": 1639,
+   "listPrice": 1999,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-22 20:00",
+   "startTs": 1797940800000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 43
   },
   "10238743494963": {
    "sku": "10238743494963",
