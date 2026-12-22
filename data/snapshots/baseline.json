@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 20:25",
- "count": 19,
+ "capturedAt": "2026-12-22 20:30",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,13 +13,13 @@
    "listPrice": 254,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩92件",
+   "stockText": "仅剩94件",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 92,
+   "remainNum": 94,
    "totalStock": 100,
-   "soldPercent": 8,
-   "bookingCount": 110
+   "soldPercent": 6,
+   "bookingCount": 101
   },
   "100048989625": {
    "sku": "100048989625",
@@ -34,7 +34,7 @@
    "remainNum": 9,
    "totalStock": 15,
    "soldPercent": 40,
-   "bookingCount": 55
+   "bookingCount": 54
   },
   "100452512752": {
    "sku": "100452512752",
@@ -43,13 +43,28 @@
    "listPrice": 71.33,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩9件",
+   "stockText": "仅剩10件",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 9,
+   "remainNum": 10,
    "totalStock": 10,
-   "soldPercent": 10,
-   "bookingCount": 36
+   "soldPercent": 0,
+   "bookingCount": 34
+  },
+  "100345789971": {
+   "sku": "100345789971",
+   "name": "比比赞无糖五黑桃酥礼盒1kg",
+   "price": 20.9,
+   "listPrice": 49.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩1件",
+   "start": "2026-12-22 20:00",
+   "startTs": 1797940800000,
+   "remainNum": 1,
+   "totalStock": 5,
+   "soldPercent": 80,
+   "bookingCount": 50
   },
   "100119608705": {
    "sku": "100119608705",
@@ -58,10 +73,10 @@
    "listPrice": 53,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩997件",
+   "stockText": "仅剩998件",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 997,
+   "remainNum": 998,
    "totalStock": 1000,
    "soldPercent": 0,
    "bookingCount": 0
@@ -73,13 +88,13 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩4件",
+   "stockText": "仅剩3件",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 4,
+   "remainNum": 3,
    "totalStock": 30,
-   "soldPercent": 87,
-   "bookingCount": 159
+   "soldPercent": 90,
+   "bookingCount": 153
   },
   "100141691456": {
    "sku": "100141691456",
@@ -94,7 +109,7 @@
    "remainNum": 1805,
    "totalStock": 2000,
    "soldPercent": 10,
-   "bookingCount": 1177
+   "bookingCount": 1176
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -109,7 +124,7 @@
    "remainNum": 36,
    "totalStock": 500,
    "soldPercent": 93,
-   "bookingCount": 1553
+   "bookingCount": 1552
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -214,7 +229,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 106
+   "bookingCount": 105
   },
   "100244910423": {
    "sku": "100244910423",
@@ -226,10 +241,10 @@
    "stockText": "已售罄",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 43,
+   "remainNum": 39,
    "totalStock": 300,
-   "soldPercent": 86,
-   "bookingCount": 2830
+   "soldPercent": 87,
+   "bookingCount": 2829
   },
   "100113242657": {
    "sku": "100113242657",
@@ -274,7 +289,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 78
+   "bookingCount": 77
   },
   "100134041783": {
    "sku": "100134041783",
