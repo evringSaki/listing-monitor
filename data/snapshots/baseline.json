@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 20:45",
- "count": 20,
+ "capturedAt": "2026-12-22 20:50",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 85
-  },
-  "100345789971": {
-   "sku": "100345789971",
-   "name": "比比赞无糖五黑桃酥礼盒1kg",
-   "price": 20.9,
-   "listPrice": 49.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-22 20:00",
-   "startTs": 1797940800000,
-   "remainNum": 1,
-   "totalStock": 5,
-   "soldPercent": 80,
-   "bookingCount": 50
   }
  }
 }
