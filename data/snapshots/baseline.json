@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 22:20",
+ "capturedAt": "2026-12-22 22:25",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -13,13 +13,13 @@
    "listPrice": 254,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩71件",
+   "stockText": "仅剩72件",
    "start": "2026-12-22 20:00",
    "startTs": 1797940800000,
-   "remainNum": 71,
+   "remainNum": 72,
    "totalStock": 100,
-   "soldPercent": 29,
-   "bookingCount": 170
+   "soldPercent": 28,
+   "bookingCount": 173
   },
   "100048989625": {
    "sku": "100048989625",
@@ -34,7 +34,7 @@
    "remainNum": 7,
    "totalStock": 15,
    "soldPercent": 53,
-   "bookingCount": 66
+   "bookingCount": 69
   },
   "100452512752": {
    "sku": "100452512752",
@@ -49,7 +49,7 @@
    "remainNum": 9,
    "totalStock": 10,
    "soldPercent": 10,
-   "bookingCount": 43
+   "bookingCount": 44
   },
   "100119608705": {
    "sku": "100119608705",
@@ -79,7 +79,7 @@
    "remainNum": 1804,
    "totalStock": 2000,
    "soldPercent": 10,
-   "bookingCount": 1182
+   "bookingCount": 1183
   },
   "10240687778267": {
    "sku": "10240687778267",
@@ -88,13 +88,13 @@
    "listPrice": 8.19,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩31件",
+   "stockText": "仅剩29件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313817000,
-   "remainNum": 31,
+   "remainNum": 29,
    "totalStock": 500,
    "soldPercent": 94,
-   "bookingCount": 1566
+   "bookingCount": 1568
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -118,12 +118,12 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩393件",
+   "stockText": "仅剩392件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 393,
+   "remainNum": 392,
    "totalStock": 500,
-   "soldPercent": 21,
+   "soldPercent": 22,
    "bookingCount": 0
   },
   "10226266434929": {
@@ -133,28 +133,13 @@
    "listPrice": 3.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩63件",
+   "stockText": "仅剩61件",
    "start": "2026-12-15 13:37",
    "startTs": 1797313039000,
-   "remainNum": 63,
+   "remainNum": 61,
    "totalStock": 500,
-   "soldPercent": 87,
-   "bookingCount": 1438
-  },
-  "10238743494963": {
-   "sku": "10238743494963",
-   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 鼠-鼠你最棒",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-22 20:00",
-   "startTs": 1797940800000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 182
+   "soldPercent": 88,
+   "bookingCount": 1439
   },
   "100234312431": {
    "sku": "100234312431",
@@ -290,6 +275,21 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 85
+  },
+  "10238743494963": {
+   "sku": "10238743494963",
+   "name": "本命年十二生肖含金手机贴金箔挂件2027年转运招财送礼装饰配件 鼠-鼠你最棒",
+   "price": 1,
+   "listPrice": 9.9,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-22 20:00",
+   "startTs": 1797940800000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 182
   }
  }
 }
