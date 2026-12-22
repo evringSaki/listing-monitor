@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-22 08:05",
+ "capturedAt": "2026-12-22 08:10",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -34,7 +34,7 @@
    "remainNum": 90,
    "totalStock": 500,
    "soldPercent": 82,
-   "bookingCount": 1363
+   "bookingCount": 1364
   },
   "100141691456": {
    "sku": "100141691456",
@@ -274,7 +274,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 45
+   "bookingCount": 46
   },
   "10238743263273": {
    "sku": "10238743263273",
