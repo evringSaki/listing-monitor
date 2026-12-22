@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-23 02:50",
+ "capturedAt": "2026-12-23 02:55",
  "count": 16,
  "complete": true,
  "channel": "ssr",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 431
+   "bookingCount": 430
   }
  }
 }
