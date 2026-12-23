@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 00:35",
- "count": 23,
+ "capturedAt": "2026-12-24 00:40",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,12 +13,12 @@
    "listPrice": 43,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩735件",
+   "stockText": "仅剩746件",
    "start": "2026-12-24 00:00",
    "startTs": 1798041602000,
-   "remainNum": 735,
+   "remainNum": 746,
    "totalStock": 1000,
-   "soldPercent": 27,
+   "soldPercent": 25,
    "bookingCount": 0
   },
   "100141691456": {
@@ -34,7 +34,7 @@
    "remainNum": 1791,
    "totalStock": 2000,
    "soldPercent": 10,
-   "bookingCount": 1274
+   "bookingCount": 1273
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -58,12 +58,12 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩295件",
+   "stockText": "仅剩297件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019487000,
-   "remainNum": 295,
+   "remainNum": 297,
    "totalStock": 300,
-   "soldPercent": 2,
+   "soldPercent": 1,
    "bookingCount": 56
   },
   "100113113873": {
@@ -73,12 +73,12 @@
    "listPrice": 17,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩738件",
+   "stockText": "仅剩747件",
    "start": "2026-12-24 00:00",
    "startTs": 1798041602000,
-   "remainNum": 738,
+   "remainNum": 747,
    "totalStock": 1000,
-   "soldPercent": 26,
+   "soldPercent": 25,
    "bookingCount": 0
   },
   "10130578724620": {
@@ -118,12 +118,12 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩98件",
+   "stockText": "仅剩100件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019512000,
-   "remainNum": 98,
+   "remainNum": 100,
    "totalStock": 100,
-   "soldPercent": 2,
+   "soldPercent": 0,
    "bookingCount": 40
   },
   "100234312431": {
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 86
+   "bookingCount": 84
   },
   "100452724310": {
    "sku": "100452724310",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 1231
+   "bookingCount": 1223
   },
   "100435203032": {
    "sku": "100435203032",
@@ -259,7 +259,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 39
+   "bookingCount": 38
   },
   "100165373972": {
    "sku": "100165373972",
@@ -290,66 +290,6 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 15
-  },
-  "100265525525": {
-   "sku": "100265525525",
-   "name": "宜婴弱酸轻薄便携装纸尿裤4片",
-   "price": 1,
-   "listPrice": 15.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-24 00:00",
-   "startTs": 1798041602000,
-   "remainNum": 12,
-   "totalStock": 600,
-   "soldPercent": 98,
-   "bookingCount": 2462
-  },
-  "100353945186": {
-   "sku": "100353945186",
-   "name": "宜婴防漏速吸便携装纸尿裤",
-   "price": 1,
-   "listPrice": 15.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-24 00:00",
-   "startTs": 1798041602000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 1589
-  },
-  "100265525511": {
-   "sku": "100265525511",
-   "name": "轻薄防漏透气试用装拉拉裤4片",
-   "price": 1,
-   "listPrice": 15.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-24 00:00",
-   "startTs": 1798041602000,
-   "remainNum": 6,
-   "totalStock": 600,
-   "soldPercent": 99,
-   "bookingCount": 2726
-  },
-  "100265525389": {
-   "sku": "100265525389",
-   "name": "宜婴超薄便携装纸尿裤M4片",
-   "price": 1,
-   "listPrice": 15.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-24 00:00",
-   "startTs": 1798041602000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 2178
   }
  }
 }
