@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-23 21:55",
+ "capturedAt": "2026-12-23 22:01",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -13,13 +13,13 @@
    "listPrice": 3448.51,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩326件",
+   "stockText": "仅剩325件",
    "start": "2026-12-23 20:00",
    "startTs": 1798027200000,
-   "remainNum": 326,
+   "remainNum": 325,
    "totalStock": 329,
    "soldPercent": 1,
-   "bookingCount": 77
+   "bookingCount": 82
   },
   "100452512752": {
    "sku": "100452512752",
@@ -34,7 +34,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 38
+   "bookingCount": 39
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -49,7 +49,7 @@
    "remainNum": 300,
    "totalStock": 300,
    "soldPercent": 0,
-   "bookingCount": 45
+   "bookingCount": 46
   },
   "100262645253": {
    "sku": "100262645253",
@@ -88,13 +88,13 @@
    "listPrice": 4522.41,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩294件",
+   "stockText": "仅剩292件",
    "start": "2026-12-23 20:00",
    "startTs": 1798027200000,
-   "remainNum": 294,
+   "remainNum": 292,
    "totalStock": 300,
-   "soldPercent": 2,
-   "bookingCount": 109
+   "soldPercent": 3,
+   "bookingCount": 121
   },
   "100141691456": {
    "sku": "100141691456",
@@ -103,13 +103,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1795件",
+   "stockText": "仅剩1794件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1795,
+   "remainNum": 1794,
    "totalStock": 2000,
    "soldPercent": 10,
-   "bookingCount": 1257
+   "bookingCount": 1259
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -133,12 +133,12 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩344件",
+   "stockText": "仅剩341件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 344,
+   "remainNum": 341,
    "totalStock": 500,
-   "soldPercent": 31,
+   "soldPercent": 32,
    "bookingCount": 0
   },
   "10240687880740": {
