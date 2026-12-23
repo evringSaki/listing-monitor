@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 00:30",
- "count": 19,
+ "capturedAt": "2026-12-24 00:35",
+ "count": 23,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,12 +13,12 @@
    "listPrice": 43,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩882件",
+   "stockText": "仅剩735件",
    "start": "2026-12-24 00:00",
    "startTs": 1798041602000,
-   "remainNum": 882,
+   "remainNum": 735,
    "totalStock": 1000,
-   "soldPercent": 12,
+   "soldPercent": 27,
    "bookingCount": 0
   },
   "100141691456": {
@@ -28,13 +28,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1792件",
+   "stockText": "仅剩1791件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1792,
+   "remainNum": 1791,
    "totalStock": 2000,
    "soldPercent": 10,
-   "bookingCount": 1271
+   "bookingCount": 1274
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -43,27 +43,12 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩337件",
+   "stockText": "仅剩334件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 337,
+   "remainNum": 334,
    "totalStock": 500,
    "soldPercent": 33,
-   "bookingCount": 0
-  },
-  "100113113873": {
-   "sku": "100113113873",
-   "name": "飞鹤星飞帆聚高星4段25g*1条高钙",
-   "price": 1,
-   "listPrice": 17,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩921件",
-   "start": "2026-12-24 00:00",
-   "startTs": 1798041602000,
-   "remainNum": 921,
-   "totalStock": 1000,
-   "soldPercent": 8,
    "bookingCount": 0
   },
   "10041935330011": {
@@ -73,27 +58,27 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩297件",
+   "stockText": "仅剩295件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019487000,
-   "remainNum": 297,
+   "remainNum": 295,
    "totalStock": 300,
-   "soldPercent": 1,
-   "bookingCount": 53
+   "soldPercent": 2,
+   "bookingCount": 56
   },
-  "10240687880740": {
-   "sku": "10240687880740",
-   "name": "桃木无事牌儿童平安挂件",
+  "100113113873": {
+   "sku": "100113113873",
+   "name": "飞鹤星飞帆聚高星4段25g*1条高钙",
    "price": 1,
-   "listPrice": 8.39,
+   "listPrice": 17,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩360件",
-   "start": "2026-12-15 13:54",
-   "startTs": 1797314079000,
-   "remainNum": 360,
-   "totalStock": 500,
-   "soldPercent": 28,
+   "stockText": "仅剩738件",
+   "start": "2026-12-24 00:00",
+   "startTs": 1798041602000,
+   "remainNum": 738,
+   "totalStock": 1000,
+   "soldPercent": 26,
    "bookingCount": 0
   },
   "10130578724620": {
@@ -109,7 +94,22 @@
    "remainNum": 200,
    "totalStock": 200,
    "soldPercent": 0,
-   "bookingCount": 100
+   "bookingCount": 102
+  },
+  "10240687880740": {
+   "sku": "10240687880740",
+   "name": "桃木无事牌儿童平安挂件",
+   "price": 1,
+   "listPrice": 8.39,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩354件",
+   "start": "2026-12-15 13:54",
+   "startTs": 1797314079000,
+   "remainNum": 354,
+   "totalStock": 500,
+   "soldPercent": 29,
+   "bookingCount": 0
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -118,13 +118,13 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩99件",
+   "stockText": "仅剩98件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019512000,
-   "remainNum": 99,
+   "remainNum": 98,
    "totalStock": 100,
-   "soldPercent": 1,
-   "bookingCount": 35
+   "soldPercent": 2,
+   "bookingCount": 40
   },
   "100234312431": {
    "sku": "100234312431",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 99
+   "bookingCount": 118
   },
   "100113242657": {
    "sku": "100113242657",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 152
+   "bookingCount": 184
   },
   "100330259725": {
    "sku": "100330259725",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 39
+   "bookingCount": 46
   },
   "100164469374": {
    "sku": "100164469374",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 50,
    "soldPercent": null,
-   "bookingCount": 86
+   "bookingCount": 98
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 77
+   "bookingCount": 86
   },
   "100452724310": {
    "sku": "100452724310",
@@ -229,7 +229,67 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 13
+   "bookingCount": 18
+  },
+  "100244910423": {
+   "sku": "100244910423",
+   "name": "保湿修护紧致晶透神仙水10ml",
+   "price": 1,
+   "listPrice": 200,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 100,
+   "soldPercent": null,
+   "bookingCount": 1231
+  },
+  "100435203032": {
+   "sku": "100435203032",
+   "name": "茅台飞天白酒500ml单瓶装",
+   "price": 1639,
+   "listPrice": 1999,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 39
+  },
+  "100165373972": {
+   "sku": "100165373972",
+   "name": "元朗荣华 花御礼盒350g",
+   "price": 40.9,
+   "listPrice": 102,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 4
+  },
+  "10233137513460": {
+   "sku": "10233137513460",
+   "name": "香诗芙手撕麻辣劲道牛肉礼盒",
+   "price": 69,
+   "listPrice": 182.18,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 15
   },
   "100265525525": {
    "sku": "100265525525",
