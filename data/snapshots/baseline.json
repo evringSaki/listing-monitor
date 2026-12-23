@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-23 19:20",
- "count": 20,
+ "capturedAt": "2026-12-23 19:25",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 27
-  },
-  "10226266434929": {
-   "sku": "10226266434929",
-   "name": "女盘玩配饰金丝檀8mm",
-   "price": 1,
-   "listPrice": 3.7,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-15 13:37",
-   "startTs": 1797313039000,
-   "remainNum": 1,
-   "totalStock": 500,
-   "soldPercent": 100,
-   "bookingCount": 1549
   }
  }
 }
