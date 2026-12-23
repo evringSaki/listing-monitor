@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-23 20:16",
- "count": 22,
+ "capturedAt": "2026-12-23 20:20",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -73,13 +73,13 @@
    "listPrice": 139.73,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩197件",
+   "stockText": "仅剩199件",
    "start": "2026-12-23 17:50",
    "startTs": 1798019438000,
-   "remainNum": 197,
+   "remainNum": 199,
    "totalStock": 200,
-   "soldPercent": 2,
-   "bookingCount": 73
+   "soldPercent": 1,
+   "bookingCount": 72
   },
   "100461610290": {
    "sku": "100461610290",
@@ -290,51 +290,6 @@
    "totalStock": 500,
    "soldPercent": 87,
    "bookingCount": 5903
-  },
-  "100357356622": {
-   "sku": "100357356622",
-   "name": "【七夕】飞利浦直发吹风粉色套装",
-   "price": 104.55,
-   "listPrice": 234.11,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩6件",
-   "start": "2026-12-23 20:00",
-   "startTs": 1798027200000,
-   "remainNum": 6,
-   "totalStock": 10,
-   "soldPercent": 40,
-   "bookingCount": null
-  },
-  "100435203032": {
-   "sku": "100435203032",
-   "name": "茅台飞天白酒500ml单瓶装",
-   "price": 1639,
-   "listPrice": 1999,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-23 20:00",
-   "startTs": 1798027200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": null
-  },
-  "100231437451": {
-   "sku": "100231437451",
-   "name": "赫莲娜第六代绿宝瓶精华1.5ml",
-   "price": 1,
-   "listPrice": 73,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-23 20:00",
-   "startTs": 1798027200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": null
   }
  }
 }
