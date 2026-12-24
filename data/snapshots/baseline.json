@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 09:15",
- "count": 19,
+ "capturedAt": "2026-12-24 09:20",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -275,21 +275,6 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 29
-  },
-  "100113113873": {
-   "sku": "100113113873",
-   "name": "飞鹤星飞帆聚高星4段25g*1条高钙",
-   "price": 1,
-   "listPrice": 17,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩16件",
-   "start": "2026-12-24 00:00",
-   "startTs": 1798041602000,
-   "remainNum": 16,
-   "totalStock": 1000,
-   "soldPercent": 98,
-   "bookingCount": 0
   }
  }
 }
