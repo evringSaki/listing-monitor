@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 21:01",
- "count": 20,
+ "capturedAt": "2026-12-24 21:05",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 217
-  },
-  "100261842222": {
-   "sku": "100261842222",
-   "name": "泸溪河 年货节桃酥礼盒1070g",
-   "price": 29.9,
-   "listPrice": 64.73,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩3件",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 3,
-   "totalStock": 10,
-   "soldPercent": 70,
-   "bookingCount": 82
   }
  }
 }
