@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 10:55",
- "count": 20,
+ "capturedAt": "2026-12-24 11:01",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,12 +13,12 @@
    "listPrice": 11.86,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩982件",
+   "stockText": "仅剩991件",
    "start": "2026-12-24 00:00",
    "startTs": 1798041602000,
-   "remainNum": 982,
+   "remainNum": 991,
    "totalStock": 1000,
-   "soldPercent": 2,
+   "soldPercent": 1,
    "bookingCount": 0
   },
   "100141691456": {
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 500,
    "soldPercent": null,
-   "bookingCount": 38
+   "bookingCount": 36
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -259,7 +259,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 1578
+   "bookingCount": 1577
   },
   "100435203032": {
    "sku": "100435203032",
@@ -289,22 +289,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 52
-  },
-  "100165373972": {
-   "sku": "100165373972",
-   "name": "元朗荣华 花御礼盒350g",
-   "price": 40.9,
-   "listPrice": 102,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 7
+   "bookingCount": 46
   }
  }
 }
