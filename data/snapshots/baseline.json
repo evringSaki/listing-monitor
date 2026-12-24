@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 21:55",
- "count": 19,
+ "capturedAt": "2026-12-24 22:00",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 484,
    "totalStock": 500,
    "soldPercent": 3,
-   "bookingCount": 160
+   "bookingCount": 163
   },
   "100258355822": {
    "sku": "100258355822",
@@ -36,21 +36,6 @@
    "soldPercent": 0,
    "bookingCount": 28
   },
-  "100029029916": {
-   "sku": "100029029916",
-   "name": "五芳斋桃酥缤纷礼盒600g",
-   "price": 16.9,
-   "listPrice": 41.69,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩2件",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 2,
-   "totalStock": 50,
-   "soldPercent": 96,
-   "bookingCount": 129
-  },
   "100314267122": {
    "sku": "100314267122",
    "name": "雅诗兰黛轻透持妆粉底液",
@@ -64,7 +49,7 @@
    "remainNum": 484,
    "totalStock": 500,
    "soldPercent": 3,
-   "bookingCount": 162
+   "bookingCount": 165
   },
   "100452916078": {
    "sku": "100452916078",
@@ -79,7 +64,7 @@
    "remainNum": 46,
    "totalStock": 50,
    "soldPercent": 8,
-   "bookingCount": 55
+   "bookingCount": 56
   },
   "100141691456": {
    "sku": "100141691456",
@@ -88,13 +73,28 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1784件",
+   "stockText": "仅剩1785件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1784,
+   "remainNum": 1785,
    "totalStock": 2000,
    "soldPercent": 11,
-   "bookingCount": 1338
+   "bookingCount": 1340
+  },
+  "10240688212060": {
+   "sku": "10240688212060",
+   "name": "桃木平安扣宝宝手链",
+   "price": 1,
+   "listPrice": 7.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩313件",
+   "start": "2026-12-15 13:50",
+   "startTs": 1797313833000,
+   "remainNum": 313,
+   "totalStock": 500,
+   "soldPercent": 37,
+   "bookingCount": 0
   },
   "100165373972": {
    "sku": "100165373972",
@@ -109,22 +109,7 @@
    "remainNum": 9,
    "totalStock": 10,
    "soldPercent": 10,
-   "bookingCount": 22
-  },
-  "10240688212060": {
-   "sku": "10240688212060",
-   "name": "桃木平安扣宝宝手链",
-   "price": 1,
-   "listPrice": 7.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩314件",
-   "start": "2026-12-15 13:50",
-   "startTs": 1797313833000,
-   "remainNum": 314,
-   "totalStock": 500,
-   "soldPercent": 37,
-   "bookingCount": 0
+   "bookingCount": 23
   },
   "10233137513460": {
    "sku": "10233137513460",
@@ -133,13 +118,13 @@
    "listPrice": 149.44,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩15件",
+   "stockText": "仅剩16件",
    "start": "2026-12-24 20:00",
    "startTs": 1798113600000,
-   "remainNum": 15,
+   "remainNum": 16,
    "totalStock": 50,
-   "soldPercent": 70,
-   "bookingCount": 131
+   "soldPercent": 68,
+   "bookingCount": 135
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -156,21 +141,6 @@
    "soldPercent": 6,
    "bookingCount": 94
   },
-  "100029798926": {
-   "sku": "100029798926",
-   "name": "糕点礼盒金砖发财1088g",
-   "price": 39.9,
-   "listPrice": 85.99,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩19件",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113603000,
-   "remainNum": 19,
-   "totalStock": 20,
-   "soldPercent": 5,
-   "bookingCount": 32
-  },
   "10240687880740": {
    "sku": "10240687880740",
    "name": "桃木无事牌儿童平安挂件",
@@ -186,6 +156,21 @@
    "soldPercent": 34,
    "bookingCount": 0
   },
+  "100029798926": {
+   "sku": "100029798926",
+   "name": "糕点礼盒金砖发财1088g",
+   "price": 39.9,
+   "listPrice": 85.99,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩19件",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113603000,
+   "remainNum": 19,
+   "totalStock": 20,
+   "soldPercent": 5,
+   "bookingCount": 33
+  },
   "100349381293": {
    "sku": "100349381293",
    "name": "呼河牧场手撕风干牛肉干500g草原特产 6成干【原味+孜然到手共2包约500g",
@@ -199,7 +184,7 @@
    "remainNum": 42,
    "totalStock": 50,
    "soldPercent": 16,
-   "bookingCount": 123
+   "bookingCount": 125
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -290,6 +275,36 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 381
+  },
+  "100113242657": {
+   "sku": "100113242657",
+   "name": "【德国进口】欧乐B iO2爆款标装",
+   "price": 1,
+   "listPrice": 347.99,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 427
+  },
+  "100029029916": {
+   "sku": "100029029916",
+   "name": "五芳斋桃酥缤纷礼盒600g",
+   "price": 16.9,
+   "listPrice": 41.69,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩2件",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": 2,
+   "totalStock": 50,
+   "soldPercent": 96,
+   "bookingCount": 129
   }
  }
 }
