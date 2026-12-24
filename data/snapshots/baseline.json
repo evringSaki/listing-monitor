@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 15:35",
- "count": 23,
+ "capturedAt": "2026-12-24 15:40",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,66 +290,6 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 0
-  },
-  "100244910423": {
-   "sku": "100244910423",
-   "name": "保湿修护紧致晶透神仙水10ml",
-   "price": 1,
-   "listPrice": 200,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": 100,
-   "soldPercent": null,
-   "bookingCount": 1834
-  },
-  "100435203032": {
-   "sku": "100435203032",
-   "name": "茅台飞天白酒500ml单瓶装",
-   "price": 1639,
-   "listPrice": 1999,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 66
-  },
-  "100261842222": {
-   "sku": "100261842222",
-   "name": "泸溪河 泸家有礼礼盒 1070g",
-   "price": 29.9,
-   "listPrice": 64.73,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 1
-  },
-  "100144421900": {
-   "sku": "100144421900",
-   "name": "曼秀雷敦男士 洁面泡沫180ml",
-   "price": 1,
-   "listPrice": 69,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": 100,
-   "soldPercent": null,
-   "bookingCount": 273
   }
  }
 }
