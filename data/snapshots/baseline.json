@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 22:00",
- "count": 20,
+ "capturedAt": "2026-12-24 22:05",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,13 +13,13 @@
    "listPrice": 24.25,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩484件",
+   "stockText": "仅剩481件",
    "start": "2026-12-24 20:00",
    "startTs": 1798113600000,
-   "remainNum": 484,
+   "remainNum": 481,
    "totalStock": 500,
-   "soldPercent": 3,
-   "bookingCount": 163
+   "soldPercent": 4,
+   "bookingCount": 169
   },
   "100258355822": {
    "sku": "100258355822",
@@ -49,7 +49,7 @@
    "remainNum": 484,
    "totalStock": 500,
    "soldPercent": 3,
-   "bookingCount": 165
+   "bookingCount": 172
   },
   "100452916078": {
    "sku": "100452916078",
@@ -64,7 +64,7 @@
    "remainNum": 46,
    "totalStock": 50,
    "soldPercent": 8,
-   "bookingCount": 56
+   "bookingCount": 58
   },
   "100141691456": {
    "sku": "100141691456",
@@ -73,13 +73,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1785件",
+   "stockText": "仅剩1784件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1785,
+   "remainNum": 1784,
    "totalStock": 2000,
    "soldPercent": 11,
-   "bookingCount": 1340
+   "bookingCount": 1341
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -124,7 +124,7 @@
    "remainNum": 16,
    "totalStock": 50,
    "soldPercent": 68,
-   "bookingCount": 135
+   "bookingCount": 137
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -148,10 +148,10 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩331件",
+   "stockText": "仅剩330件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 331,
+   "remainNum": 330,
    "totalStock": 500,
    "soldPercent": 34,
    "bookingCount": 0
@@ -169,7 +169,7 @@
    "remainNum": 19,
    "totalStock": 20,
    "soldPercent": 5,
-   "bookingCount": 33
+   "bookingCount": 34
   },
   "100349381293": {
    "sku": "100349381293",
@@ -184,7 +184,7 @@
    "remainNum": 42,
    "totalStock": 50,
    "soldPercent": 16,
-   "bookingCount": 125
+   "bookingCount": 129
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -290,21 +290,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 427
-  },
-  "100029029916": {
-   "sku": "100029029916",
-   "name": "五芳斋桃酥缤纷礼盒600g",
-   "price": 16.9,
-   "listPrice": 41.69,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩2件",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 2,
-   "totalStock": 50,
-   "soldPercent": 96,
-   "bookingCount": 129
   }
  }
 }
