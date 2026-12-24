@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-25 00:25",
- "count": 28,
+ "capturedAt": "2026-12-25 00:30",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -64,7 +64,7 @@
    "remainNum": 18,
    "totalStock": 20,
    "soldPercent": 10,
-   "bookingCount": 38
+   "bookingCount": 40
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 130
+   "bookingCount": 131
   },
   "100185666589": {
    "sku": "100185666589",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 200,
    "soldPercent": null,
-   "bookingCount": 845
+   "bookingCount": 854
   },
   "100266661882": {
    "sku": "100266661882",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 500,
    "soldPercent": null,
-   "bookingCount": 549
+   "bookingCount": 564
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 500,
    "soldPercent": null,
-   "bookingCount": 1446
+   "bookingCount": 1460
   },
   "100435203032": {
    "sku": "100435203032",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 41
+   "bookingCount": 43
   },
   "100261842222": {
    "sku": "100261842222",
@@ -259,7 +259,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 18
+   "bookingCount": 19
   },
   "100093358846": {
    "sku": "100093358846",
@@ -289,142 +289,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 440
-  },
-  "100330259725": {
-   "sku": "100330259725",
-   "name": "旺旺零食大礼包 475g  26件",
-   "price": 14.8,
-   "listPrice": 24.25,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 476,
-   "totalStock": 500,
-   "soldPercent": 5,
-   "bookingCount": 212
-  },
-  "100258355822": {
-   "sku": "100258355822",
-   "name": "北京稻香村景福糕点礼盒350g",
-   "price": 62,
-   "listPrice": 76.87,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 10,
-   "totalStock": 10,
-   "soldPercent": 0,
-   "bookingCount": 32
-  },
-  "100314267122": {
-   "sku": "100314267122",
-   "name": "雅诗兰黛轻透持妆粉底液",
-   "price": 4.9,
-   "listPrice": 17,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 483,
-   "totalStock": 500,
-   "soldPercent": 3,
-   "bookingCount": 215
-  },
-  "100452916078": {
-   "sku": "100452916078",
-   "name": "呼河牧场150g*8酱牛肉礼盒",
-   "price": 116.24,
-   "listPrice": 232.5,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 46,
-   "totalStock": 50,
-   "soldPercent": 8,
-   "bookingCount": 67
-  },
-  "100165373972": {
-   "sku": "100165373972",
-   "name": "元朗荣华 花御礼盒350g",
-   "price": 40.9,
-   "listPrice": 82.86,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 9,
-   "totalStock": 10,
-   "soldPercent": 10,
-   "bookingCount": 26
-  },
-  "10233137513460": {
-   "sku": "10233137513460",
-   "name": "香诗芙手撕麻辣劲道牛肉礼盒",
-   "price": 69,
-   "listPrice": 149.44,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 11,
-   "totalStock": 50,
-   "soldPercent": 78,
-   "bookingCount": 159
-  },
-  "100349381293": {
-   "sku": "100349381293",
-   "name": "呼河牧场手撕风干牛肉干500g草原特产 6成干【原味+孜然到手共2包约500g",
-   "price": 129,
-   "listPrice": 272.5,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 38,
-   "totalStock": 50,
-   "soldPercent": 24,
-   "bookingCount": 152
-  },
-  "100345792467": {
-   "sku": "100345792467",
-   "name": "羽西先锋水65ml+霜16ml*2奢享盒",
-   "price": 199,
-   "listPrice": 616.24,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 63
-  },
-  "100164469374": {
-   "sku": "100164469374",
-   "name": "TAKAMI泡沫洁面乳5g",
-   "price": 1,
-   "listPrice": 4.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 381
+   "bookingCount": 446
   }
  }
 }
