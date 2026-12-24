@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 15:55",
- "count": 21,
+ "capturedAt": "2026-12-24 16:00",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,36 +290,6 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 2
-  },
-  "100268301739": {
-   "sku": "100268301739",
-   "name": "飞鹤聚高星铂金装20g*1",
-   "price": 1,
-   "listPrice": 11.86,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩26件",
-   "start": "2026-12-24 00:00",
-   "startTs": 1798041602000,
-   "remainNum": 26,
-   "totalStock": 1000,
-   "soldPercent": 97,
-   "bookingCount": 0
-  },
-  "100079960416": {
-   "sku": "100079960416",
-   "name": "喜之郎礼盒-喜福礼1.87kg",
-   "price": 19.9,
-   "listPrice": 43.89,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 0
   }
  }
 }
