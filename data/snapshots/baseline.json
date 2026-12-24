@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 14:10",
- "count": 20,
+ "capturedAt": "2026-12-24 14:15",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": 100,
    "soldPercent": null,
    "bookingCount": 226
-  },
-  "100165373972": {
-   "sku": "100165373972",
-   "name": "元朗荣华 花御礼盒350g",
-   "price": 40.9,
-   "listPrice": 102,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 7
   }
  }
 }
