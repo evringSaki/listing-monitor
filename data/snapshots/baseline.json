@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 09:25",
- "count": 18,
+ "capturedAt": "2026-12-24 09:31",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,12 +13,12 @@
    "listPrice": 43,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩224件",
+   "stockText": "仅剩162件",
    "start": "2026-12-24 00:00",
    "startTs": 1798041602000,
-   "remainNum": 224,
+   "remainNum": 162,
    "totalStock": 1000,
-   "soldPercent": 78,
+   "soldPercent": 84,
    "bookingCount": 0
   },
   "100141691456": {
@@ -34,7 +34,7 @@
    "remainNum": 1787,
    "totalStock": 2000,
    "soldPercent": 11,
-   "bookingCount": 1290
+   "bookingCount": 1291
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 147
+   "bookingCount": 150
   },
   "100113242657": {
    "sku": "100113242657",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 229
+   "bookingCount": 234
   },
   "100330259725": {
    "sku": "100330259725",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 64
+   "bookingCount": 65
   },
   "100164469374": {
    "sku": "100164469374",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 50,
    "soldPercent": null,
-   "bookingCount": 116
+   "bookingCount": 117
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 105
+   "bookingCount": 106
   },
   "100452724310": {
    "sku": "100452724310",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 1429
+   "bookingCount": 1445
   },
   "100435203032": {
    "sku": "100435203032",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 44
+   "bookingCount": 46
   },
   "100165373972": {
    "sku": "100165373972",
@@ -275,6 +275,21 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 29
+  },
+  "100349381293": {
+   "sku": "100349381293",
+   "name": "呼河牧场手撕风干牛肉干500g草原特产 6成干【原味+孜然到手共2包约500g",
+   "price": 129,
+   "listPrice": 169,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 19
   }
  }
 }
