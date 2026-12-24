@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 12:05",
+ "capturedAt": "2026-12-24 12:10",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -13,12 +13,12 @@
    "listPrice": 11.86,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩780件",
+   "stockText": "仅剩695件",
    "start": "2026-12-24 00:00",
    "startTs": 1798041602000,
-   "remainNum": 780,
+   "remainNum": 695,
    "totalStock": 1000,
-   "soldPercent": 22,
+   "soldPercent": 31,
    "bookingCount": 0
   },
   "100141691456": {
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 4
+   "bookingCount": 7
   },
   "100113242657": {
    "sku": "100113242657",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 266
+   "bookingCount": 270
   },
   "100330259725": {
    "sku": "100330259725",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 500,
    "soldPercent": null,
-   "bookingCount": 102
+   "bookingCount": 127
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 83
+   "bookingCount": 84
   },
   "100164469374": {
    "sku": "100164469374",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 50,
    "soldPercent": null,
-   "bookingCount": 135
+   "bookingCount": 138
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -214,13 +214,13 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 119
+   "bookingCount": 121
   },
   "100452724310": {
    "sku": "100452724310",
    "name": "徐福记27年新款福字礼箱1.634kg",
    "price": 39.9,
-   "listPrice": 84.9,
+   "listPrice": 91.52,
    "status": "upcoming",
    "statusText": "20:00开抢",
    "stockText": "未开抢",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 31
+   "bookingCount": 32
   },
   "100244910423": {
    "sku": "100244910423",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 1632
+   "bookingCount": 1658
   },
   "100435203032": {
    "sku": "100435203032",
@@ -259,7 +259,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 51
+   "bookingCount": 52
   },
   "100144421900": {
    "sku": "100144421900",
@@ -274,7 +274,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 88
+   "bookingCount": 113
   },
   "100165373972": {
    "sku": "100165373972",
