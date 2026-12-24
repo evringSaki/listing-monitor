@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 21:20",
- "count": 19,
+ "capturedAt": "2026-12-24 21:25",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 484,
    "totalStock": 500,
    "soldPercent": 3,
-   "bookingCount": 159
+   "bookingCount": 160
   },
   "100258355822": {
    "sku": "100258355822",
@@ -43,13 +43,13 @@
    "listPrice": 41.69,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩8件",
+   "stockText": "仅剩4件",
    "start": "2026-12-24 20:00",
    "startTs": 1798113600000,
-   "remainNum": 8,
+   "remainNum": 4,
    "totalStock": 50,
-   "soldPercent": 84,
-   "bookingCount": 121
+   "soldPercent": 92,
+   "bookingCount": 125
   },
   "100314267122": {
    "sku": "100314267122",
@@ -58,28 +58,13 @@
    "listPrice": 17,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩485件",
+   "stockText": "仅剩484件",
    "start": "2026-12-24 20:00",
    "startTs": 1798113600000,
-   "remainNum": 485,
+   "remainNum": 484,
    "totalStock": 500,
    "soldPercent": 3,
-   "bookingCount": 156
-  },
-  "100160951302": {
-   "sku": "100160951302",
-   "name": "高端纯坚果礼盒2.15kg/19袋",
-   "price": 94.4,
-   "listPrice": 205.3,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 1,
-   "totalStock": 10,
-   "soldPercent": 90,
-   "bookingCount": 83
+   "bookingCount": 162
   },
   "100452916078": {
    "sku": "100452916078",
@@ -96,21 +81,6 @@
    "soldPercent": 8,
    "bookingCount": 55
   },
-  "100165373972": {
-   "sku": "100165373972",
-   "name": "元朗荣华 花御礼盒350g",
-   "price": 40.9,
-   "listPrice": 82.86,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩9件",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 9,
-   "totalStock": 10,
-   "soldPercent": 10,
-   "bookingCount": 22
-  },
   "100141691456": {
    "sku": "100141691456",
    "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
@@ -126,6 +96,21 @@
    "soldPercent": 11,
    "bookingCount": 1338
   },
+  "100165373972": {
+   "sku": "100165373972",
+   "name": "元朗荣华 花御礼盒350g",
+   "price": 40.9,
+   "listPrice": 82.86,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩9件",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": 9,
+   "totalStock": 10,
+   "soldPercent": 10,
+   "bookingCount": 22
+  },
   "10240688212060": {
    "sku": "10240688212060",
    "name": "桃木平安扣宝宝手链",
@@ -133,10 +118,10 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩315件",
+   "stockText": "仅剩314件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 315,
+   "remainNum": 314,
    "totalStock": 500,
    "soldPercent": 37,
    "bookingCount": 0
@@ -156,21 +141,6 @@
    "soldPercent": 70,
    "bookingCount": 131
   },
-  "100029798926": {
-   "sku": "100029798926",
-   "name": "糕点礼盒金砖发财1088g",
-   "price": 39.9,
-   "listPrice": 85.99,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩19件",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113603000,
-   "remainNum": 19,
-   "totalStock": 20,
-   "soldPercent": 5,
-   "bookingCount": 32
-  },
   "10041935330011": {
    "sku": "10041935330011",
    "name": "小皮宝宝果泥香蕉猕猴桃泥100g",
@@ -186,6 +156,21 @@
    "soldPercent": 6,
    "bookingCount": 94
   },
+  "100029798926": {
+   "sku": "100029798926",
+   "name": "糕点礼盒金砖发财1088g",
+   "price": 39.9,
+   "listPrice": 85.99,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩19件",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113603000,
+   "remainNum": 19,
+   "totalStock": 20,
+   "soldPercent": 5,
+   "bookingCount": 32
+  },
   "10240687880740": {
    "sku": "10240687880740",
    "name": "桃木无事牌儿童平安挂件",
@@ -193,10 +178,10 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩332件",
+   "stockText": "仅剩331件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 332,
+   "remainNum": 331,
    "totalStock": 500,
    "soldPercent": 34,
    "bookingCount": 0
@@ -208,13 +193,13 @@
    "listPrice": 272.5,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩44件",
+   "stockText": "仅剩42件",
    "start": "2026-12-24 20:00",
    "startTs": 1798113600000,
-   "remainNum": 44,
+   "remainNum": 42,
    "totalStock": 50,
-   "soldPercent": 12,
-   "bookingCount": 118
+   "soldPercent": 16,
+   "bookingCount": 122
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -290,6 +275,36 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 217
+  },
+  "100164469374": {
+   "sku": "100164469374",
+   "name": "TAKAMI泡沫洁面乳5g",
+   "price": 1,
+   "listPrice": 4.9,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 381
+  },
+  "100160951302": {
+   "sku": "100160951302",
+   "name": "高端纯坚果礼盒2.15kg/19袋",
+   "price": 94.4,
+   "listPrice": 205.3,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩1件",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": 1,
+   "totalStock": 10,
+   "soldPercent": 90,
+   "bookingCount": 83
   }
  }
 }
