@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 10:30",
- "count": 22,
+ "capturedAt": "2026-12-24 10:35",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -259,7 +259,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 49
+   "bookingCount": 48
   },
   "100144421900": {
    "sku": "100144421900",
@@ -290,51 +290,6 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 7
-  },
-  "10233137513460": {
-   "sku": "10233137513460",
-   "name": "香诗芙手撕麻辣劲道牛肉礼盒",
-   "price": 69,
-   "listPrice": 182.18,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": 50,
-   "soldPercent": null,
-   "bookingCount": 32
-  },
-  "100349381293": {
-   "sku": "100349381293",
-   "name": "呼河牧场手撕风干牛肉干500g草原特产 6成干【原味+孜然到手共2包约500g",
-   "price": 129,
-   "listPrice": 169,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": null,
-   "totalStock": 50,
-   "soldPercent": null,
-   "bookingCount": 20
-  },
-  "100029798926": {
-   "sku": "100029798926",
-   "name": "糕点礼盒金砖发财1088g",
-   "price": 39.9,
-   "listPrice": 79.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113603000,
-   "remainNum": null,
-   "totalStock": 20,
-   "soldPercent": null,
-   "bookingCount": 10
   }
  }
 }
