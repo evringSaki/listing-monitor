@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 10:15",
- "count": 19,
+ "capturedAt": "2026-12-24 10:20",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -275,21 +275,6 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 20
-  },
-  "100082230746": {
-   "sku": "100082230746",
-   "name": "飞鹤星飞帆4段25g",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-24 00:00",
-   "startTs": 1798041602000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 0
   }
  }
 }
