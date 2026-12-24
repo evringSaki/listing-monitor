@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 10:25",
- "count": 19,
+ "capturedAt": "2026-12-24 10:30",
+ "count": 22,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 1787,
    "totalStock": 2000,
    "soldPercent": 11,
-   "bookingCount": 1291
+   "bookingCount": 1293
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -49,7 +49,7 @@
    "remainNum": 291,
    "totalStock": 300,
    "soldPercent": 3,
-   "bookingCount": 66
+   "bookingCount": 67
   },
   "10130578724620": {
    "sku": "10130578724620",
@@ -64,7 +64,7 @@
    "remainNum": 200,
    "totalStock": 200,
    "soldPercent": 0,
-   "bookingCount": 132
+   "bookingCount": 134
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -73,10 +73,10 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩343件",
+   "stockText": "仅剩344件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 343,
+   "remainNum": 344,
    "totalStock": 500,
    "soldPercent": 31,
    "bookingCount": 0
@@ -111,6 +111,21 @@
    "soldPercent": null,
    "bookingCount": 169
   },
+  "100345792467": {
+   "sku": "100345792467",
+   "name": "羽西先锋水65ml+霜16ml*2奢享盒",
+   "price": 199,
+   "listPrice": 616.24,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
   "100113242657": {
    "sku": "100113242657",
    "name": "【德国进口】欧乐B iO2爆款标装",
@@ -124,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 244
+   "bookingCount": 247
   },
   "100330259725": {
    "sku": "100330259725",
@@ -139,7 +154,22 @@
    "remainNum": null,
    "totalStock": 500,
    "soldPercent": null,
-   "bookingCount": 37
+   "bookingCount": 38
+  },
+  "100266661882": {
+   "sku": "100266661882",
+   "name": "妮维雅630美白双能瓶体验装",
+   "price": 1,
+   "listPrice": 14.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 500,
+   "soldPercent": null,
+   "bookingCount": 2
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -154,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 75
+   "bookingCount": 76
   },
   "100164469374": {
    "sku": "100164469374",
@@ -184,7 +214,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 114
+   "bookingCount": 115
   },
   "100452724310": {
    "sku": "100452724310",
@@ -199,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 26
+   "bookingCount": 28
   },
   "100244910423": {
    "sku": "100244910423",
@@ -214,7 +244,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 1548
+   "bookingCount": 1564
   },
   "100435203032": {
    "sku": "100435203032",
@@ -229,7 +259,22 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 47
+   "bookingCount": 49
+  },
+  "100144421900": {
+   "sku": "100144421900",
+   "name": "曼秀雷敦男士 洁面泡沫180ml",
+   "price": 1,
+   "listPrice": 69,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 100,
+   "soldPercent": null,
+   "bookingCount": 1
   },
   "100165373972": {
    "sku": "100165373972",
