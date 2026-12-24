@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 21:25",
- "count": 20,
+ "capturedAt": "2026-12-24 21:30",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 381
-  },
-  "100160951302": {
-   "sku": "100160951302",
-   "name": "高端纯坚果礼盒2.15kg/19袋",
-   "price": 94.4,
-   "listPrice": 205.3,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113600000,
-   "remainNum": 1,
-   "totalStock": 10,
-   "soldPercent": 90,
-   "bookingCount": 83
   }
  }
 }
