@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 15:30",
- "count": 19,
+ "capturedAt": "2026-12-24 15:35",
+ "count": 23,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,12 +13,12 @@
    "listPrice": 11.86,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩39件",
+   "stockText": "仅剩26件",
    "start": "2026-12-24 00:00",
    "startTs": 1798041602000,
-   "remainNum": 39,
+   "remainNum": 26,
    "totalStock": 1000,
-   "soldPercent": 96,
+   "soldPercent": 97,
    "bookingCount": 0
   },
   "100141691456": {
@@ -34,7 +34,7 @@
    "remainNum": 1785,
    "totalStock": 2000,
    "soldPercent": 11,
-   "bookingCount": 1305
+   "bookingCount": 1306
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 197
+   "bookingCount": 198
   },
   "100345792467": {
    "sku": "100345792467",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 13
+   "bookingCount": 15
   },
   "100113242657": {
    "sku": "100113242657",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 298
+   "bookingCount": 299
   },
   "100330259725": {
    "sku": "100330259725",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 500,
    "soldPercent": null,
-   "bookingCount": 377
+   "bookingCount": 390
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 107
+   "bookingCount": 108
   },
   "100164469374": {
    "sku": "100164469374",
@@ -200,6 +200,21 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 163
+  },
+  "100297054820": {
+   "sku": "100297054820",
+   "name": "徐福记福羊迎春生肖礼箱1411g",
+   "price": 39,
+   "listPrice": 85.22,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -230,6 +245,51 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 36
+  },
+  "100029029916": {
+   "sku": "100029029916",
+   "name": "五芳斋桃酥缤纷礼盒600g",
+   "price": 16.9,
+   "listPrice": 36.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "100344888349": {
+   "sku": "100344888349",
+   "name": "臻味8种坚果礼盒金牌鸿运1400g",
+   "price": 49.3,
+   "listPrice": 133.28,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 1
+  },
+  "100079960416": {
+   "sku": "100079960416",
+   "name": "喜之郎礼盒-喜福礼1.87kg",
+   "price": 19.9,
+   "listPrice": 43.89,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113600000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "100244910423": {
    "sku": "100244910423",
