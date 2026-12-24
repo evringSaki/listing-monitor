@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-24 11:35",
- "count": 20,
+ "capturedAt": "2026-12-24 11:40",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 7
-  },
-  "10130578724620": {
-   "sku": "10130578724620",
-   "name": "青少年小孩踏板无极调节",
-   "price": 63,
-   "listPrice": 139.73,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩97件",
-   "start": "2026-12-23 17:50",
-   "startTs": 1798019438000,
-   "remainNum": 97,
-   "totalStock": 200,
-   "soldPercent": 52,
-   "bookingCount": 305
   }
  }
 }
