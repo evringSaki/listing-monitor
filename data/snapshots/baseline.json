@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-25 23:50",
+ "capturedAt": "2026-12-25 23:55",
  "count": 18,
  "complete": true,
  "channel": "ssr",
@@ -49,7 +49,7 @@
    "remainNum": 483,
    "totalStock": 500,
    "soldPercent": 3,
-   "bookingCount": 300
+   "bookingCount": 295
   },
   "100349381311": {
    "sku": "100349381311",
@@ -64,7 +64,7 @@
    "remainNum": 45,
    "totalStock": 50,
    "soldPercent": 10,
-   "bookingCount": 129
+   "bookingCount": 127
   },
   "100141691456": {
    "sku": "100141691456",
@@ -73,10 +73,10 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1768件",
+   "stockText": "仅剩1769件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1768,
+   "remainNum": 1769,
    "totalStock": 2000,
    "soldPercent": 12,
    "bookingCount": 1426
@@ -124,7 +124,7 @@
    "remainNum": 219,
    "totalStock": 300,
    "soldPercent": 27,
-   "bookingCount": 141
+   "bookingCount": 139
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -133,12 +133,12 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩280件",
+   "stockText": "仅剩283件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 280,
+   "remainNum": 283,
    "totalStock": 500,
-   "soldPercent": 44,
+   "soldPercent": 43,
    "bookingCount": 0
   },
   "10041935330020": {
