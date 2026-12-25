@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-25 20:40",
- "count": 20,
+ "capturedAt": "2026-12-25 20:45",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -275,36 +275,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 230
-  },
-  "100165373972": {
-   "sku": "100165373972",
-   "name": "元朗荣华 花御礼盒350g",
-   "price": 40.9,
-   "listPrice": 82.86,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩9件",
-   "start": "2026-12-25 20:00",
-   "startTs": 1798200000000,
-   "remainNum": 9,
-   "totalStock": 10,
-   "soldPercent": 10,
-   "bookingCount": 14
-  },
-  "100261842222": {
-   "sku": "100261842222",
-   "name": "泸溪河 年货节桃酥礼盒1070g",
-   "price": 29.9,
-   "listPrice": 64.73,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-25 20:00",
-   "startTs": 1798200000000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 118
   }
  }
 }
