@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-25 20:35",
- "count": 18,
+ "capturedAt": "2026-12-25 20:40",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 100,
    "totalStock": 100,
    "soldPercent": 0,
-   "bookingCount": 45
+   "bookingCount": 47
   },
   "100093358846": {
    "sku": "100093358846",
@@ -34,7 +34,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 39
+   "bookingCount": 44
   },
   "100314267122": {
    "sku": "100314267122",
@@ -43,13 +43,13 @@
    "listPrice": 17,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩491件",
+   "stockText": "仅剩490件",
    "start": "2026-12-25 20:00",
    "startTs": 1798200000000,
-   "remainNum": 491,
+   "remainNum": 490,
    "totalStock": 500,
    "soldPercent": 2,
-   "bookingCount": 192
+   "bookingCount": 213
   },
   "100349381311": {
    "sku": "100349381311",
@@ -58,13 +58,13 @@
    "listPrice": 272.5,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩48件",
+   "stockText": "仅剩46件",
    "start": "2026-12-25 20:00",
    "startTs": 1798200000000,
-   "remainNum": 48,
+   "remainNum": 46,
    "totalStock": 50,
-   "soldPercent": 4,
-   "bookingCount": 78
+   "soldPercent": 8,
+   "bookingCount": 95
   },
   "100141691456": {
    "sku": "100141691456",
@@ -73,13 +73,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1776件",
+   "stockText": "仅剩1775件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1776,
+   "remainNum": 1775,
    "totalStock": 2000,
    "soldPercent": 11,
-   "bookingCount": 1405
+   "bookingCount": 1412
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -88,13 +88,28 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩292件",
+   "stockText": "仅剩289件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 292,
+   "remainNum": 289,
    "totalStock": 500,
    "soldPercent": 42,
    "bookingCount": 0
+  },
+  "100029798926": {
+   "sku": "100029798926",
+   "name": "华美糕点礼盒金砖发财1088g",
+   "price": 39.9,
+   "listPrice": 85.99,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩16件",
+   "start": "2026-12-24 20:00",
+   "startTs": 1798113603000,
+   "remainNum": 16,
+   "totalStock": 20,
+   "soldPercent": 20,
+   "bookingCount": 89
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -109,22 +124,7 @@
    "remainNum": 219,
    "totalStock": 300,
    "soldPercent": 27,
-   "bookingCount": 130
-  },
-  "100165373972": {
-   "sku": "100165373972",
-   "name": "元朗荣华 花御礼盒350g",
-   "price": 40.9,
-   "listPrice": 82.86,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩9件",
-   "start": "2026-12-25 20:00",
-   "startTs": 1798200000000,
-   "remainNum": 9,
-   "totalStock": 10,
-   "soldPercent": 10,
-   "bookingCount": 14
+   "bookingCount": 131
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -133,10 +133,10 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩297件",
+   "stockText": "仅剩293件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 297,
+   "remainNum": 293,
    "totalStock": 500,
    "soldPercent": 41,
    "bookingCount": 0
@@ -156,36 +156,6 @@
    "soldPercent": 16,
    "bookingCount": 88
   },
-  "100029798926": {
-   "sku": "100029798926",
-   "name": "华美糕点礼盒金砖发财1088g",
-   "price": 39.9,
-   "listPrice": 85.99,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩16件",
-   "start": "2026-12-24 20:00",
-   "startTs": 1798113603000,
-   "remainNum": 16,
-   "totalStock": 20,
-   "soldPercent": 20,
-   "bookingCount": 87
-  },
-  "100261842222": {
-   "sku": "100261842222",
-   "name": "泸溪河 年货节桃酥礼盒1070g",
-   "price": 29.9,
-   "listPrice": 64.73,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-25 20:00",
-   "startTs": 1798200000000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 118
-  },
   "100185666589": {
    "sku": "100185666589",
    "name": "欧莱雅安瓶4.0+黑精华面膜2片",
@@ -196,10 +166,10 @@
    "stockText": "已售罄",
    "start": "2026-12-25 20:00",
    "startTs": 1798200000000,
-   "remainNum": 1,
+   "remainNum": 2,
    "totalStock": 200,
-   "soldPercent": 100,
-   "bookingCount": 3029
+   "soldPercent": 99,
+   "bookingCount": 3031
   },
   "100234312431": {
    "sku": "100234312431",
@@ -226,10 +196,10 @@
    "stockText": "已售罄",
    "start": "2026-12-25 20:00",
    "startTs": 1798200000000,
-   "remainNum": 2,
+   "remainNum": 4,
    "totalStock": 500,
-   "soldPercent": 100,
-   "bookingCount": 2459
+   "soldPercent": 99,
+   "bookingCount": 2461
   },
   "100063552128": {
    "sku": "100063552128",
@@ -259,7 +229,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 1101
+   "bookingCount": 1102
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -275,6 +245,66 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 203
+  },
+  "100113242657": {
+   "sku": "100113242657",
+   "name": "【德国进口】欧乐B iO2爆款标装",
+   "price": 1,
+   "listPrice": 348,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-25 20:00",
+   "startTs": 1798200000000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 349
+  },
+  "10218997771842": {
+   "sku": "10218997771842",
+   "name": "飘柔芦荟滋润去屑洗发水80g",
+   "price": 1,
+   "listPrice": 12.9,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-25 20:00",
+   "startTs": 1798200000000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 230
+  },
+  "100165373972": {
+   "sku": "100165373972",
+   "name": "元朗荣华 花御礼盒350g",
+   "price": 40.9,
+   "listPrice": 82.86,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩9件",
+   "start": "2026-12-25 20:00",
+   "startTs": 1798200000000,
+   "remainNum": 9,
+   "totalStock": 10,
+   "soldPercent": 10,
+   "bookingCount": 14
+  },
+  "100261842222": {
+   "sku": "100261842222",
+   "name": "泸溪河 年货节桃酥礼盒1070g",
+   "price": 29.9,
+   "listPrice": 64.73,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-25 20:00",
+   "startTs": 1798200000000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 118
   }
  }
 }
