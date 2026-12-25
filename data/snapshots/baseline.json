@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-26 07:15",
+ "capturedAt": "2026-12-26 07:20",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -34,7 +34,7 @@
    "remainNum": 1763,
    "totalStock": 2000,
    "soldPercent": 12,
-   "bookingCount": 1433
+   "bookingCount": 1434
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -43,12 +43,12 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩278件",
+   "stockText": "仅剩277件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 278,
+   "remainNum": 277,
    "totalStock": 500,
-   "soldPercent": 44,
+   "soldPercent": 45,
    "bookingCount": 0
   },
   "10041935330011": {
@@ -64,7 +64,7 @@
    "remainNum": 219,
    "totalStock": 300,
    "soldPercent": 27,
-   "bookingCount": 144
+   "bookingCount": 145
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 200,
    "soldPercent": null,
-   "bookingCount": 680
+   "bookingCount": 681
   },
   "100234312431": {
    "sku": "100234312431",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 45,
    "soldPercent": null,
-   "bookingCount": 52
+   "bookingCount": 53
   },
   "100291157533": {
    "sku": "100291157533",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 914
+   "bookingCount": 920
   },
   "100266661882": {
    "sku": "100266661882",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 435
+   "bookingCount": 438
   },
   "100062240204": {
    "sku": "100062240204",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 59
+   "bookingCount": 61
   },
   "100261842222": {
    "sku": "100261842222",
@@ -244,7 +244,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 39
+   "bookingCount": 40
   },
   "100165373972": {
    "sku": "100165373972",
