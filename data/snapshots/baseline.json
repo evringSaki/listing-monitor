@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-27 00:25",
- "count": 26,
+ "capturedAt": "2026-12-27 00:30",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 4800,
    "soldPercent": null,
-   "bookingCount": 95
+   "bookingCount": 94
   },
   "100034307842": {
    "sku": "100034307842",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 89
+   "bookingCount": 88
   },
   "100291157533": {
    "sku": "100291157533",
@@ -290,111 +290,6 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 5
-  },
-  "100314267122": {
-   "sku": "100314267122",
-   "name": "雅诗兰黛轻透持妆粉底液",
-   "price": 4.9,
-   "listPrice": 17,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": 486,
-   "totalStock": 500,
-   "soldPercent": 3,
-   "bookingCount": 223
-  },
-  "100356879997": {
-   "sku": "100356879997",
-   "name": "心相印手帕纸4层6片24包",
-   "price": 4.95,
-   "listPrice": 19.9,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": 234,
-   "totalStock": 360,
-   "soldPercent": 35,
-   "bookingCount": 412
-  },
-  "100029798926": {
-   "sku": "100029798926",
-   "name": "华美糕点礼盒金砖发财1088g",
-   "price": 39.9,
-   "listPrice": 85.99,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": 18,
-   "totalStock": 20,
-   "soldPercent": 10,
-   "bookingCount": 23
-  },
-  "100185666589": {
-   "sku": "100185666589",
-   "name": "欧莱雅安瓶4.0+黑精华面膜2片",
-   "price": 1,
-   "listPrice": 19.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 3054
-  },
-  "100287796815": {
-   "sku": "100287796815",
-   "name": "得宝IP款悬挂式洗脸巾150抽*2包",
-   "price": 22.45,
-   "listPrice": 55.34,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 188
-  },
-  "100310139606": {
-   "sku": "100310139606",
-   "name": "【茅台文创】316钢保温随行杯",
-   "price": 1,
-   "listPrice": 88,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": 2,
-   "totalStock": 30,
-   "soldPercent": 93,
-   "bookingCount": 2501
-  },
-  "100266661882": {
-   "sku": "100266661882",
-   "name": "妮维雅630美白双能瓶体验装",
-   "price": 1,
-   "listPrice": 14.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 1750
   }
  }
 }
