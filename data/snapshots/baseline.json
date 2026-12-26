@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-26 22:05",
+ "capturedAt": "2026-12-26 22:10",
  "count": 20,
  "complete": true,
  "channel": "ssr",
@@ -79,7 +79,7 @@
    "remainNum": 491,
    "totalStock": 500,
    "soldPercent": 2,
-   "bookingCount": 155
+   "bookingCount": 159
   },
   "100356879997": {
    "sku": "100356879997",
@@ -88,13 +88,13 @@
    "listPrice": 19.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩245件",
+   "stockText": "仅剩243件",
    "start": "2026-12-26 20:00",
    "startTs": 1798286400000,
-   "remainNum": 245,
+   "remainNum": 243,
    "totalStock": 360,
    "soldPercent": 32,
-   "bookingCount": 366
+   "bookingCount": 368
   },
   "100141691456": {
    "sku": "100141691456",
@@ -103,13 +103,13 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1744件",
+   "stockText": "仅剩1742件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1744,
+   "remainNum": 1742,
    "totalStock": 2000,
    "soldPercent": 13,
-   "bookingCount": 1506
+   "bookingCount": 1508
   },
   "100029798926": {
    "sku": "100029798926",
@@ -133,10 +133,10 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩250件",
+   "stockText": "仅剩249件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 250,
+   "remainNum": 249,
    "totalStock": 500,
    "soldPercent": 50,
    "bookingCount": 0
@@ -148,10 +148,10 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩217件",
+   "stockText": "仅剩216件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019487000,
-   "remainNum": 217,
+   "remainNum": 216,
    "totalStock": 300,
    "soldPercent": 28,
    "bookingCount": 161
@@ -163,12 +163,12 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩238件",
+   "stockText": "仅剩237件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 238,
+   "remainNum": 237,
    "totalStock": 500,
-   "soldPercent": 52,
+   "soldPercent": 53,
    "bookingCount": 0
   },
   "10041935330020": {
@@ -185,21 +185,6 @@
    "totalStock": 100,
    "soldPercent": 19,
    "bookingCount": 100
-  },
-  "100209717207": {
-   "sku": "100209717207",
-   "name": "八道水黄庄月饼四口味礼盒1680g",
-   "price": 34.2,
-   "listPrice": 69,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 30
   },
   "100185666589": {
    "sku": "100185666589",
@@ -305,6 +290,21 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 287
+  },
+  "100209717207": {
+   "sku": "100209717207",
+   "name": "八道水黄庄月饼四口味礼盒1680g",
+   "price": 34.2,
+   "listPrice": 69,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-26 20:00",
+   "startTs": 1798286400000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 30
   }
  }
 }
