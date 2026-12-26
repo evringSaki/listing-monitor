@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-26 19:45",
+ "capturedAt": "2026-12-26 19:50",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -34,7 +34,7 @@
    "remainNum": 1749,
    "totalStock": 2000,
    "soldPercent": 13,
-   "bookingCount": 1492
+   "bookingCount": 1493
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -43,10 +43,10 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩255件",
+   "stockText": "仅剩254件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 255,
+   "remainNum": 254,
    "totalStock": 500,
    "soldPercent": 49,
    "bookingCount": 0
@@ -73,10 +73,10 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩242件",
+   "stockText": "仅剩241件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 242,
+   "remainNum": 241,
    "totalStock": 500,
    "soldPercent": 52,
    "bookingCount": 0
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 200,
    "soldPercent": null,
-   "bookingCount": 1427
+   "bookingCount": 1465
   },
   "100234312431": {
    "sku": "100234312431",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 164
+   "bookingCount": 165
   },
   "100113242657": {
    "sku": "100113242657",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1796
+   "bookingCount": 1812
   },
   "100266661882": {
    "sku": "100266661882",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 924
+   "bookingCount": 936
   },
   "100062240204": {
    "sku": "100062240204",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 115
+   "bookingCount": 116
   },
   "100165373972": {
    "sku": "100165373972",
@@ -289,7 +289,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 22
+   "bookingCount": 24
   }
  }
 }
