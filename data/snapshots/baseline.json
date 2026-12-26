@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-26 09:15",
+ "capturedAt": "2026-12-26 09:20",
  "count": 19,
  "complete": true,
  "channel": "ssr",
@@ -34,7 +34,7 @@
    "remainNum": 1762,
    "totalStock": 2000,
    "soldPercent": 12,
-   "bookingCount": 1441
+   "bookingCount": 1442
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -73,12 +73,12 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩268件",
+   "stockText": "仅剩267件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 268,
+   "remainNum": 267,
    "totalStock": 500,
-   "soldPercent": 46,
+   "soldPercent": 47,
    "bookingCount": 0
   },
   "10041935330020": {
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 200,
    "soldPercent": null,
-   "bookingCount": 710
+   "bookingCount": 720
   },
   "100234312431": {
    "sku": "100234312431",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 95
+   "bookingCount": 98
   },
   "100113242657": {
    "sku": "100113242657",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 122
+   "bookingCount": 129
   },
   "100287796815": {
    "sku": "100287796815",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 45,
    "soldPercent": null,
-   "bookingCount": 55
+   "bookingCount": 56
   },
   "100291157533": {
    "sku": "100291157533",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1009
+   "bookingCount": 1030
   },
   "100266661882": {
    "sku": "100266661882",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 472
+   "bookingCount": 480
   },
   "100062240204": {
    "sku": "100062240204",
@@ -229,22 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 63
-  },
-  "100261842222": {
-   "sku": "100261842222",
-   "name": "泸溪河 年货节桃酥礼盒1070g",
-   "price": 29.9,
-   "listPrice": 64.73,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 42
+   "bookingCount": 65
   },
   "100165373972": {
    "sku": "100165373972",
@@ -260,6 +245,21 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 9
+  },
+  "100261842222": {
+   "sku": "100261842222",
+   "name": "泸溪河 年货节桃酥礼盒1070g",
+   "price": 29.9,
+   "listPrice": 64.73,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-26 20:00",
+   "startTs": 1798286400000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 42
   },
   "100328179828": {
    "sku": "100328179828",
@@ -289,7 +289,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 59
+   "bookingCount": 60
   }
  }
 }
