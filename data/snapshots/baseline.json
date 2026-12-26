@@ -1,26 +1,11 @@
 {
  "version": 1,
- "capturedAt": "2026-12-26 20:25",
+ "capturedAt": "2026-12-26 20:30",
  "count": 21,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
-  "100287796815": {
-   "sku": "100287796815",
-   "name": "得宝IP款悬挂式洗脸巾150抽*2包",
-   "price": 22.45,
-   "listPrice": 55.41,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩13件",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": 13,
-   "totalStock": 45,
-   "soldPercent": 71,
-   "bookingCount": 166
-  },
   "100291157533": {
    "sku": "100291157533",
    "name": "SKEY五种果味补充装薄荷糖50颗",
@@ -28,13 +13,13 @@
    "listPrice": 18.99,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩195件",
+   "stockText": "仅剩193件",
    "start": "2026-12-26 20:00",
    "startTs": 1798286400000,
-   "remainNum": 195,
+   "remainNum": 193,
    "totalStock": 200,
-   "soldPercent": 3,
-   "bookingCount": 29
+   "soldPercent": 4,
+   "bookingCount": 32
   },
   "100062240204": {
    "sku": "100062240204",
@@ -43,13 +28,13 @@
    "listPrice": 34.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩47件",
+   "stockText": "仅剩44件",
    "start": "2026-12-26 20:00",
    "startTs": 1798286400000,
-   "remainNum": 47,
+   "remainNum": 44,
    "totalStock": 50,
-   "soldPercent": 6,
-   "bookingCount": 27
+   "soldPercent": 12,
+   "bookingCount": 33
   },
   "100165373972": {
    "sku": "100165373972",
@@ -64,7 +49,7 @@
    "remainNum": 9,
    "totalStock": 10,
    "soldPercent": 10,
-   "bookingCount": 19
+   "bookingCount": 29
   },
   "10238612877486": {
    "sku": "10238612877486",
@@ -73,10 +58,10 @@
    "listPrice": 20.53,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩489件",
+   "stockText": "仅剩490件",
    "start": "2026-12-26 00:00",
    "startTs": 1798214401000,
-   "remainNum": 489,
+   "remainNum": 490,
    "totalStock": 500,
    "soldPercent": 2,
    "bookingCount": 0
@@ -94,7 +79,7 @@
    "remainNum": 3,
    "totalStock": 5,
    "soldPercent": 40,
-   "bookingCount": 18
+   "bookingCount": 21
   },
   "100314267122": {
    "sku": "100314267122",
@@ -103,13 +88,13 @@
    "listPrice": 17,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩495件",
+   "stockText": "仅剩493件",
    "start": "2026-12-26 20:00",
    "startTs": 1798286400000,
-   "remainNum": 495,
+   "remainNum": 493,
    "totalStock": 500,
    "soldPercent": 1,
-   "bookingCount": 115
+   "bookingCount": 135
   },
   "100356879997": {
    "sku": "100356879997",
@@ -118,13 +103,28 @@
    "listPrice": 19.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩278件",
+   "stockText": "仅剩260件",
    "start": "2026-12-26 20:00",
    "startTs": 1798286400000,
-   "remainNum": 278,
+   "remainNum": 260,
    "totalStock": 360,
-   "soldPercent": 23,
-   "bookingCount": 299
+   "soldPercent": 28,
+   "bookingCount": 337
+  },
+  "100029798926": {
+   "sku": "100029798926",
+   "name": "华美糕点礼盒金砖发财1088g",
+   "price": 39.9,
+   "listPrice": 85.99,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩19件",
+   "start": "2026-12-26 20:00",
+   "startTs": 1798286400000,
+   "remainNum": 19,
+   "totalStock": 20,
+   "soldPercent": 5,
+   "bookingCount": 16
   },
   "100141691456": {
    "sku": "100141691456",
@@ -133,10 +133,10 @@
    "listPrice": 16.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1748件",
+   "stockText": "仅剩1747件",
    "start": "2026-12-03 20:00",
    "startTs": 1796299203000,
-   "remainNum": 1748,
+   "remainNum": 1747,
    "totalStock": 2000,
    "soldPercent": 13,
    "bookingCount": 1498
@@ -169,22 +169,7 @@
    "remainNum": 217,
    "totalStock": 300,
    "soldPercent": 28,
-   "bookingCount": 156
-  },
-  "100029798926": {
-   "sku": "100029798926",
-   "name": "华美糕点礼盒金砖发财1088g",
-   "price": 39.9,
-   "listPrice": 85.99,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩19件",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": 19,
-   "totalStock": 20,
-   "soldPercent": 5,
-   "bookingCount": 14
+   "bookingCount": 158
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -193,12 +178,12 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩236件",
+   "stockText": "仅剩239件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 236,
+   "remainNum": 239,
    "totalStock": 500,
-   "soldPercent": 53,
+   "soldPercent": 52,
    "bookingCount": 0
   },
   "10041935330020": {
@@ -216,36 +201,6 @@
    "soldPercent": 19,
    "bookingCount": 99
   },
-  "100298230998": {
-   "sku": "100298230998",
-   "name": "深晖茅根甘蔗汁250ml*24盒",
-   "price": 19.3,
-   "listPrice": 36.9,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 54
-  },
-  "100261842222": {
-   "sku": "100261842222",
-   "name": "泸溪河 年货节桃酥礼盒1070g",
-   "price": 29.9,
-   "listPrice": 64.73,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 112
-  },
   "100185666589": {
    "sku": "100185666589",
    "name": "欧莱雅安瓶4.0+黑精华面膜2片",
@@ -259,7 +214,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 3052
+   "bookingCount": 3053
   },
   "100234312431": {
    "sku": "100234312431",
@@ -274,7 +229,22 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 229
+   "bookingCount": 230
+  },
+  "100287796815": {
+   "sku": "100287796815",
+   "name": "得宝IP款悬挂式洗脸巾150抽*2包",
+   "price": 22.45,
+   "listPrice": 55.34,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-26 20:00",
+   "startTs": 1798286400000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 188
   },
   "100310139606": {
    "sku": "100310139606",
@@ -286,10 +256,10 @@
    "stockText": "已售罄",
    "start": "2026-12-26 20:00",
    "startTs": 1798286400000,
-   "remainNum": 1,
+   "remainNum": 2,
    "totalStock": 30,
-   "soldPercent": 97,
-   "bookingCount": 2500
+   "soldPercent": 93,
+   "bookingCount": 2501
   },
   "100266661882": {
    "sku": "100266661882",
@@ -320,6 +290,36 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 192
+  },
+  "100298230998": {
+   "sku": "100298230998",
+   "name": "深晖茅根甘蔗汁250ml*24盒",
+   "price": 19.3,
+   "listPrice": 36.9,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-26 20:00",
+   "startTs": 1798286400000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 54
+  },
+  "100261842222": {
+   "sku": "100261842222",
+   "name": "泸溪河 年货节桃酥礼盒1070g",
+   "price": 29.9,
+   "listPrice": 64.73,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-26 20:00",
+   "startTs": 1798286400000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 112
   }
  }
 }
