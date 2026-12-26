@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-26 11:30",
- "count": 19,
+ "capturedAt": "2026-12-26 11:35",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -34,7 +34,7 @@
    "remainNum": 1759,
    "totalStock": 2000,
    "soldPercent": 12,
-   "bookingCount": 1452
+   "bookingCount": 1455
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -43,12 +43,12 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩275件",
+   "stockText": "仅剩270件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 275,
+   "remainNum": 270,
    "totalStock": 500,
-   "soldPercent": 45,
+   "soldPercent": 46,
    "bookingCount": 0
   },
   "10041935330011": {
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 200,
    "soldPercent": null,
-   "bookingCount": 827
+   "bookingCount": 842
   },
   "100234312431": {
    "sku": "100234312431",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 108
+   "bookingCount": 110
   },
   "100113242657": {
    "sku": "100113242657",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 145
+   "bookingCount": 147
   },
   "100287796815": {
    "sku": "100287796815",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 45,
    "soldPercent": null,
-   "bookingCount": 67
+   "bookingCount": 68
   },
   "100291157533": {
    "sku": "100291157533",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 1174
+   "bookingCount": 1196
   },
   "100266661882": {
    "sku": "100266661882",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 565
+   "bookingCount": 573
   },
   "100062240204": {
    "sku": "100062240204",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 79
+   "bookingCount": 80
   },
   "100165373972": {
    "sku": "100165373972",
@@ -259,7 +259,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 49
+   "bookingCount": 51
   },
   "100328179828": {
    "sku": "100328179828",
@@ -274,7 +274,22 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 9
+   "bookingCount": 10
+  },
+  "100009551842": {
+   "sku": "100009551842",
+   "name": "金尊富贵年年糕点礼盒1012g",
+   "price": 26.8,
+   "listPrice": 59.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-26 20:00",
+   "startTs": 1798286400000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "100435203032": {
    "sku": "100435203032",
