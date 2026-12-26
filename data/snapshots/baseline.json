@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-26 11:35",
- "count": 20,
+ "capturedAt": "2026-12-26 11:40",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 0
-  },
-  "100435203032": {
-   "sku": "100435203032",
-   "name": "茅台飞天白酒500ml单瓶装",
-   "price": 1639,
-   "listPrice": 1999,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 68
   }
  }
 }
