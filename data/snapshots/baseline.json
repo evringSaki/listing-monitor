@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-26 21:55",
- "count": 19,
+ "capturedAt": "2026-12-26 22:01",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,13 +13,13 @@
    "listPrice": 18.99,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩193件",
+   "stockText": "仅剩192件",
    "start": "2026-12-26 20:00",
    "startTs": 1798286400000,
-   "remainNum": 193,
+   "remainNum": 192,
    "totalStock": 200,
    "soldPercent": 4,
-   "bookingCount": 33
+   "bookingCount": 34
   },
   "100062240204": {
    "sku": "100062240204",
@@ -34,7 +34,7 @@
    "remainNum": 43,
    "totalStock": 50,
    "soldPercent": 14,
-   "bookingCount": 40
+   "bookingCount": 43
   },
   "100165373972": {
    "sku": "100165373972",
@@ -49,7 +49,7 @@
    "remainNum": 9,
    "totalStock": 10,
    "soldPercent": 10,
-   "bookingCount": 38
+   "bookingCount": 39
   },
   "10238612877486": {
    "sku": "10238612877486",
@@ -66,21 +66,6 @@
    "soldPercent": 2,
    "bookingCount": 0
   },
-  "100209717207": {
-   "sku": "100209717207",
-   "name": "八道水黄庄月饼四口味礼盒1680g",
-   "price": 34.2,
-   "listPrice": 69.58,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩2件",
-   "start": "2026-12-26 20:00",
-   "startTs": 1798286400000,
-   "remainNum": 2,
-   "totalStock": 5,
-   "soldPercent": 60,
-   "bookingCount": 28
-  },
   "100314267122": {
    "sku": "100314267122",
    "name": "雅诗兰黛轻透持妆粉底液",
@@ -88,13 +73,13 @@
    "listPrice": 17,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩492件",
+   "stockText": "仅剩491件",
    "start": "2026-12-26 20:00",
    "startTs": 1798286400000,
-   "remainNum": 492,
+   "remainNum": 491,
    "totalStock": 500,
    "soldPercent": 2,
-   "bookingCount": 151
+   "bookingCount": 159
   },
   "100356879997": {
    "sku": "100356879997",
@@ -103,13 +88,28 @@
    "listPrice": 19.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩252件",
+   "stockText": "仅剩243件",
    "start": "2026-12-26 20:00",
    "startTs": 1798286400000,
-   "remainNum": 252,
+   "remainNum": 243,
    "totalStock": 360,
-   "soldPercent": 30,
-   "bookingCount": 356
+   "soldPercent": 32,
+   "bookingCount": 368
+  },
+  "100141691456": {
+   "sku": "100141691456",
+   "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
+   "price": 13.9,
+   "listPrice": 16.8,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩1741件",
+   "start": "2026-12-03 20:00",
+   "startTs": 1796299203000,
+   "remainNum": 1741,
+   "totalStock": 2000,
+   "soldPercent": 13,
+   "bookingCount": 1508
   },
   "100029798926": {
    "sku": "100029798926",
@@ -124,22 +124,7 @@
    "remainNum": 19,
    "totalStock": 20,
    "soldPercent": 5,
-   "bookingCount": 20
-  },
-  "100141691456": {
-   "sku": "100141691456",
-   "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
-   "price": 13.9,
-   "listPrice": 16.8,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1745件",
-   "start": "2026-12-03 20:00",
-   "startTs": 1796299203000,
-   "remainNum": 1745,
-   "totalStock": 2000,
-   "soldPercent": 13,
-   "bookingCount": 1501
+   "bookingCount": 21
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -148,10 +133,10 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩251件",
+   "stockText": "仅剩249件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 251,
+   "remainNum": 249,
    "totalStock": 500,
    "soldPercent": 50,
    "bookingCount": 0
@@ -163,10 +148,10 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩217件",
+   "stockText": "仅剩216件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019487000,
-   "remainNum": 217,
+   "remainNum": 216,
    "totalStock": 300,
    "soldPercent": 28,
    "bookingCount": 161
@@ -178,12 +163,12 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩238件",
+   "stockText": "仅剩237件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 238,
+   "remainNum": 237,
    "totalStock": 500,
-   "soldPercent": 52,
+   "soldPercent": 53,
    "bookingCount": 0
   },
   "10041935330020": {
@@ -290,6 +275,36 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 192
+  },
+  "100113242657": {
+   "sku": "100113242657",
+   "name": "【德国进口】欧乐B iO2爆款标装",
+   "price": 1,
+   "listPrice": 348,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-26 20:00",
+   "startTs": 1798286400000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 287
+  },
+  "100209717207": {
+   "sku": "100209717207",
+   "name": "八道水黄庄月饼四口味礼盒1680g",
+   "price": 34.2,
+   "listPrice": 69.58,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩2件",
+   "start": "2026-12-26 20:00",
+   "startTs": 1798286400000,
+   "remainNum": 2,
+   "totalStock": 5,
+   "soldPercent": 60,
+   "bookingCount": 28
   }
  }
 }
