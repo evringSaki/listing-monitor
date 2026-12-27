@@ -1,26 +1,11 @@
 {
  "version": 1,
- "capturedAt": "2026-12-27 22:01",
- "count": 20,
+ "capturedAt": "2026-12-27 22:05",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
-  "4325785": {
-   "sku": "4325785",
-   "name": "【可测奶温体温】鱼跃医用额温计",
-   "price": 39.9,
-   "listPrice": 79,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-27 20:00",
-   "startTs": 1798372800000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 0
-  },
   "100291157533": {
    "sku": "100291157533",
    "name": "SKEY五种果味补充装薄荷糖50颗",
