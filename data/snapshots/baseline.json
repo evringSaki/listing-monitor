@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-28 00:20",
- "count": 17,
+ "capturedAt": "2026-12-28 00:25",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -49,7 +49,7 @@
    "remainNum": 1722,
    "totalStock": 2000,
    "soldPercent": 14,
-   "bookingCount": 1619
+   "bookingCount": 1620
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -58,10 +58,10 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩212件",
+   "stockText": "仅剩211件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 212,
+   "remainNum": 211,
    "totalStock": 500,
    "soldPercent": 58,
    "bookingCount": 0
@@ -103,10 +103,10 @@
    "listPrice": 8.39,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩171件",
+   "stockText": "仅剩170件",
    "start": "2026-12-15 13:54",
    "startTs": 1797314079000,
-   "remainNum": 171,
+   "remainNum": 170,
    "totalStock": 500,
    "soldPercent": 66,
    "bookingCount": 0
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 49
+   "bookingCount": 52
   },
   "100113242657": {
    "sku": "100113242657",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 69
+   "bookingCount": 73
   },
   "100114004377": {
    "sku": "100114004377",
@@ -169,7 +169,22 @@
    "remainNum": null,
    "totalStock": 150,
    "soldPercent": null,
-   "bookingCount": 122
+   "bookingCount": 131
+  },
+  "100291157533": {
+   "sku": "100291157533",
+   "name": "SKEY五种果味补充装薄荷糖50颗",
+   "price": 10.9,
+   "listPrice": 19.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-28 20:00",
+   "startTs": 1798459200000,
+   "remainNum": null,
+   "totalStock": 100,
+   "soldPercent": null,
+   "bookingCount": 5
   },
   "100293040874": {
    "sku": "100293040874",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 150,
    "soldPercent": null,
-   "bookingCount": 188
+   "bookingCount": 197
   },
   "100300356950": {
    "sku": "100300356950",
