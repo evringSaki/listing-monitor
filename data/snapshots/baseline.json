@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-27 20:35",
- "count": 18,
+ "capturedAt": "2026-12-27 20:40",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -11,14 +11,14 @@
    "name": "【可测奶温体温】鱼跃医用额温计",
    "price": 39.9,
    "listPrice": 79,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩136件",
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
    "start": "2026-12-27 20:00",
    "startTs": 1798372800000,
-   "remainNum": 136,
-   "totalStock": 200,
-   "soldPercent": 32,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
    "bookingCount": 0
   },
   "100291157533": {
@@ -34,7 +34,7 @@
    "remainNum": 94,
    "totalStock": 100,
    "soldPercent": 6,
-   "bookingCount": 43
+   "bookingCount": 46
   },
   "100430238812": {
    "sku": "100430238812",
@@ -43,10 +43,10 @@
    "listPrice": 15.09,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩482件",
+   "stockText": "仅剩479件",
    "start": "2026-12-27 20:00",
    "startTs": 1798372800000,
-   "remainNum": 482,
+   "remainNum": 479,
    "totalStock": 500,
    "soldPercent": 4,
    "bookingCount": 0
@@ -58,13 +58,28 @@
    "listPrice": 123.73,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩8件",
+   "stockText": "仅剩7件",
    "start": "2026-12-27 20:00",
    "startTs": 1798372800000,
-   "remainNum": 8,
+   "remainNum": 7,
    "totalStock": 10,
-   "soldPercent": 20,
-   "bookingCount": 79
+   "soldPercent": 30,
+   "bookingCount": 83
+  },
+  "100453059998": {
+   "sku": "100453059998",
+   "name": "【婴儿专用】康华持续监测体温计",
+   "price": 105,
+   "listPrice": 195.95,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩46件",
+   "start": "2026-12-27 20:00",
+   "startTs": 1798372800000,
+   "remainNum": 46,
+   "totalStock": 50,
+   "soldPercent": 8,
+   "bookingCount": 0
   },
   "100062240204": {
    "sku": "100062240204",
@@ -79,7 +94,7 @@
    "remainNum": 47,
    "totalStock": 50,
    "soldPercent": 6,
-   "bookingCount": 36
+   "bookingCount": 41
   },
   "100141691456": {
    "sku": "100141691456",
@@ -94,7 +109,7 @@
    "remainNum": 1724,
    "totalStock": 2000,
    "soldPercent": 14,
-   "bookingCount": 1609
+   "bookingCount": 1612
   },
   "100357325873": {
    "sku": "100357325873",
@@ -103,10 +118,10 @@
    "listPrice": 56.7,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩2994件",
+   "stockText": "仅剩2996件",
    "start": "2026-12-27 20:00",
    "startTs": 1798372800000,
-   "remainNum": 2994,
+   "remainNum": 2996,
    "totalStock": 3000,
    "soldPercent": 0,
    "bookingCount": 0
@@ -124,7 +139,7 @@
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 28
+   "bookingCount": 34
   },
   "10240688212060": {
    "sku": "10240688212060",
@@ -133,27 +148,12 @@
    "listPrice": 7.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩219件",
+   "stockText": "仅剩221件",
    "start": "2026-12-15 13:50",
    "startTs": 1797313833000,
-   "remainNum": 219,
+   "remainNum": 221,
    "totalStock": 500,
    "soldPercent": 56,
-   "bookingCount": 0
-  },
-  "100453059998": {
-   "sku": "100453059998",
-   "name": "【婴儿专用】康华持续监测体温计",
-   "price": 105,
-   "listPrice": 195.95,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩46件",
-   "start": "2026-12-27 20:00",
-   "startTs": 1798372800000,
-   "remainNum": 46,
-   "totalStock": 50,
-   "soldPercent": 8,
    "bookingCount": 0
   },
   "10041935330011": {
@@ -169,7 +169,7 @@
    "remainNum": 198,
    "totalStock": 300,
    "soldPercent": 34,
-   "bookingCount": 196
+   "bookingCount": 197
   },
   "10238612877486": {
    "sku": "10238612877486",
@@ -199,7 +199,7 @@
    "remainNum": 20,
    "totalStock": 20,
    "soldPercent": 0,
-   "bookingCount": 25
+   "bookingCount": 26
   },
   "10240687880740": {
    "sku": "10240687880740",
@@ -275,6 +275,21 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 112
+  },
+  "10241259535699": {
+   "sku": "10241259535699",
+   "name": "羊年礼盒 春节过年送礼",
+   "price": 17.44,
+   "listPrice": 34.55,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-27 20:00",
+   "startTs": 1798372800000,
+   "remainNum": 3,
+   "totalStock": 50,
+   "soldPercent": 94,
+   "bookingCount": 0
   }
  }
 }
