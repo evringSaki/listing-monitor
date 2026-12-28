@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-28 10:40",
- "count": 21,
+ "capturedAt": "2026-12-28 10:45",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -275,51 +275,6 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 63
-  },
-  "10240688212060": {
-   "sku": "10240688212060",
-   "name": "桃木平安扣宝宝手链",
-   "price": 1,
-   "listPrice": 7.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩205件",
-   "start": "2026-12-15 13:50",
-   "startTs": 1797313833000,
-   "remainNum": 205,
-   "totalStock": 500,
-   "soldPercent": 59,
-   "bookingCount": 0
-  },
-  "10238612877486": {
-   "sku": "10238612877486",
-   "name": "德佑磨砂擦鞋湿巾6抽*7包",
-   "price": 9.68,
-   "listPrice": 20.53,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩476件",
-   "start": "2026-12-26 00:00",
-   "startTs": 1798214401000,
-   "remainNum": 476,
-   "totalStock": 500,
-   "soldPercent": 5,
-   "bookingCount": 0
-  },
-  "10240687880740": {
-   "sku": "10240687880740",
-   "name": "桃木无事牌儿童平安挂件",
-   "price": 1,
-   "listPrice": 8.39,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩161件",
-   "start": "2026-12-15 13:54",
-   "startTs": 1797314079000,
-   "remainNum": 161,
-   "totalStock": 500,
-   "soldPercent": 68,
-   "bookingCount": 0
   }
  }
 }
