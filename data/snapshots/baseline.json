@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-28 17:01",
- "count": 18,
+ "capturedAt": "2026-12-28 17:05",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -81,6 +81,21 @@
    "soldPercent": 25,
    "bookingCount": 145
   },
+  "100001649995": {
+   "sku": "100001649995",
+   "name": "佰草集新玉润保湿菁华霜50g",
+   "price": 1,
+   "listPrice": 219,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-28 20:00",
+   "startTs": 1798459200000,
+   "remainNum": null,
+   "totalStock": 100,
+   "soldPercent": null,
+   "bookingCount": 56
+  },
   "100234312431": {
    "sku": "100234312431",
    "name": "【NO.1牙医认证】欧乐B iO儿童刷",
@@ -94,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 109
+   "bookingCount": 111
   },
   "100113242657": {
    "sku": "100113242657",
@@ -109,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 208
+   "bookingCount": 215
   },
   "100114004377": {
    "sku": "100114004377",
@@ -124,7 +139,7 @@
    "remainNum": null,
    "totalStock": 150,
    "soldPercent": null,
-   "bookingCount": 302
+   "bookingCount": 315
   },
   "100291157533": {
    "sku": "100291157533",
@@ -214,7 +229,7 @@
    "remainNum": null,
    "totalStock": 150,
    "soldPercent": null,
-   "bookingCount": 408
+   "bookingCount": 416
   },
   "100300356950": {
    "sku": "100300356950",
@@ -259,7 +274,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 100
+   "bookingCount": 103
   },
   "100434242982": {
    "sku": "100434242982",
