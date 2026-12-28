@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-28 18:20",
+ "capturedAt": "2026-12-28 18:25",
  "count": 18,
  "complete": true,
  "channel": "ssr",
@@ -85,7 +85,7 @@
    "sku": "100001649995",
    "name": "佰草集新玉润保湿菁华霜50g",
    "price": 1,
-   "listPrice": 219,
+   "listPrice": 129,
    "status": "upcoming",
    "statusText": "20:00开抢",
    "stockText": "未开抢",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 253
+   "bookingCount": 360
   },
   "100234312431": {
    "sku": "100234312431",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 120
+   "bookingCount": 126
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 229
+   "bookingCount": 234
   },
   "100114004377": {
    "sku": "100114004377",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 150,
    "soldPercent": null,
-   "bookingCount": 329
+   "bookingCount": 338
   },
   "100291157533": {
    "sku": "100291157533",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 11
+   "bookingCount": 12
   },
   "100293040874": {
    "sku": "100293040874",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 150,
    "soldPercent": null,
-   "bookingCount": 432
+   "bookingCount": 439
   },
   "100300356950": {
    "sku": "100300356950",
