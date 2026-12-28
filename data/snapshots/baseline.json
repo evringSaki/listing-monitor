@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-28 10:50",
- "count": 19,
+ "capturedAt": "2026-12-28 10:55",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -64,7 +64,7 @@
    "remainNum": 198,
    "totalStock": 300,
    "soldPercent": 34,
-   "bookingCount": 206
+   "bookingCount": 205
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -275,21 +275,6 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 4
-  },
-  "100141691456": {
-   "sku": "100141691456",
-   "name": "颜小贝 0脂黑麦藜麦全麦面包1kg",
-   "price": 13.9,
-   "listPrice": 16.8,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1719件",
-   "start": "2026-12-03 20:00",
-   "startTs": 1796299203000,
-   "remainNum": 1719,
-   "totalStock": 2000,
-   "soldPercent": 14,
-   "bookingCount": 1645
   }
  }
 }
