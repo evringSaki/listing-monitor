@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-28 22:20",
- "count": 19,
+ "capturedAt": "2026-12-28 22:25",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -275,21 +275,6 @@
    "totalStock": 500,
    "soldPercent": 2,
    "bookingCount": 0
-  },
-  "100337065653": {
-   "sku": "100337065653",
-   "name": "广州酒家 满悦礼盒1100g",
-   "price": 79,
-   "listPrice": 149.1,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-28 20:00",
-   "startTs": 1798459200000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 99
   }
  }
 }
