@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-28 17:25",
- "count": 18,
+ "capturedAt": "2026-12-28 17:30",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -64,7 +64,7 @@
    "remainNum": 196,
    "totalStock": 300,
    "soldPercent": 35,
-   "bookingCount": 221
+   "bookingCount": 223
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -79,7 +79,7 @@
    "remainNum": 75,
    "totalStock": 100,
    "soldPercent": 25,
-   "bookingCount": 145
+   "bookingCount": 146
   },
   "100001649995": {
    "sku": "100001649995",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 63
+   "bookingCount": 172
   },
   "100234312431": {
    "sku": "100234312431",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 111
+   "bookingCount": 114
   },
   "100113242657": {
    "sku": "100113242657",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 215
+   "bookingCount": 223
   },
   "100114004377": {
    "sku": "100114004377",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 150,
    "soldPercent": null,
-   "bookingCount": 315
+   "bookingCount": 320
   },
   "100291157533": {
    "sku": "100291157533",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 150,
    "soldPercent": null,
-   "bookingCount": 416
+   "bookingCount": 424
   },
   "100300356950": {
    "sku": "100300356950",
@@ -258,6 +258,21 @@
    "startTs": 1798459200000,
    "remainNum": null,
    "totalStock": 225,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "100149492890": {
+   "sku": "100149492890",
+   "name": "小博士儿童dha藻油3粒",
+   "price": 16.9,
+   "listPrice": 59,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-28 20:00",
+   "startTs": 1798459200000,
+   "remainNum": null,
+   "totalStock": 300,
    "soldPercent": null,
    "bookingCount": 0
   },
