@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-28 17:05",
- "count": 19,
+ "capturedAt": "2026-12-28 17:10",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 56
+   "bookingCount": 57
   },
   "100234312431": {
    "sku": "100234312431",
@@ -274,22 +274,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 103
-  },
-  "100434242982": {
-   "sku": "100434242982",
-   "name": "虎牌抗菌防护不锈钢保温杯",
-   "price": 118.5,
-   "listPrice": 270.6,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-28 20:00",
-   "startTs": 1798459200000,
-   "remainNum": null,
-   "totalStock": 50,
-   "soldPercent": null,
-   "bookingCount": 9
+   "bookingCount": 102
   }
  }
 }
