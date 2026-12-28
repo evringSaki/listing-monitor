@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-29 04:45",
- "count": 10,
+ "capturedAt": "2026-12-29 04:50",
+ "count": 11,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -49,7 +49,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 141
+   "bookingCount": 143
   },
   "100113242657": {
    "sku": "100113242657",
@@ -64,7 +64,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 228
+   "bookingCount": 229
   },
   "100015742640": {
    "sku": "100015742640",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 30
+   "bookingCount": 31
   },
   "100435203032": {
    "sku": "100435203032",
@@ -155,6 +155,21 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 91
+  },
+  "100355754375": {
+   "sku": "100355754375",
+   "name": "吉列极光刀5层1刀架5刀头手动式剃刮胡须刀带旅行盒 圣诞礼物便携男士 京东自营旗舰 防刮伤免须泡苏翊鸣同款",
+   "price": 49.9,
+   "listPrice": 499,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-29 20:00",
+   "startTs": 1798545600000,
+   "remainNum": null,
+   "totalStock": 67,
+   "soldPercent": null,
+   "bookingCount": 72
   }
  }
 }
