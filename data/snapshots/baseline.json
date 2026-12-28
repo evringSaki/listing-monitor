@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-28 17:30",
- "count": 19,
+ "capturedAt": "2026-12-28 17:35",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -275,21 +275,6 @@
    "totalStock": 300,
    "soldPercent": null,
    "bookingCount": 0
-  },
-  "10223615453729": {
-   "sku": "10223615453729",
-   "name": "潘婷雪松玫瑰香2ml+山茶香2ml",
-   "price": 1,
-   "listPrice": 19.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-28 20:00",
-   "startTs": 1798459200000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 103
   }
  }
 }
