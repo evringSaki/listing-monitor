@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-29 23:55",
+ "capturedAt": "2026-12-30 00:01",
  "count": 13,
  "complete": true,
  "channel": "ssr",
@@ -11,45 +11,45 @@
    "name": "元朗荣华 花御礼盒350g",
    "price": 40.9,
    "listPrice": 82.86,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩5件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-29 20:00",
    "startTs": 1798545600000,
    "remainNum": 5,
    "totalStock": 10,
    "soldPercent": 50,
-   "bookingCount": 47
+   "bookingCount": 49
   },
   "100314267122": {
    "sku": "100314267122",
    "name": "雅诗兰黛轻透持妆粉底液",
    "price": 4.9,
    "listPrice": 17,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩81件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-29 20:00",
    "startTs": 1798545600000,
-   "remainNum": 81,
+   "remainNum": 78,
    "totalStock": 100,
-   "soldPercent": 19,
-   "bookingCount": 345
+   "soldPercent": 22,
+   "bookingCount": 354
   },
   "100294837125": {
    "sku": "100294837125",
    "name": "【可上飞机】吉列柠檬须泡50g",
    "price": 4.95,
    "listPrice": 9.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩6799件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-29 20:00",
    "startTs": 1798545600000,
-   "remainNum": 6799,
+   "remainNum": 6796,
    "totalStock": 6840,
    "soldPercent": 1,
-   "bookingCount": 643
+   "bookingCount": 654
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -71,30 +71,30 @@
    "name": "华美糕点礼盒金砖发财1088g",
    "price": 39.9,
    "listPrice": 85.99,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩12件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-29 20:00",
    "startTs": 1798545600000,
-   "remainNum": 12,
+   "remainNum": 11,
    "totalStock": 20,
-   "soldPercent": 40,
-   "bookingCount": 64
+   "soldPercent": 45,
+   "bookingCount": 68
   },
   "100358749037": {
    "sku": "100358749037",
    "name": "吉列锋隐5基础 8刀头 5层刀片 手动式剃刮胡须刀 男士 京东自营旗舰 非吉利 防刮伤免须泡苏翊鸣同款",
    "price": 94.5,
    "listPrice": 269,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩676件",
+   "status": "ended",
+   "statusText": "已结束",
+   "stockText": "已结束",
    "start": "2026-12-29 20:00",
    "startTs": 1798545600000,
    "remainNum": 676,
    "totalStock": 700,
    "soldPercent": 3,
-   "bookingCount": 177
+   "bookingCount": 181
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -109,7 +109,7 @@
    "remainNum": 20,
    "totalStock": 100,
    "soldPercent": 80,
-   "bookingCount": 188
+   "bookingCount": 189
   },
   "100234312431": {
    "sku": "100234312431",
