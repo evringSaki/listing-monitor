@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-29 10:50",
- "count": 11,
+ "capturedAt": "2026-12-29 10:55",
+ "count": 12,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -49,7 +49,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 181
+   "bookingCount": 182
   },
   "100113242657": {
    "sku": "100113242657",
@@ -64,7 +64,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 299
+   "bookingCount": 311
   },
   "100015742640": {
    "sku": "100015742640",
@@ -79,7 +79,7 @@
    "remainNum": null,
    "totalStock": 200,
    "soldPercent": null,
-   "bookingCount": 289
+   "bookingCount": 292
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 64
+   "bookingCount": 67
   },
   "100435203032": {
    "sku": "100435203032",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 123
+   "bookingCount": 125
   },
   "100294837125": {
    "sku": "100294837125",
@@ -169,7 +169,22 @@
    "remainNum": null,
    "totalStock": 6840,
    "soldPercent": null,
-   "bookingCount": 20
+   "bookingCount": 23
+  },
+  "100358749037": {
+   "sku": "100358749037",
+   "name": "吉列锋隐5基础 8刀头 5层刀片 手动式剃刮胡须刀 男士 京东自营旗舰 非吉利 防刮伤免须泡苏翊鸣同款",
+   "price": 94.5,
+   "listPrice": 269,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-29 20:00",
+   "startTs": 1798545600000,
+   "remainNum": null,
+   "totalStock": 700,
+   "soldPercent": null,
+   "bookingCount": 0
   }
  }
 }
