@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-30 03:55",
- "count": 19,
+ "capturedAt": "2026-12-30 04:00",
+ "count": 24,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -34,7 +34,7 @@
    "remainNum": 20,
    "totalStock": 100,
    "soldPercent": 80,
-   "bookingCount": 191
+   "bookingCount": 192
   },
   "100234312431": {
    "sku": "100234312431",
@@ -49,7 +49,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 111
+   "bookingCount": 115
   },
   "100113242657": {
    "sku": "100113242657",
@@ -64,7 +64,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 286
+   "bookingCount": 293
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -79,7 +79,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 73
+   "bookingCount": 75
   },
   "100165373972": {
    "sku": "100165373972",
@@ -94,7 +94,22 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 14
+   "bookingCount": 15
+  },
+  "100025319483": {
+   "sku": "100025319483",
+   "name": "博士伦 隐形眼镜日抛 2片",
+   "price": 1,
+   "listPrice": 9.89,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": null,
+   "totalStock": 200,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "100025319485": {
    "sku": "100025319485",
@@ -124,11 +139,26 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 105
+   "bookingCount": 108
   },
   "100025319477": {
    "sku": "100025319477",
    "name": "博士伦超水胶日抛2片300度",
+   "price": 1,
+   "listPrice": 9.89,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": null,
+   "totalStock": 200,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "100025319441": {
+   "sku": "100025319441",
+   "name": "博士伦 隐形眼镜日抛 2片",
    "price": 1,
    "listPrice": 9.89,
    "status": "upcoming",
@@ -156,6 +186,66 @@
    "soldPercent": null,
    "bookingCount": 0
   },
+  "100025197657": {
+   "sku": "100025197657",
+   "name": "博士伦超水胶日抛2片600度",
+   "price": 1,
+   "listPrice": 9.89,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": null,
+   "totalStock": 200,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "100025319501": {
+   "sku": "100025319501",
+   "name": "博士伦超水胶日抛2片275度",
+   "price": 1,
+   "listPrice": 9.89,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": null,
+   "totalStock": 200,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "100025319531": {
+   "sku": "100025319531",
+   "name": "博士伦超水胶日抛2片250度",
+   "price": 1,
+   "listPrice": 9.89,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": null,
+   "totalStock": 200,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "100025319513": {
+   "sku": "100025319513",
+   "name": "博士伦 隐形眼镜日抛 2片",
+   "price": 1,
+   "listPrice": 9.89,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": null,
+   "totalStock": 200,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
   "100029798926": {
    "sku": "100029798926",
    "name": "华美糕点礼盒金砖发财1088g",
@@ -170,6 +260,36 @@
    "totalStock": 20,
    "soldPercent": null,
    "bookingCount": 11
+  },
+  "100025319503": {
+   "sku": "100025319503",
+   "name": "博士伦超水胶日抛2片325度",
+   "price": 1,
+   "listPrice": 9.89,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": null,
+   "totalStock": 200,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "100025197705": {
+   "sku": "100025197705",
+   "name": "博士伦 隐形眼镜日抛 2片",
+   "price": 1,
+   "listPrice": 9.89,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": null,
+   "totalStock": 200,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "100435203032": {
    "sku": "100435203032",
@@ -230,51 +350,6 @@
    "totalStock": 5,
    "soldPercent": null,
    "bookingCount": 10
-  },
-  "100025319503": {
-   "sku": "100025319503",
-   "name": "博士伦超水胶日抛2片325度",
-   "price": 1,
-   "listPrice": 9.89,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": null,
-   "totalStock": 200,
-   "soldPercent": null,
-   "bookingCount": 0
-  },
-  "100025319501": {
-   "sku": "100025319501",
-   "name": "博士伦超水胶日抛2片275度",
-   "price": 1,
-   "listPrice": 9.89,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": null,
-   "totalStock": 200,
-   "soldPercent": null,
-   "bookingCount": 0
-  },
-  "100025319441": {
-   "sku": "100025319441",
-   "name": "博士伦 隐形眼镜日抛 2片",
-   "price": 1,
-   "listPrice": 9.89,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": null,
-   "totalStock": 200,
-   "soldPercent": null,
-   "bookingCount": 0
   },
   "100261981108": {
    "sku": "100261981108",
