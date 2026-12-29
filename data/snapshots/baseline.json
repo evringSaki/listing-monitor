@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-30 00:20",
- "count": 24,
+ "capturedAt": "2026-12-30 00:25",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 443
+   "bookingCount": 444
   },
   "100372329108": {
    "sku": "100372329108",
@@ -290,81 +290,6 @@
    "totalStock": 500,
    "soldPercent": null,
    "bookingCount": 0
-  },
-  "100314267122": {
-   "sku": "100314267122",
-   "name": "雅诗兰黛轻透持妆粉底液",
-   "price": 4.9,
-   "listPrice": 17,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-29 20:00",
-   "startTs": 1798545600000,
-   "remainNum": 78,
-   "totalStock": 100,
-   "soldPercent": 22,
-   "bookingCount": 353
-  },
-  "100294837125": {
-   "sku": "100294837125",
-   "name": "【可上飞机】吉列柠檬须泡50g",
-   "price": 4.95,
-   "listPrice": 9.9,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-29 20:00",
-   "startTs": 1798545600000,
-   "remainNum": 6796,
-   "totalStock": 6840,
-   "soldPercent": 1,
-   "bookingCount": 652
-  },
-  "100358749037": {
-   "sku": "100358749037",
-   "name": "吉列锋隐5基础 8刀头 5层刀片 手动式剃刮胡须刀 男士 京东自营旗舰 非吉利 防刮伤免须泡苏翊鸣同款",
-   "price": 94.5,
-   "listPrice": 269,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-29 20:00",
-   "startTs": 1798545600000,
-   "remainNum": 676,
-   "totalStock": 700,
-   "soldPercent": 3,
-   "bookingCount": 181
-  },
-  "100015742640": {
-   "sku": "100015742640",
-   "name": "毛戈平七夕礼物养肤黑霜1g",
-   "price": 1,
-   "listPrice": 15,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-29 20:00",
-   "startTs": 1798545600000,
-   "remainNum": 5,
-   "totalStock": 200,
-   "soldPercent": 98,
-   "bookingCount": 927
-  },
-  "100035939244": {
-   "sku": "100035939244",
-   "name": "YSL圣罗兰圆形镜子",
-   "price": 1,
-   "listPrice": 65,
-   "status": "sold_out",
-   "statusText": "已售罄",
-   "stockText": "已售罄",
-   "start": "2026-12-29 20:00",
-   "startTs": 1798545600000,
-   "remainNum": null,
-   "totalStock": null,
-   "soldPercent": null,
-   "bookingCount": 719
   }
  }
 }
