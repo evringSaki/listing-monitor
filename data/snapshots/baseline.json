@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-29 20:10",
- "count": 14,
+ "capturedAt": "2026-12-29 20:15",
+ "count": 13,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -13,13 +13,13 @@
    "listPrice": 82.86,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩7件",
+   "stockText": "仅剩6件",
    "start": "2026-12-29 20:00",
    "startTs": 1798545600000,
-   "remainNum": 7,
+   "remainNum": 6,
    "totalStock": 10,
-   "soldPercent": 30,
-   "bookingCount": 31
+   "soldPercent": 40,
+   "bookingCount": 33
   },
   "100314267122": {
    "sku": "100314267122",
@@ -28,13 +28,13 @@
    "listPrice": 17,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩94件",
+   "stockText": "仅剩91件",
    "start": "2026-12-29 20:00",
    "startTs": 1798545600000,
-   "remainNum": 94,
+   "remainNum": 91,
    "totalStock": 100,
-   "soldPercent": 6,
-   "bookingCount": 206
+   "soldPercent": 9,
+   "bookingCount": 217
   },
   "100294837125": {
    "sku": "100294837125",
@@ -43,13 +43,13 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩6811件",
+   "stockText": "仅剩6812件",
    "start": "2026-12-29 20:00",
    "startTs": 1798545600000,
-   "remainNum": 6811,
+   "remainNum": 6812,
    "totalStock": 6840,
    "soldPercent": 0,
-   "bookingCount": 491
+   "bookingCount": 527
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -58,12 +58,12 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩137件",
+   "stockText": "仅剩136件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019487000,
-   "remainNum": 137,
+   "remainNum": 136,
    "totalStock": 300,
-   "soldPercent": 54,
+   "soldPercent": 55,
    "bookingCount": 272
   },
   "100029798926": {
@@ -79,7 +79,7 @@
    "remainNum": 13,
    "totalStock": 20,
    "soldPercent": 35,
-   "bookingCount": 49
+   "bookingCount": 53
   },
   "100358749037": {
    "sku": "100358749037",
@@ -88,13 +88,13 @@
    "listPrice": 269,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩682件",
+   "stockText": "仅剩683件",
    "start": "2026-12-29 20:00",
    "startTs": 1798545600000,
-   "remainNum": 682,
+   "remainNum": 683,
    "totalStock": 700,
-   "soldPercent": 3,
-   "bookingCount": 142
+   "soldPercent": 2,
+   "bookingCount": 146
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 411
+   "bookingCount": 412
   },
   "100015742640": {
    "sku": "100015742640",
@@ -136,9 +136,9 @@
    "stockText": "已售罄",
    "start": "2026-12-29 20:00",
    "startTs": 1798545600000,
-   "remainNum": 3,
+   "remainNum": 5,
    "totalStock": 200,
-   "soldPercent": 99,
+   "soldPercent": 98,
    "bookingCount": 927
   },
   "10223615453729": {
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 716
+   "bookingCount": 718
   },
   "100113242657": {
    "sku": "100113242657",
@@ -200,21 +200,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 689
-  },
-  "100383786364": {
-   "sku": "100383786364",
-   "name": "【可上飞机】吉列柠檬须泡50g",
-   "price": 1,
-   "listPrice": 9.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-29 20:00",
-   "startTs": 1798545600000,
-   "remainNum": null,
-   "totalStock": 3371,
-   "soldPercent": null,
-   "bookingCount": 649
   }
  }
 }
