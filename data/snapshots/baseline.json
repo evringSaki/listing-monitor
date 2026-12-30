@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-30 21:20",
- "count": 8,
+ "capturedAt": "2026-12-30 21:25",
+ "count": 7,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -109,21 +109,6 @@
    "remainNum": 290,
    "totalStock": 500,
    "soldPercent": 42,
-   "bookingCount": 0
-  },
-  "100025319513": {
-   "sku": "100025319513",
-   "name": "博士伦 隐形眼镜日抛 2片",
-   "price": 1,
-   "listPrice": 9.67,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩15件",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": 15,
-   "totalStock": 200,
-   "soldPercent": 93,
    "bookingCount": 0
   }
  }
