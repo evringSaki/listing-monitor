@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-30 21:15",
+ "capturedAt": "2026-12-30 21:20",
  "count": 8,
  "complete": true,
  "channel": "ssr",
@@ -19,7 +19,7 @@
    "remainNum": 6,
    "totalStock": 10,
    "soldPercent": 40,
-   "bookingCount": 40
+   "bookingCount": 42
   },
   "100238200478": {
    "sku": "100238200478",
@@ -28,12 +28,12 @@
    "listPrice": 19.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩85件",
+   "stockText": "仅剩84件",
    "start": "2026-12-30 20:00",
    "startTs": 1798632000000,
-   "remainNum": 85,
+   "remainNum": 84,
    "totalStock": 100,
-   "soldPercent": 15,
+   "soldPercent": 16,
    "bookingCount": 0
   },
   "10041935330020": {
@@ -94,7 +94,22 @@
    "remainNum": 109,
    "totalStock": 300,
    "soldPercent": 64,
-   "bookingCount": 319
+   "bookingCount": 322
+  },
+  "100261981108": {
+   "sku": "100261981108",
+   "name": "博士伦光的三次方日抛美瞳2片",
+   "price": 1,
+   "listPrice": 7.1,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩290件",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": 290,
+   "totalStock": 500,
+   "soldPercent": 42,
+   "bookingCount": 0
   },
   "100025319513": {
    "sku": "100025319513",
@@ -109,21 +124,6 @@
    "remainNum": 15,
    "totalStock": 200,
    "soldPercent": 93,
-   "bookingCount": 0
-  },
-  "100261981108": {
-   "sku": "100261981108",
-   "name": "博士伦光的三次方日抛美瞳2片",
-   "price": 1,
-   "listPrice": 7.1,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩303件",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": 303,
-   "totalStock": 500,
-   "soldPercent": 39,
    "bookingCount": 0
   }
  }
