@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 00:10",
+ "capturedAt": "2026-12-31 00:15",
  "count": 7,
  "complete": true,
  "channel": "ssr",
@@ -19,7 +19,7 @@
    "remainNum": 12,
    "totalStock": 20,
    "soldPercent": 40,
-   "bookingCount": 55
+   "bookingCount": 56
   },
   "100238200478": {
    "sku": "100238200478",
@@ -106,7 +106,7 @@
    "stockText": "已结束",
    "start": "2026-12-30 20:00",
    "startTs": 1798632000000,
-   "remainNum": 134,
+   "remainNum": 133,
    "totalStock": 500,
    "soldPercent": 73,
    "bookingCount": 0
