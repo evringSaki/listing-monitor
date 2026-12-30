@@ -1,25 +1,25 @@
 {
  "version": 1,
- "capturedAt": "2026-12-30 23:50",
- "count": 7,
+ "capturedAt": "2026-12-30 23:55",
+ "count": 8,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
-  "100165373972": {
-   "sku": "100165373972",
-   "name": "元朗荣华 花御礼盒350g",
-   "price": 40.9,
-   "listPrice": 82.86,
+  "100029798926": {
+   "sku": "100029798926",
+   "name": "华美糕点礼盒金砖发财1088g",
+   "price": 39.9,
+   "listPrice": 85.99,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩4件",
+   "stockText": "仅剩12件",
    "start": "2026-12-30 20:00",
    "startTs": 1798632000000,
-   "remainNum": 4,
-   "totalStock": 10,
-   "soldPercent": 60,
-   "bookingCount": 50
+   "remainNum": 12,
+   "totalStock": 20,
+   "soldPercent": 40,
+   "bookingCount": 56
   },
   "100238200478": {
    "sku": "100238200478",
@@ -28,12 +28,12 @@
    "listPrice": 19.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩80件",
+   "stockText": "仅剩78件",
    "start": "2026-12-30 20:00",
    "startTs": 1798632000000,
-   "remainNum": 80,
+   "remainNum": 78,
    "totalStock": 100,
-   "soldPercent": 20,
+   "soldPercent": 22,
    "bookingCount": 0
   },
   "10041935330020": {
@@ -49,22 +49,7 @@
    "remainNum": 13,
    "totalStock": 100,
    "soldPercent": 87,
-   "bookingCount": 219
-  },
-  "100029798926": {
-   "sku": "100029798926",
-   "name": "华美糕点礼盒金砖发财1088g",
-   "price": 39.9,
-   "listPrice": 85.99,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩12件",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": 12,
-   "totalStock": 20,
-   "soldPercent": 40,
-   "bookingCount": 53
+   "bookingCount": 220
   },
   "100230033865": {
    "sku": "100230033865",
@@ -73,12 +58,12 @@
    "listPrice": 19.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩94件",
+   "stockText": "仅剩92件",
    "start": "2026-12-30 20:00",
    "startTs": 1798632000000,
-   "remainNum": 94,
+   "remainNum": 92,
    "totalStock": 100,
-   "soldPercent": 6,
+   "soldPercent": 8,
    "bookingCount": 0
   },
   "10041935330011": {
@@ -88,13 +73,13 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩101件",
+   "stockText": "仅剩100件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019487000,
-   "remainNum": 101,
+   "remainNum": 100,
    "totalStock": 300,
-   "soldPercent": 66,
-   "bookingCount": 326
+   "soldPercent": 67,
+   "bookingCount": 327
   },
   "100261981108": {
    "sku": "100261981108",
@@ -103,13 +88,43 @@
    "listPrice": 7.1,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩244件",
+   "stockText": "仅剩232件",
    "start": "2026-12-30 20:00",
    "startTs": 1798632000000,
-   "remainNum": 244,
+   "remainNum": 232,
    "totalStock": 500,
-   "soldPercent": 51,
+   "soldPercent": 54,
    "bookingCount": 0
+  },
+  "100261981104": {
+   "sku": "100261981104",
+   "name": "博士伦光的三次方日抛美瞳2片",
+   "price": 1,
+   "listPrice": 7.1,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩134件",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": 134,
+   "totalStock": 500,
+   "soldPercent": 73,
+   "bookingCount": 0
+  },
+  "100165373972": {
+   "sku": "100165373972",
+   "name": "元朗荣华 花御礼盒350g",
+   "price": 40.9,
+   "listPrice": 82.86,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩4件",
+   "start": "2026-12-30 20:00",
+   "startTs": 1798632000000,
+   "remainNum": 4,
+   "totalStock": 10,
+   "soldPercent": 60,
+   "bookingCount": 50
   }
  }
 }
