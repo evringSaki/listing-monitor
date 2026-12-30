@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-30 20:50",
- "count": 9,
+ "capturedAt": "2026-12-30 20:55",
+ "count": 8,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -124,21 +124,6 @@
    "remainNum": 302,
    "totalStock": 500,
    "soldPercent": 40,
-   "bookingCount": 0
-  },
-  "100025197639": {
-   "sku": "100025197639",
-   "name": "博士伦超水胶日抛2片750度",
-   "price": 1,
-   "listPrice": 9.67,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩73件",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": 73,
-   "totalStock": 200,
-   "soldPercent": 64,
    "bookingCount": 0
   }
  }
