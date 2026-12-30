@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 00:20",
- "count": 15,
+ "capturedAt": "2026-12-31 00:25",
+ "count": 11,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -170,66 +170,6 @@
    "totalStock": 100,
    "soldPercent": null,
    "bookingCount": 327
-  },
-  "100238200478": {
-   "sku": "100238200478",
-   "name": "清净园泡椒嫩笋40g*10袋",
-   "price": 9.9,
-   "listPrice": 19.9,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": 78,
-   "totalStock": 100,
-   "soldPercent": 22,
-   "bookingCount": 0
-  },
-  "100230033865": {
-   "sku": "100230033865",
-   "name": "麻辣海带丝40g*10袋包邮",
-   "price": 9.9,
-   "listPrice": 19.9,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": 92,
-   "totalStock": 100,
-   "soldPercent": 8,
-   "bookingCount": 0
-  },
-  "100261981108": {
-   "sku": "100261981108",
-   "name": "博士伦光的三次方日抛美瞳2片",
-   "price": 1,
-   "listPrice": 7.1,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": 232,
-   "totalStock": 500,
-   "soldPercent": 54,
-   "bookingCount": 0
-  },
-  "100261981104": {
-   "sku": "100261981104",
-   "name": "博士伦光的三次方日抛美瞳2片",
-   "price": 1,
-   "listPrice": 7.1,
-   "status": "ended",
-   "statusText": "已结束",
-   "stockText": "已结束",
-   "start": "2026-12-30 20:00",
-   "startTs": 1798632000000,
-   "remainNum": 133,
-   "totalStock": 500,
-   "soldPercent": 73,
-   "bookingCount": 0
   }
  }
 }
