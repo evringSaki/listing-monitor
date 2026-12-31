@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 20:35",
- "count": 17,
+ "capturedAt": "2026-12-31 20:40",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 18,
    "totalStock": 20,
    "soldPercent": 10,
-   "bookingCount": 19
+   "bookingCount": 24
   },
   "100200247274": {
    "sku": "100200247274",
@@ -28,12 +28,12 @@
    "listPrice": 98.13,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩49件",
+   "stockText": "仅剩38件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 49,
+   "remainNum": 38,
    "totalStock": 50,
-   "soldPercent": 2,
+   "soldPercent": 24,
    "bookingCount": 0
   },
   "100360070158": {
@@ -43,28 +43,13 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩4726件",
+   "stockText": "仅剩4682件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 4726,
+   "remainNum": 4682,
    "totalStock": 5000,
-   "soldPercent": 5,
+   "soldPercent": 6,
    "bookingCount": 0
-  },
-  "100008339201": {
-   "sku": "100008339201",
-   "name": "舌里 低脂奇亚籽全麦吐司切片1kg",
-   "price": 13.9,
-   "listPrice": 28.17,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩18件",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": 18,
-   "totalStock": 50,
-   "soldPercent": 64,
-   "bookingCount": 88
   },
   "100291157533": {
    "sku": "100291157533",
@@ -79,7 +64,7 @@
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 14
+   "bookingCount": 17
   },
   "100439666114": {
    "sku": "100439666114",
@@ -88,13 +73,13 @@
    "listPrice": 37.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩20件",
+   "stockText": "仅剩18件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 20,
+   "remainNum": 18,
    "totalStock": 30,
-   "soldPercent": 33,
-   "bookingCount": 58
+   "soldPercent": 40,
+   "bookingCount": 83
   },
   "100166072042": {
    "sku": "100166072042",
@@ -103,13 +88,13 @@
    "listPrice": 72.74,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩6件",
+   "stockText": "仅剩3件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 6,
+   "remainNum": 3,
    "totalStock": 10,
-   "soldPercent": 40,
-   "bookingCount": 34
+   "soldPercent": 70,
+   "bookingCount": 39
   },
   "10208107539910": {
    "sku": "10208107539910",
@@ -118,12 +103,12 @@
    "listPrice": 43.75,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩44件",
+   "stockText": "仅剩30件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 44,
+   "remainNum": 30,
    "totalStock": 100,
-   "soldPercent": 56,
+   "soldPercent": 70,
    "bookingCount": 0
   },
   "100165373972": {
@@ -139,7 +124,7 @@
    "remainNum": 9,
    "totalStock": 10,
    "soldPercent": 10,
-   "bookingCount": 22
+   "bookingCount": 29
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -148,13 +133,13 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩92件",
+   "stockText": "仅剩91件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019487000,
-   "remainNum": 92,
+   "remainNum": 91,
    "totalStock": 300,
-   "soldPercent": 69,
-   "bookingCount": 356
+   "soldPercent": 70,
+   "bookingCount": 357
   },
   "100029798926": {
    "sku": "100029798926",
@@ -169,7 +154,7 @@
    "remainNum": 18,
    "totalStock": 20,
    "soldPercent": 10,
-   "bookingCount": 20
+   "bookingCount": 26
   },
   "100469812230": {
    "sku": "100469812230",
@@ -184,7 +169,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 25
+   "bookingCount": 35
   },
   "100006837312": {
    "sku": "100006837312",
@@ -199,7 +184,7 @@
    "remainNum": 14,
    "totalStock": 20,
    "soldPercent": 30,
-   "bookingCount": 35
+   "bookingCount": 42
   },
   "100129406454": {
    "sku": "100129406454",
@@ -208,13 +193,13 @@
    "listPrice": 63.37,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩44件",
+   "stockText": "仅剩43件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 44,
+   "remainNum": 43,
    "totalStock": 50,
-   "soldPercent": 12,
-   "bookingCount": 24
+   "soldPercent": 14,
+   "bookingCount": 33
   },
   "100031648666": {
    "sku": "100031648666",
@@ -223,13 +208,13 @@
    "listPrice": 59,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩17件",
+   "stockText": "仅剩16件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 17,
+   "remainNum": 16,
    "totalStock": 20,
-   "soldPercent": 15,
-   "bookingCount": 22
+   "soldPercent": 20,
+   "bookingCount": 32
   },
   "100110060041": {
    "sku": "100110060041",
@@ -244,7 +229,7 @@
    "remainNum": 48,
    "totalStock": 50,
    "soldPercent": 4,
-   "bookingCount": 22
+   "bookingCount": 27
   },
   "100378230932": {
    "sku": "100378230932",
@@ -260,6 +245,36 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 113
+  },
+  "100234312431": {
+   "sku": "100234312431",
+   "name": "【NO.1牙医认证】欧乐B iO儿童刷",
+   "price": 1,
+   "listPrice": 619,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 240
+  },
+  "100008339201": {
+   "sku": "100008339201",
+   "name": "舌里 低脂奇亚籽全麦吐司切片1kg",
+   "price": 13.9,
+   "listPrice": 28.17,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩18件",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": 18,
+   "totalStock": 50,
+   "soldPercent": 64,
+   "bookingCount": 88
   }
  }
 }
