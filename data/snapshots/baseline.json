@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 16:10",
- "count": 20,
+ "capturedAt": "2026-12-31 16:15",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -290,21 +290,6 @@
    "totalStock": 100,
    "soldPercent": null,
    "bookingCount": 0
-  },
-  "100035939244": {
-   "sku": "100035939244",
-   "name": "YSL圣罗兰圆形镜子",
-   "price": 1,
-   "listPrice": 65,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": null,
-   "totalStock": 100,
-   "soldPercent": null,
-   "bookingCount": 576
   }
  }
 }
