@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 22:25",
- "count": 17,
+ "capturedAt": "2026-12-31 22:31",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 17,
    "totalStock": 20,
    "soldPercent": 15,
-   "bookingCount": 27
+   "bookingCount": 30
   },
   "100360070158": {
    "sku": "100360070158",
@@ -28,12 +28,12 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩4588件",
+   "stockText": "仅剩4535件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 4588,
+   "remainNum": 4535,
    "totalStock": 5000,
-   "soldPercent": 8,
+   "soldPercent": 9,
    "bookingCount": 0
   },
   "100291157533": {
@@ -49,7 +49,7 @@
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 21
+   "bookingCount": 25
   },
   "100439666114": {
    "sku": "100439666114",
@@ -58,13 +58,13 @@
    "listPrice": 37.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩13件",
+   "stockText": "仅剩8件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 13,
+   "remainNum": 8,
    "totalStock": 30,
-   "soldPercent": 57,
-   "bookingCount": 112
+   "soldPercent": 73,
+   "bookingCount": 121
   },
   "100165373972": {
    "sku": "100165373972",
@@ -79,22 +79,7 @@
    "remainNum": 7,
    "totalStock": 10,
    "soldPercent": 30,
-   "bookingCount": 38
-  },
-  "10208107539910": {
-   "sku": "10208107539910",
-   "name": "天然苏打水400ml 15瓶 羊年限定",
-   "price": 19.9,
-   "listPrice": 43.75,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩5件",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": 5,
-   "totalStock": 100,
-   "soldPercent": 95,
-   "bookingCount": 0
+   "bookingCount": 42
   },
   "100029798926": {
    "sku": "100029798926",
@@ -103,13 +88,13 @@
    "listPrice": 85.99,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩16件",
+   "stockText": "仅剩15件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 16,
+   "remainNum": 15,
    "totalStock": 20,
-   "soldPercent": 20,
-   "bookingCount": 31
+   "soldPercent": 25,
+   "bookingCount": 33
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -124,7 +109,7 @@
    "remainNum": 90,
    "totalStock": 300,
    "soldPercent": 70,
-   "bookingCount": 360
+   "bookingCount": 362
   },
   "100469812230": {
    "sku": "100469812230",
@@ -139,7 +124,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 45
+   "bookingCount": 48
   },
   "100006837312": {
    "sku": "100006837312",
@@ -154,7 +139,7 @@
    "remainNum": 14,
    "totalStock": 20,
    "soldPercent": 30,
-   "bookingCount": 50
+   "bookingCount": 52
   },
   "100129406454": {
    "sku": "100129406454",
@@ -184,7 +169,7 @@
    "remainNum": 16,
    "totalStock": 20,
    "soldPercent": 20,
-   "bookingCount": 34
+   "bookingCount": 35
   },
   "100110060041": {
    "sku": "100110060041",
@@ -199,7 +184,7 @@
    "remainNum": 46,
    "totalStock": 50,
    "soldPercent": 8,
-   "bookingCount": 36
+   "bookingCount": 39
   },
   "100200247274": {
    "sku": "100200247274",
@@ -260,6 +245,36 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 119
+  },
+  "100292256789": {
+   "sku": "100292256789",
+   "name": "曼可顿 恰巴塔全麦风味面包80g*5",
+   "price": 9.9,
+   "listPrice": 21.97,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 132
+  },
+  "10208107539910": {
+   "sku": "10208107539910",
+   "name": "天然苏打水400ml 15瓶 羊年限定",
+   "price": 19.9,
+   "listPrice": 43.75,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩5件",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": 5,
+   "totalStock": 100,
+   "soldPercent": 95,
+   "bookingCount": 0
   }
  }
 }
