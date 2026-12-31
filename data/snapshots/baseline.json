@@ -1,11 +1,26 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 20:05",
- "count": 18,
+ "capturedAt": "2026-12-31 20:10",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
+  "10041935330020": {
+   "sku": "10041935330020",
+   "name": "小皮非果浆真水果燕麦香蕉泥100g",
+   "price": 10.9,
+   "listPrice": 26.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩8件",
+   "start": "2026-12-23 17:51",
+   "startTs": 1798019512000,
+   "remainNum": 8,
+   "totalStock": 100,
+   "soldPercent": 92,
+   "bookingCount": 245
+  },
   "10041935330011": {
    "sku": "10041935330011",
    "name": "小皮宝宝果泥香蕉猕猴桃泥100g",
@@ -49,7 +64,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 56
+   "bookingCount": 78
   },
   "100234312431": {
    "sku": "100234312431",
@@ -64,7 +79,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 172
+   "bookingCount": 193
   },
   "100360070158": {
    "sku": "100360070158",
@@ -94,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 212
+   "bookingCount": 247
   },
   "100008339201": {
    "sku": "100008339201",
@@ -109,7 +124,7 @@
    "remainNum": null,
    "totalStock": 50,
    "soldPercent": null,
-   "bookingCount": 20
+   "bookingCount": 24
   },
   "100291157533": {
    "sku": "100291157533",
@@ -124,7 +139,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 5
+   "bookingCount": 8
   },
   "100292256789": {
    "sku": "100292256789",
@@ -139,7 +154,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 67
+   "bookingCount": 87
   },
   "100439666114": {
    "sku": "100439666114",
@@ -154,7 +169,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 18
+   "bookingCount": 26
   },
   "100166072042": {
    "sku": "100166072042",
@@ -169,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 15
+   "bookingCount": 20
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -184,7 +199,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 129
+   "bookingCount": 142
   },
   "100165373972": {
    "sku": "100165373972",
@@ -199,7 +214,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 11
+   "bookingCount": 13
   },
   "100134041783": {
    "sku": "100134041783",
@@ -214,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 31
+   "bookingCount": 38
   },
   "100338525577": {
    "sku": "100338525577",
@@ -229,7 +244,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 22
+   "bookingCount": 28
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 201
+   "bookingCount": 228
   },
   "100029798926": {
    "sku": "100029798926",
@@ -259,7 +274,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 16
+   "bookingCount": 17
   },
   "10208107539910": {
    "sku": "10208107539910",
