@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2027-01-01 00:05",
+ "capturedAt": "2027-01-01 00:10",
  "count": 17,
  "complete": true,
  "channel": "ssr",
@@ -31,7 +31,7 @@
    "stockText": "已结束",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 4315,
+   "remainNum": 4316,
    "totalStock": 5000,
    "soldPercent": 14,
    "bookingCount": 0
