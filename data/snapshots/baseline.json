@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 20:20",
- "count": 25,
+ "capturedAt": "2026-12-31 20:25",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -43,10 +43,10 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩4720件",
+   "stockText": "仅剩4725件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 4720,
+   "remainNum": 4725,
    "totalStock": 5000,
    "soldPercent": 6,
    "bookingCount": 0
@@ -58,13 +58,13 @@
    "listPrice": 28.17,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩16件",
+   "stockText": "仅剩18件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 16,
+   "remainNum": 18,
    "totalStock": 50,
-   "soldPercent": 68,
-   "bookingCount": 90
+   "soldPercent": 64,
+   "bookingCount": 88
   },
   "100291157533": {
    "sku": "100291157533",
@@ -94,7 +94,7 @@
    "remainNum": 20,
    "totalStock": 30,
    "soldPercent": 33,
-   "bookingCount": 61
+   "bookingCount": 59
   },
   "100166072042": {
    "sku": "100166072042",
@@ -118,12 +118,12 @@
    "listPrice": 43.75,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩42件",
+   "stockText": "仅剩44件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 42,
+   "remainNum": 44,
    "totalStock": 100,
-   "soldPercent": 58,
+   "soldPercent": 56,
    "bookingCount": 0
   },
   "100165373972": {
@@ -139,7 +139,7 @@
    "remainNum": 9,
    "totalStock": 10,
    "soldPercent": 10,
-   "bookingCount": 23
+   "bookingCount": 22
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -184,7 +184,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 26
+   "bookingCount": 25
   },
   "100006837312": {
    "sku": "100006837312",
@@ -214,7 +214,7 @@
    "remainNum": 44,
    "totalStock": 50,
    "soldPercent": 12,
-   "bookingCount": 25
+   "bookingCount": 24
   },
   "100031648666": {
    "sku": "100031648666",
@@ -244,7 +244,7 @@
    "remainNum": 48,
    "totalStock": 50,
    "soldPercent": 4,
-   "bookingCount": 24
+   "bookingCount": 22
   },
   "100378230932": {
    "sku": "100378230932",
@@ -260,126 +260,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 113
-  },
-  "10041935330020": {
-   "sku": "10041935330020",
-   "name": "小皮非果浆真水果燕麦香蕉泥100g",
-   "price": 10.9,
-   "listPrice": 26.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩8件",
-   "start": "2026-12-23 17:51",
-   "startTs": 1798019512000,
-   "remainNum": 8,
-   "totalStock": 100,
-   "soldPercent": 92,
-   "bookingCount": 245
-  },
-  "100234312431": {
-   "sku": "100234312431",
-   "name": "【NO.1牙医认证】欧乐B iO儿童刷",
-   "price": 1,
-   "listPrice": 549,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": null,
-   "totalStock": 1,
-   "soldPercent": null,
-   "bookingCount": 193
-  },
-  "100113242657": {
-   "sku": "100113242657",
-   "name": "【德国进口】欧乐B iO2爆款标装",
-   "price": 1,
-   "listPrice": 348,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": null,
-   "totalStock": 1,
-   "soldPercent": null,
-   "bookingCount": 247
-  },
-  "100292256789": {
-   "sku": "100292256789",
-   "name": "曼可顿 恰巴塔全麦风味面包80g*5",
-   "price": 9.9,
-   "listPrice": 22.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 87
-  },
-  "10223615453729": {
-   "sku": "10223615453729",
-   "name": "潘婷雪松玫瑰香2ml+山茶香2ml",
-   "price": 1,
-   "listPrice": 19.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 142
-  },
-  "100134041783": {
-   "sku": "100134041783",
-   "name": "元朗荣华 蛋卷杂锦礼盒432g",
-   "price": 37.9,
-   "listPrice": 90.7,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": null,
-   "totalStock": 10,
-   "soldPercent": null,
-   "bookingCount": 38
-  },
-  "100338525577": {
-   "sku": "100338525577",
-   "name": "芋泥草莓味145g双拼口味风味",
-   "price": 14.8,
-   "listPrice": 33.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 28
-  },
-  "10218997771842": {
-   "sku": "10218997771842",
-   "name": "飘柔芦荟滋润去屑洗发水80g",
-   "price": 1,
-   "listPrice": 12.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": null,
-   "totalStock": 20,
-   "soldPercent": null,
-   "bookingCount": 228
   }
  }
 }
