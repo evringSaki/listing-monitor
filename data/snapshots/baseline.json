@@ -1,26 +1,11 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 18:40",
+ "capturedAt": "2026-12-31 18:45",
  "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
-  "10041935330020": {
-   "sku": "10041935330020",
-   "name": "小皮非果浆真水果燕麦香蕉泥100g",
-   "price": 10.9,
-   "listPrice": 26.9,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩9件",
-   "start": "2026-12-23 17:51",
-   "startTs": 1798019512000,
-   "remainNum": 9,
-   "totalStock": 100,
-   "soldPercent": 91,
-   "bookingCount": 245
-  },
   "10041935330011": {
    "sku": "10041935330011",
    "name": "小皮宝宝果泥香蕉猕猴桃泥100g",
@@ -64,7 +49,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 26
+   "bookingCount": 34
   },
   "100234312431": {
    "sku": "100234312431",
@@ -79,7 +64,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 157
+   "bookingCount": 158
   },
   "100360070158": {
    "sku": "100360070158",
@@ -124,7 +109,7 @@
    "remainNum": null,
    "totalStock": 50,
    "soldPercent": null,
-   "bookingCount": 11
+   "bookingCount": 13
   },
   "100291157533": {
    "sku": "100291157533",
@@ -154,7 +139,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 44
+   "bookingCount": 47
   },
   "100439666114": {
    "sku": "100439666114",
@@ -169,7 +154,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 13
+   "bookingCount": 14
   },
   "100166072042": {
    "sku": "100166072042",
@@ -184,7 +169,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 12
+   "bookingCount": 13
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -199,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 112
+   "bookingCount": 116
   },
   "100165373972": {
    "sku": "100165373972",
@@ -214,7 +199,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 9
+   "bookingCount": 10
   },
   "100134041783": {
    "sku": "100134041783",
@@ -229,7 +214,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 20
+   "bookingCount": 22
   },
   "100338525577": {
    "sku": "100338525577",
@@ -244,7 +229,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 11
+   "bookingCount": 15
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -259,7 +244,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 169
+   "bookingCount": 177
   },
   "100029798926": {
    "sku": "100029798926",
@@ -274,7 +259,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 15
+   "bookingCount": 16
   },
   "10208107539910": {
    "sku": "10208107539910",
@@ -290,6 +275,21 @@
    "totalStock": 100,
    "soldPercent": null,
    "bookingCount": 0
+  },
+  "10041935330020": {
+   "sku": "10041935330020",
+   "name": "小皮非果浆真水果燕麦香蕉泥100g",
+   "price": 10.9,
+   "listPrice": 26.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩9件",
+   "start": "2026-12-23 17:51",
+   "startTs": 1798019512000,
+   "remainNum": 9,
+   "totalStock": 100,
+   "soldPercent": 91,
+   "bookingCount": 245
   }
  }
 }
