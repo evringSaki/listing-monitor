@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2027-01-01 03:55",
- "count": 18,
+ "capturedAt": "2027-01-01 04:01",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -260,21 +260,6 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 3
-  },
-  "100356581390": {
-   "sku": "100356581390",
-   "name": "清闲OC1 Pro工学椅星舰色 48cm",
-   "price": 1849.5,
-   "listPrice": 4354.01,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2027-01-01 20:00",
-   "startTs": 1798804800000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 20
   }
  }
 }
