@@ -1,11 +1,26 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 11:25",
- "count": 11,
+ "capturedAt": "2026-12-31 11:31",
+ "count": 15,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
+  "2297837": {
+   "sku": "2297837",
+   "name": "华美糕点礼盒福字罐486g",
+   "price": 20.9,
+   "listPrice": 39.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": null,
+   "totalStock": 20,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
   "10041935330020": {
    "sku": "10041935330020",
    "name": "小皮非果浆真水果燕麦香蕉泥100g",
@@ -49,7 +64,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 124
+   "bookingCount": 128
   },
   "100113242657": {
    "sku": "100113242657",
@@ -64,7 +79,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 134
+   "bookingCount": 141
   },
   "100360070158": {
    "sku": "100360070158",
@@ -94,7 +109,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 68
+   "bookingCount": 70
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -109,7 +124,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 109
+   "bookingCount": 116
   },
   "10208107539910": {
    "sku": "10208107539910",
@@ -154,7 +169,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 94
+   "bookingCount": 100
   },
   "100035939244": {
    "sku": "100035939244",
@@ -169,7 +184,52 @@
    "remainNum": null,
    "totalStock": 100,
    "soldPercent": null,
-   "bookingCount": 478
+   "bookingCount": 487
+  },
+  "100006837312": {
+   "sku": "100006837312",
+   "name": "华美糕点礼盒禄字罐330g",
+   "price": 19.9,
+   "listPrice": 39.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": null,
+   "totalStock": 20,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "100291157533": {
+   "sku": "100291157533",
+   "name": "SKEY五种果味补充装薄荷糖50颗",
+   "price": 11.6,
+   "listPrice": 19.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 0
+  },
+  "100165373972": {
+   "sku": "100165373972",
+   "name": "元朗荣华 花御礼盒350g",
+   "price": 42.8,
+   "listPrice": 102,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 0
   }
  }
 }
