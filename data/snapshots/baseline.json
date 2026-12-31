@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 22:31",
- "count": 18,
+ "capturedAt": "2026-12-31 22:35",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -260,21 +260,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 132
-  },
-  "10208107539910": {
-   "sku": "10208107539910",
-   "name": "天然苏打水400ml 15瓶 羊年限定",
-   "price": 19.9,
-   "listPrice": 43.75,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩5件",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": 5,
-   "totalStock": 100,
-   "soldPercent": 95,
-   "bookingCount": 0
   }
  }
 }
