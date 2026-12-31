@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 21:55",
- "count": 17,
+ "capturedAt": "2026-12-31 22:00",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -28,10 +28,10 @@
    "listPrice": 9.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩4623件",
+   "stockText": "仅剩4597件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 4623,
+   "remainNum": 4597,
    "totalStock": 5000,
    "soldPercent": 8,
    "bookingCount": 0
@@ -49,7 +49,7 @@
    "remainNum": 8,
    "totalStock": 10,
    "soldPercent": 20,
-   "bookingCount": 19
+   "bookingCount": 21
   },
   "100439666114": {
    "sku": "100439666114",
@@ -58,43 +58,13 @@
    "listPrice": 37.8,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩15件",
+   "stockText": "仅剩13件",
    "start": "2026-12-31 20:00",
    "startTs": 1798718400000,
-   "remainNum": 15,
+   "remainNum": 13,
    "totalStock": 30,
-   "soldPercent": 50,
-   "bookingCount": 100
-  },
-  "100166072042": {
-   "sku": "100166072042",
-   "name": "五芳斋物华四时礼盒720g",
-   "price": 34.7,
-   "listPrice": 72.74,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩1件",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": 1,
-   "totalStock": 10,
-   "soldPercent": 90,
-   "bookingCount": 50
-  },
-  "10208107539910": {
-   "sku": "10208107539910",
-   "name": "天然苏打水400ml 15瓶 羊年限定",
-   "price": 19.9,
-   "listPrice": 43.75,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩9件",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": 9,
-   "totalStock": 100,
-   "soldPercent": 91,
-   "bookingCount": 0
+   "soldPercent": 57,
+   "bookingCount": 108
   },
   "100165373972": {
    "sku": "100165373972",
@@ -109,22 +79,22 @@
    "remainNum": 7,
    "totalStock": 10,
    "soldPercent": 30,
-   "bookingCount": 35
+   "bookingCount": 37
   },
-  "10041935330011": {
-   "sku": "10041935330011",
-   "name": "小皮宝宝果泥香蕉猕猴桃泥100g",
-   "price": 10.9,
-   "listPrice": 26.9,
+  "10208107539910": {
+   "sku": "10208107539910",
+   "name": "天然苏打水400ml 15瓶 羊年限定",
+   "price": 19.9,
+   "listPrice": 43.75,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩91件",
-   "start": "2026-12-23 17:51",
-   "startTs": 1798019487000,
-   "remainNum": 91,
-   "totalStock": 300,
-   "soldPercent": 70,
-   "bookingCount": 359
+   "stockText": "仅剩7件",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": 7,
+   "totalStock": 100,
+   "soldPercent": 93,
+   "bookingCount": 0
   },
   "100029798926": {
    "sku": "100029798926",
@@ -139,7 +109,22 @@
    "remainNum": 16,
    "totalStock": 20,
    "soldPercent": 20,
-   "bookingCount": 29
+   "bookingCount": 30
+  },
+  "10041935330011": {
+   "sku": "10041935330011",
+   "name": "小皮宝宝果泥香蕉猕猴桃泥100g",
+   "price": 10.9,
+   "listPrice": 26.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩91件",
+   "start": "2026-12-23 17:51",
+   "startTs": 1798019487000,
+   "remainNum": 91,
+   "totalStock": 300,
+   "soldPercent": 70,
+   "bookingCount": 360
   },
   "100469812230": {
    "sku": "100469812230",
@@ -154,7 +139,7 @@
    "remainNum": 10,
    "totalStock": 10,
    "soldPercent": 0,
-   "bookingCount": 43
+   "bookingCount": 44
   },
   "100006837312": {
    "sku": "100006837312",
@@ -169,7 +154,7 @@
    "remainNum": 14,
    "totalStock": 20,
    "soldPercent": 30,
-   "bookingCount": 47
+   "bookingCount": 49
   },
   "100129406454": {
    "sku": "100129406454",
@@ -184,7 +169,7 @@
    "remainNum": 43,
    "totalStock": 50,
    "soldPercent": 14,
-   "bookingCount": 38
+   "bookingCount": 39
   },
   "100031648666": {
    "sku": "100031648666",
@@ -214,7 +199,7 @@
    "remainNum": 46,
    "totalStock": 50,
    "soldPercent": 8,
-   "bookingCount": 35
+   "bookingCount": 36
   },
   "100200247274": {
    "sku": "100200247274",
@@ -260,6 +245,36 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 240
+  },
+  "100008339201": {
+   "sku": "100008339201",
+   "name": "舌里 低脂奇亚籽全麦吐司切片1kg",
+   "price": 13.9,
+   "listPrice": 27.9,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 119
+  },
+  "100166072042": {
+   "sku": "100166072042",
+   "name": "五芳斋物华四时礼盒720g",
+   "price": 34.7,
+   "listPrice": 72.74,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩1件",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": 1,
+   "totalStock": 10,
+   "soldPercent": 90,
+   "bookingCount": 50
   }
  }
 }
