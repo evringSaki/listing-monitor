@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2027-01-01 06:10",
- "count": 18,
+ "capturedAt": "2027-01-01 06:15",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -260,21 +260,6 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 2
-  },
-  "100110060041": {
-   "sku": "100110060041",
-   "name": "集味轩饼干礼盒553g伴手礼品",
-   "price": 29.9,
-   "listPrice": 68,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2027-01-01 20:00",
-   "startTs": 1798804800000,
-   "remainNum": null,
-   "totalStock": 50,
-   "soldPercent": null,
-   "bookingCount": 4
   }
  }
 }
