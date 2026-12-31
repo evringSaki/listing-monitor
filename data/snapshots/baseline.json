@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 20:40",
- "count": 18,
+ "capturedAt": "2026-12-31 20:45",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -260,21 +260,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 240
-  },
-  "100008339201": {
-   "sku": "100008339201",
-   "name": "舌里 低脂奇亚籽全麦吐司切片1kg",
-   "price": 13.9,
-   "listPrice": 28.17,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩18件",
-   "start": "2026-12-31 20:00",
-   "startTs": 1798718400000,
-   "remainNum": 18,
-   "totalStock": 50,
-   "soldPercent": 64,
-   "bookingCount": 88
   }
  }
 }
