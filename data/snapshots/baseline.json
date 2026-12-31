@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2026-12-31 16:05",
- "count": 19,
+ "capturedAt": "2026-12-31 16:10",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 9,
    "totalStock": 100,
    "soldPercent": 91,
-   "bookingCount": 241
+   "bookingCount": 242
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -28,13 +28,28 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩94件",
+   "stockText": "仅剩93件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019487000,
-   "remainNum": 94,
+   "remainNum": 93,
    "totalStock": 300,
    "soldPercent": 69,
-   "bookingCount": 348
+   "bookingCount": 349
+  },
+  "100200247274": {
+   "sku": "100200247274",
+   "name": "枸杞红枣养生桑葚芝麻丸555g*1箱",
+   "price": 84.83,
+   "listPrice": 139.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2026-12-31 20:00",
+   "startTs": 1798718400000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 0
   },
   "100378230932": {
    "sku": "100378230932",
@@ -49,7 +64,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 9
+   "bookingCount": 12
   },
   "100234312431": {
    "sku": "100234312431",
@@ -64,7 +79,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 149
+   "bookingCount": 152
   },
   "100360070158": {
    "sku": "100360070158",
@@ -94,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 167
+   "bookingCount": 172
   },
   "100008339201": {
    "sku": "100008339201",
@@ -109,7 +124,7 @@
    "remainNum": null,
    "totalStock": 50,
    "soldPercent": null,
-   "bookingCount": 3
+   "bookingCount": 5
   },
   "100291157533": {
    "sku": "100291157533",
@@ -139,7 +154,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 25
+   "bookingCount": 26
   },
   "100439666114": {
    "sku": "100439666114",
@@ -154,7 +169,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 7
+   "bookingCount": 8
   },
   "100166072042": {
    "sku": "100166072042",
@@ -169,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 5
+   "bookingCount": 6
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -184,7 +199,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 96
+   "bookingCount": 99
   },
   "100165373972": {
    "sku": "100165373972",
@@ -199,7 +214,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 2
+   "bookingCount": 3
   },
   "100134041783": {
    "sku": "100134041783",
@@ -229,7 +244,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 7
+   "bookingCount": 8
   },
   "10218997771842": {
    "sku": "10218997771842",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 144
+   "bookingCount": 150
   },
   "100029798926": {
    "sku": "100029798926",
