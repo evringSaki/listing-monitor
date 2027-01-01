@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2027-01-01 20:01",
- "count": 18,
+ "capturedAt": "2027-01-01 20:05",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -260,21 +260,6 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 13
-  },
-  "10241624742253": {
-   "sku": "10241624742253",
-   "name": "追觅【AI无界智感】蓝牙耳机",
-   "price": 234,
-   "listPrice": 639,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2027-01-01 20:00",
-   "startTs": 1798804800000,
-   "remainNum": null,
-   "totalStock": 2,
-   "soldPercent": null,
-   "bookingCount": 75
   }
  }
 }
