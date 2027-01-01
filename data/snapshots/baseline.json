@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2027-01-02 06:05",
+ "capturedAt": "2027-01-02 06:10",
  "count": 18,
  "complete": true,
  "channel": "ssr",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 92
+   "bookingCount": 94
   },
   "100166072042": {
    "sku": "100166072042",
@@ -156,21 +156,6 @@
    "soldPercent": null,
    "bookingCount": 14
   },
-  "100418986294": {
-   "sku": "100418986294",
-   "name": "宝宝馋了肉肠80g*4袋",
-   "price": 22,
-   "listPrice": 54,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2027-01-02 20:00",
-   "startTs": 1798891200000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 3
-  },
   "10241624742254": {
    "sku": "10241624742254",
    "name": "追觅【AI无界智感】蓝牙耳机",
@@ -186,11 +171,11 @@
    "soldPercent": null,
    "bookingCount": 29
   },
-  "100435203032": {
-   "sku": "100435203032",
-   "name": "茅台飞天白酒500ml单瓶装",
-   "price": 1639,
-   "listPrice": 1999,
+  "100418986294": {
+   "sku": "100418986294",
+   "name": "宝宝馋了肉肠80g*4袋",
+   "price": 22,
+   "listPrice": 54,
    "status": "upcoming",
    "statusText": "20:00开抢",
    "stockText": "未开抢",
@@ -199,22 +184,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 40
-  },
-  "100317347968": {
-   "sku": "100317347968",
-   "name": "小兔团团高钙芝麻糊山药糊糊375g",
-   "price": 14.9,
-   "listPrice": 29.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2027-01-02 20:00",
-   "startTs": 1798891200000,
-   "remainNum": null,
-   "totalStock": 30,
-   "soldPercent": null,
-   "bookingCount": 17
+   "bookingCount": 3
   },
   "100129406454": {
    "sku": "100129406454",
@@ -231,6 +201,21 @@
    "soldPercent": null,
    "bookingCount": 2
   },
+  "100435203032": {
+   "sku": "100435203032",
+   "name": "茅台飞天白酒500ml单瓶装",
+   "price": 1639,
+   "listPrice": 1999,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2027-01-02 20:00",
+   "startTs": 1798891200000,
+   "remainNum": null,
+   "totalStock": 5,
+   "soldPercent": null,
+   "bookingCount": 40
+  },
   "100110060041": {
    "sku": "100110060041",
    "name": "集味轩饼干礼盒553g伴手礼品",
@@ -245,6 +230,21 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 4
+  },
+  "100317347968": {
+   "sku": "100317347968",
+   "name": "小兔团团高钙芝麻糊山药糊糊375g",
+   "price": 14.9,
+   "listPrice": 29.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2027-01-02 20:00",
+   "startTs": 1798891200000,
+   "remainNum": null,
+   "totalStock": 30,
+   "soldPercent": null,
+   "bookingCount": 17
   },
   "100355787031": {
    "sku": "100355787031",
