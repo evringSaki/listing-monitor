@@ -1,11 +1,41 @@
 {
  "version": 1,
- "capturedAt": "2027-01-01 09:10",
- "count": 17,
+ "capturedAt": "2027-01-01 09:15",
+ "count": 20,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
  "items": {
+  "10041935330020": {
+   "sku": "10041935330020",
+   "name": "小皮非果浆真水果燕麦香蕉泥100g",
+   "price": 10.9,
+   "listPrice": 26.9,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩7件",
+   "start": "2026-12-23 17:51",
+   "startTs": 1798019512000,
+   "remainNum": 7,
+   "totalStock": 100,
+   "soldPercent": 93,
+   "bookingCount": 248
+  },
+  "10237508094727": {
+   "sku": "10237508094727",
+   "name": "益生菌冻干山楂条60g",
+   "price": 11,
+   "listPrice": 29.87,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩168件",
+   "start": "2026-12-14 11:11",
+   "startTs": 1797217876000,
+   "remainNum": 168,
+   "totalStock": 200,
+   "soldPercent": 16,
+   "bookingCount": 141
+  },
   "10041935330011": {
    "sku": "10041935330011",
    "name": "小皮宝宝果泥香蕉猕猴桃泥100g",
@@ -13,10 +43,10 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩90件",
+   "stockText": "仅剩89件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019487000,
-   "remainNum": 90,
+   "remainNum": 89,
    "totalStock": 300,
    "soldPercent": 70,
    "bookingCount": 377
@@ -64,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 66
+   "bookingCount": 67
   },
   "100113242657": {
    "sku": "100113242657",
@@ -79,7 +109,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 133
+   "bookingCount": 134
   },
   "100291157533": {
    "sku": "100291157533",
@@ -139,7 +169,7 @@
    "remainNum": null,
    "totalStock": 2,
    "soldPercent": null,
-   "bookingCount": 32
+   "bookingCount": 33
   },
   "100439666114": {
    "sku": "100439666114",
@@ -154,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 15
+   "bookingCount": 17
   },
   "100166072042": {
    "sku": "100166072042",
@@ -171,6 +201,21 @@
    "soldPercent": null,
    "bookingCount": 16
   },
+  "100151533793": {
+   "sku": "100151533793",
+   "name": "小米智能开关Pro（双开）",
+   "price": 1,
+   "listPrice": 132,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2027-01-01 20:00",
+   "startTs": 1798804800000,
+   "remainNum": null,
+   "totalStock": 20,
+   "soldPercent": null,
+   "bookingCount": 32
+  },
   "10223615453729": {
    "sku": "10223615453729",
    "name": "潘婷雪松玫瑰香2ml+山茶香2ml",
@@ -184,7 +229,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 42
+   "bookingCount": 43
   },
   "100464662076": {
    "sku": "100464662076",
@@ -199,7 +244,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 19
+   "bookingCount": 20
   },
   "100134041783": {
    "sku": "100134041783",
@@ -229,7 +274,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 68
+   "bookingCount": 72
   },
   "100435203032": {
    "sku": "100435203032",
