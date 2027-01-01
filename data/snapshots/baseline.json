@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2027-01-01 18:10",
- "count": 18,
+ "capturedAt": "2027-01-01 18:15",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -49,7 +49,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 55
+   "bookingCount": 57
   },
   "100327733115": {
    "sku": "100327733115",
@@ -64,7 +64,7 @@
    "remainNum": null,
    "totalStock": 5000,
    "soldPercent": null,
-   "bookingCount": 100
+   "bookingCount": 107
   },
   "100234312431": {
    "sku": "100234312431",
@@ -79,7 +79,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 133
+   "bookingCount": 138
   },
   "100113242657": {
    "sku": "100113242657",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 223
+   "bookingCount": 228
   },
   "100291157533": {
    "sku": "100291157533",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 53
+   "bookingCount": 57
   },
   "100131661571": {
    "sku": "100131661571",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 67
+   "bookingCount": 68
   },
   "10241624742253": {
    "sku": "10241624742253",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 2,
    "soldPercent": null,
-   "bookingCount": 54
+   "bookingCount": 57
   },
   "100439666114": {
    "sku": "100439666114",
@@ -199,7 +199,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 74
+   "bookingCount": 76
   },
   "100464662076": {
    "sku": "100464662076",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 37
+   "bookingCount": 39
   },
   "100134041783": {
    "sku": "100134041783",
@@ -229,7 +229,22 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 33
+   "bookingCount": 34
+  },
+  "10218997771842": {
+   "sku": "10218997771842",
+   "name": "飘柔芦荟滋润去屑洗发水80g",
+   "price": 1,
+   "listPrice": 12.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2027-01-01 20:00",
+   "startTs": 1798804800000,
+   "remainNum": null,
+   "totalStock": 20,
+   "soldPercent": null,
+   "bookingCount": 123
   },
   "100435203032": {
    "sku": "100435203032",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 90
+   "bookingCount": 93
   },
   "100129406454": {
    "sku": "100129406454",
@@ -259,7 +274,7 @@
    "remainNum": null,
    "totalStock": 50,
    "soldPercent": null,
-   "bookingCount": 7
+   "bookingCount": 8
   },
   "100110060041": {
    "sku": "100110060041",
