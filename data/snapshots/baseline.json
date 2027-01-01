@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2027-01-01 15:10",
- "count": 18,
+ "capturedAt": "2027-01-01 15:15",
+ "count": 19,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 7,
    "totalStock": 100,
    "soldPercent": 93,
-   "bookingCount": 251
+   "bookingCount": 253
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -28,13 +28,13 @@
    "listPrice": 26.9,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩87件",
+   "stockText": "仅剩86件",
    "start": "2026-12-23 17:51",
    "startTs": 1798019487000,
-   "remainNum": 87,
+   "remainNum": 86,
    "totalStock": 300,
    "soldPercent": 71,
-   "bookingCount": 385
+   "bookingCount": 387
   },
   "100356581390": {
    "sku": "100356581390",
@@ -49,7 +49,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 39
+   "bookingCount": 41
   },
   "100327733115": {
    "sku": "100327733115",
@@ -64,7 +64,7 @@
    "remainNum": null,
    "totalStock": 5000,
    "soldPercent": null,
-   "bookingCount": 81
+   "bookingCount": 84
   },
   "100234312431": {
    "sku": "100234312431",
@@ -79,7 +79,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 107
+   "bookingCount": 110
   },
   "100113242657": {
    "sku": "100113242657",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 188
+   "bookingCount": 191
   },
   "100291157533": {
    "sku": "100291157533",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 38
+   "bookingCount": 43
   },
   "100131661571": {
    "sku": "100131661571",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 56
+   "bookingCount": 60
   },
   "10241624742253": {
    "sku": "10241624742253",
@@ -154,7 +154,7 @@
    "remainNum": null,
    "totalStock": 2,
    "soldPercent": null,
-   "bookingCount": 43
+   "bookingCount": 45
   },
   "100439666114": {
    "sku": "100439666114",
@@ -169,7 +169,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 24
+   "bookingCount": 25
   },
   "100166072042": {
    "sku": "100166072042",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 21
+   "bookingCount": 22
   },
   "10223615453729": {
    "sku": "10223615453729",
@@ -231,21 +231,6 @@
    "soldPercent": null,
    "bookingCount": 29
   },
-  "10218997771842": {
-   "sku": "10218997771842",
-   "name": "飘柔芦荟滋润去屑洗发水80g",
-   "price": 1,
-   "listPrice": 12.9,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2027-01-01 20:00",
-   "startTs": 1798804800000,
-   "remainNum": null,
-   "totalStock": 20,
-   "soldPercent": null,
-   "bookingCount": 103
-  },
   "100435203032": {
    "sku": "100435203032",
    "name": "茅台飞天白酒500ml单瓶装",
@@ -259,7 +244,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 76
+   "bookingCount": 78
   },
   "100129406454": {
    "sku": "100129406454",
@@ -275,6 +260,36 @@
    "totalStock": 50,
    "soldPercent": null,
    "bookingCount": 3
+  },
+  "100110060041": {
+   "sku": "100110060041",
+   "name": "集味轩饼干礼盒553g伴手礼品",
+   "price": 29.9,
+   "listPrice": 68,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2027-01-01 20:00",
+   "startTs": 1798804800000,
+   "remainNum": null,
+   "totalStock": 50,
+   "soldPercent": null,
+   "bookingCount": 11
+  },
+  "10218997771842": {
+   "sku": "10218997771842",
+   "name": "飘柔芦荟滋润去屑洗发水80g",
+   "price": 1,
+   "listPrice": 12.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2027-01-01 20:00",
+   "startTs": 1798804800000,
+   "remainNum": null,
+   "totalStock": 20,
+   "soldPercent": null,
+   "bookingCount": 103
   }
  }
 }
