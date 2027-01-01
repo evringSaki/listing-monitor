@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2027-01-02 06:10",
- "count": 18,
+ "capturedAt": "2027-01-02 06:15",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -260,21 +260,6 @@
    "totalStock": 10,
    "soldPercent": null,
    "bookingCount": 26
-  },
-  "100359290875": {
-   "sku": "100359290875",
-   "name": "秋田满满高钙脆泡芙条番茄味3袋",
-   "price": 9.9,
-   "listPrice": 36.33,
-   "status": "upcoming",
-   "statusText": "20:00开抢",
-   "stockText": "未开抢",
-   "start": "2027-01-02 20:00",
-   "startTs": 1798891200000,
-   "remainNum": null,
-   "totalStock": 5,
-   "soldPercent": null,
-   "bookingCount": 1
   }
  }
 }
