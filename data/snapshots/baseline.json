@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2027-01-01 09:35",
+ "capturedAt": "2027-01-01 09:40",
  "count": 17,
  "complete": true,
  "channel": "ssr",
@@ -19,7 +19,7 @@
    "remainNum": 89,
    "totalStock": 300,
    "soldPercent": 70,
-   "bookingCount": 377
+   "bookingCount": 378
   },
   "100356581390": {
    "sku": "100356581390",
@@ -49,7 +49,7 @@
    "remainNum": null,
    "totalStock": 5000,
    "soldPercent": null,
-   "bookingCount": 53
+   "bookingCount": 54
   },
   "100234312431": {
    "sku": "100234312431",
@@ -64,7 +64,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 67
+   "bookingCount": 69
   },
   "100113242657": {
    "sku": "100113242657",
@@ -79,7 +79,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 134
+   "bookingCount": 137
   },
   "100291157533": {
    "sku": "100291157533",
@@ -109,7 +109,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 29
+   "bookingCount": 30
   },
   "100131661571": {
    "sku": "100131661571",
@@ -124,7 +124,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 45
+   "bookingCount": 46
   },
   "10241624742253": {
    "sku": "10241624742253",
@@ -139,7 +139,7 @@
    "remainNum": null,
    "totalStock": 2,
    "soldPercent": null,
-   "bookingCount": 33
+   "bookingCount": 34
   },
   "100439666114": {
    "sku": "100439666114",
@@ -184,7 +184,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 43
+   "bookingCount": 44
   },
   "100464662076": {
    "sku": "100464662076",
@@ -229,7 +229,7 @@
    "remainNum": null,
    "totalStock": 20,
    "soldPercent": null,
-   "bookingCount": 72
+   "bookingCount": 75
   },
   "100435203032": {
    "sku": "100435203032",
