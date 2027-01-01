@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2027-01-02 00:35",
- "count": 17,
+ "capturedAt": "2027-01-02 00:40",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -34,7 +34,7 @@
    "remainNum": 6,
    "totalStock": 100,
    "soldPercent": 94,
-   "bookingCount": 279
+   "bookingCount": 280
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -64,7 +64,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 14
+   "bookingCount": 15
   },
   "100234312431": {
    "sku": "100234312431",
@@ -79,7 +79,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 54
+   "bookingCount": 58
   },
   "100113242657": {
    "sku": "100113242657",
@@ -94,7 +94,22 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 75
+   "bookingCount": 77
+  },
+  "100166072042": {
+   "sku": "100166072042",
+   "name": "五芳斋物华四时礼盒720g",
+   "price": 34.7,
+   "listPrice": 89.9,
+   "status": "upcoming",
+   "statusText": "20:00开抢",
+   "stockText": "未开抢",
+   "start": "2027-01-02 20:00",
+   "startTs": 1798891200000,
+   "remainNum": null,
+   "totalStock": 10,
+   "soldPercent": null,
+   "bookingCount": 11
   },
   "100165373972": {
    "sku": "100165373972",
@@ -124,7 +139,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 27
+   "bookingCount": 28
   },
   "100134041783": {
    "sku": "100134041783",
@@ -169,7 +184,7 @@
    "remainNum": null,
    "totalStock": 2,
    "soldPercent": null,
-   "bookingCount": 26
+   "bookingCount": 27
   },
   "100435203032": {
    "sku": "100435203032",
@@ -184,7 +199,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 33
+   "bookingCount": 36
   },
   "100317347968": {
    "sku": "100317347968",
@@ -199,7 +214,7 @@
    "remainNum": null,
    "totalStock": 30,
    "soldPercent": null,
-   "bookingCount": 16
+   "bookingCount": 17
   },
   "100129406454": {
    "sku": "100129406454",
@@ -244,7 +259,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 23
+   "bookingCount": 24
   },
   "100359290875": {
    "sku": "100359290875",
