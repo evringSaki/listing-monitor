@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2027-01-02 20:40",
- "count": 18,
+ "capturedAt": "2027-01-02 20:45",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -260,21 +260,6 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 55
-  },
-  "100355787031": {
-   "sku": "100355787031",
-   "name": "西团黄油千层麻花蟹黄味81g",
-   "price": 6.85,
-   "listPrice": 11.8,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩4件",
-   "start": "2027-01-02 20:00",
-   "startTs": 1798891200000,
-   "remainNum": 4,
-   "totalStock": 10,
-   "soldPercent": 60,
-   "bookingCount": 137
   }
  }
 }
