@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2027-01-02 23:50",
- "count": 16,
+ "capturedAt": "2027-01-02 23:55",
+ "count": 17,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -21,20 +21,20 @@
    "soldPercent": 5,
    "bookingCount": 33
   },
-  "100166072042": {
-   "sku": "100166072042",
-   "name": "五芳斋物华四时礼盒720g",
-   "price": 34.7,
-   "listPrice": 72.74,
+  "100165373972": {
+   "sku": "100165373972",
+   "name": "元朗荣华 花御礼盒350g",
+   "price": 42.8,
+   "listPrice": 80.83,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩1件",
+   "stockText": "仅剩7件",
    "start": "2027-01-02 20:00",
    "startTs": 1798891200000,
-   "remainNum": 1,
+   "remainNum": 7,
    "totalStock": 10,
-   "soldPercent": 90,
-   "bookingCount": 77
+   "soldPercent": 30,
+   "bookingCount": 58
   },
   "100317347968": {
    "sku": "100317347968",
@@ -49,22 +49,22 @@
    "remainNum": 20,
    "totalStock": 30,
    "soldPercent": 33,
-   "bookingCount": 59
+   "bookingCount": 61
   },
-  "100165373972": {
-   "sku": "100165373972",
-   "name": "元朗荣华 花御礼盒350g",
-   "price": 42.8,
-   "listPrice": 80.83,
+  "100129406454": {
+   "sku": "100129406454",
+   "name": "集味轩蛋卷礼盒500g传统年货",
+   "price": 29.9,
+   "listPrice": 63.37,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩7件",
+   "stockText": "仅剩43件",
    "start": "2027-01-02 20:00",
    "startTs": 1798891200000,
-   "remainNum": 7,
-   "totalStock": 10,
-   "soldPercent": 30,
-   "bookingCount": 56
+   "remainNum": 43,
+   "totalStock": 50,
+   "soldPercent": 14,
+   "bookingCount": 36
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -80,21 +80,6 @@
    "totalStock": 100,
    "soldPercent": 99,
    "bookingCount": 297
-  },
-  "100129406454": {
-   "sku": "100129406454",
-   "name": "集味轩蛋卷礼盒500g传统年货",
-   "price": 29.9,
-   "listPrice": 63.37,
-   "status": "on_sale",
-   "statusText": "抢购中",
-   "stockText": "仅剩43件",
-   "start": "2027-01-02 20:00",
-   "startTs": 1798891200000,
-   "remainNum": 43,
-   "totalStock": 50,
-   "soldPercent": 14,
-   "bookingCount": 33
   },
   "10041935330011": {
    "sku": "10041935330011",
@@ -124,7 +109,7 @@
    "remainNum": 43,
    "totalStock": 50,
    "soldPercent": 14,
-   "bookingCount": 47
+   "bookingCount": 50
   },
   "100070883330": {
    "sku": "100070883330",
@@ -156,11 +141,11 @@
    "soldPercent": null,
    "bookingCount": 241
   },
-  "100464662076": {
-   "sku": "100464662076",
-   "name": "金尊澳门味道年货礼盒1235g",
-   "price": 29.9,
-   "listPrice": 59.9,
+  "100166072042": {
+   "sku": "100166072042",
+   "name": "五芳斋物华四时礼盒720g",
+   "price": 34.7,
+   "listPrice": 89.9,
    "status": "sold_out",
    "statusText": "已售罄",
    "stockText": "已售罄",
@@ -169,7 +154,7 @@
    "remainNum": null,
    "totalStock": null,
    "soldPercent": null,
-   "bookingCount": 79
+   "bookingCount": 78
   },
   "10241624742254": {
    "sku": "10241624742254",
@@ -230,6 +215,36 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 329
+  },
+  "100464662076": {
+   "sku": "100464662076",
+   "name": "金尊澳门味道年货礼盒1235g",
+   "price": 29.9,
+   "listPrice": 59.9,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2027-01-02 20:00",
+   "startTs": 1798891200000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 79
+  },
+  "100355787031": {
+   "sku": "100355787031",
+   "name": "西团黄油千层麻花蟹黄味81g",
+   "price": 6.85,
+   "listPrice": 9.9,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2027-01-02 20:00",
+   "startTs": 1798891200000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 144
   },
   "100134041783": {
    "sku": "100134041783",
