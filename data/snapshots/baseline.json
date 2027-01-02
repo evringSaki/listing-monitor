@@ -1,6 +1,6 @@
 {
  "version": 1,
- "capturedAt": "2027-01-02 10:35",
+ "capturedAt": "2027-01-02 10:40",
  "count": 17,
  "complete": true,
  "channel": "ssr",
@@ -64,7 +64,7 @@
    "remainNum": null,
    "totalStock": 10,
    "soldPercent": null,
-   "bookingCount": 29
+   "bookingCount": 30
   },
   "100234312431": {
    "sku": "100234312431",
@@ -79,7 +79,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 82
+   "bookingCount": 85
   },
   "100113242657": {
    "sku": "100113242657",
@@ -94,7 +94,7 @@
    "remainNum": null,
    "totalStock": 1,
    "soldPercent": null,
-   "bookingCount": 125
+   "bookingCount": 133
   },
   "100166072042": {
    "sku": "100166072042",
@@ -175,7 +175,7 @@
    "sku": "100418986294",
    "name": "宝宝馋了肉肠80g*4袋",
    "price": 22,
-   "listPrice": 54,
+   "listPrice": 56,
    "status": "upcoming",
    "statusText": "20:00开抢",
    "stockText": "未开抢",
@@ -214,7 +214,7 @@
    "remainNum": null,
    "totalStock": 5,
    "soldPercent": null,
-   "bookingCount": 58
+   "bookingCount": 63
   },
   "100110060041": {
    "sku": "100110060041",
