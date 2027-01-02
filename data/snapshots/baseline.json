@@ -1,7 +1,7 @@
 {
  "version": 1,
- "capturedAt": "2027-01-02 20:35",
- "count": 15,
+ "capturedAt": "2027-01-02 20:40",
+ "count": 18,
  "complete": true,
  "channel": "ssr",
  "expectedTotal": null,
@@ -19,7 +19,7 @@
    "remainNum": 19,
    "totalStock": 20,
    "soldPercent": 5,
-   "bookingCount": 27
+   "bookingCount": 30
   },
   "100166072042": {
    "sku": "100166072042",
@@ -34,7 +34,7 @@
    "remainNum": 5,
    "totalStock": 10,
    "soldPercent": 50,
-   "bookingCount": 55
+   "bookingCount": 57
   },
   "100317347968": {
    "sku": "100317347968",
@@ -49,22 +49,22 @@
    "remainNum": 22,
    "totalStock": 30,
    "soldPercent": 27,
-   "bookingCount": 51
+   "bookingCount": 52
   },
-  "100355787031": {
-   "sku": "100355787031",
-   "name": "西团黄油千层麻花蟹黄味81g",
-   "price": 6.85,
-   "listPrice": 11.8,
+  "100072451606": {
+   "sku": "100072451606",
+   "name": "暴走萝莉金克丝书房升降桌1.6m",
+   "price": 749,
+   "listPrice": 2342.01,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩4件",
+   "stockText": "仅剩9件",
    "start": "2027-01-02 20:00",
    "startTs": 1798891200000,
-   "remainNum": 4,
+   "remainNum": 9,
    "totalStock": 10,
-   "soldPercent": 60,
-   "bookingCount": 137
+   "soldPercent": 10,
+   "bookingCount": 21
   },
   "100165373972": {
    "sku": "100165373972",
@@ -79,7 +79,7 @@
    "remainNum": 9,
    "totalStock": 10,
    "soldPercent": 10,
-   "bookingCount": 43
+   "bookingCount": 49
   },
   "10041935330020": {
    "sku": "10041935330020",
@@ -103,12 +103,12 @@
    "listPrice": 63.37,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩47件",
+   "stockText": "仅剩44件",
    "start": "2027-01-02 20:00",
    "startTs": 1798891200000,
-   "remainNum": 47,
+   "remainNum": 44,
    "totalStock": 50,
-   "soldPercent": 6,
+   "soldPercent": 12,
    "bookingCount": 27
   },
   "10041935330011": {
@@ -133,13 +133,13 @@
    "listPrice": 67.07,
    "status": "on_sale",
    "statusText": "抢购中",
-   "stockText": "仅剩45件",
+   "stockText": "仅剩44件",
    "start": "2027-01-02 20:00",
    "startTs": 1798891200000,
-   "remainNum": 45,
+   "remainNum": 44,
    "totalStock": 50,
-   "soldPercent": 10,
-   "bookingCount": 40
+   "soldPercent": 12,
+   "bookingCount": 43
   },
   "100070883330": {
    "sku": "100070883330",
@@ -230,6 +230,51 @@
    "totalStock": null,
    "soldPercent": null,
    "bookingCount": 173
+  },
+  "100113242657": {
+   "sku": "100113242657",
+   "name": "【德国进口】欧乐B iO2爆款标装",
+   "price": 1,
+   "listPrice": 353,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2027-01-02 20:00",
+   "startTs": 1798891200000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 329
+  },
+  "100134041783": {
+   "sku": "100134041783",
+   "name": "元朗荣华 蛋卷杂锦礼盒432g",
+   "price": 37.9,
+   "listPrice": 90.7,
+   "status": "sold_out",
+   "statusText": "已售罄",
+   "stockText": "已售罄",
+   "start": "2027-01-02 20:00",
+   "startTs": 1798891200000,
+   "remainNum": null,
+   "totalStock": null,
+   "soldPercent": null,
+   "bookingCount": 55
+  },
+  "100355787031": {
+   "sku": "100355787031",
+   "name": "西团黄油千层麻花蟹黄味81g",
+   "price": 6.85,
+   "listPrice": 11.8,
+   "status": "on_sale",
+   "statusText": "抢购中",
+   "stockText": "仅剩4件",
+   "start": "2027-01-02 20:00",
+   "startTs": 1798891200000,
+   "remainNum": 4,
+   "totalStock": 10,
+   "soldPercent": 60,
+   "bookingCount": 137
   }
  }
 }
